@@ -1,0 +1,15 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="14.9952" cy="15" r="7.30769" fill="#636F3D"/>
+<circle cx="14.9934" cy="1.92308" r="1.92308" fill="#636F3D"/>
+<circle cx="14.9934" cy="28.0769" r="1.92308" fill="#636F3D"/>
+<circle cx="28.0691" cy="15" r="1.92308" transform="rotate(90 28.0691 15)" fill="#636F3D"/>
+<circle cx="1.92067" cy="15" r="1.92308" transform="rotate(90 1.92067 15)" fill="#636F3D"/>
+<circle cx="24.2413" cy="24.2468" r="1.92308" transform="rotate(135 24.2413 24.2468)" fill="#636F3D"/>
+<circle cx="5.74911" cy="5.75317" r="1.92308" transform="rotate(135 5.74911 5.75317)" fill="#636F3D"/>
+<circle cx="24.2422" cy="5.75419" r="1.92308" transform="rotate(45 24.2422 5.75419)" fill="#636F3D"/>
+<circle cx="5.74219" cy="24.2458" r="1.92308" transform="rotate(45 5.74219 24.2458)" fill="#636F3D"/>
+<path d="M6.53125 6.53845L23.4543 23.0769" stroke="#636F3D" stroke-width="2"/>
+<path d="M14.8594 2.97729L15.1313 26.6382" stroke="#636F3D" stroke-width="2"/>
+<path d="M23.2656 6.34619L6.72716 23.2693" stroke="#636F3D" stroke-width="2"/>
+<path d="M26.8281 14.6716L3.16724 14.9436" stroke="#636F3D" stroke-width="2"/>
+</svg>
