@@ -1,6 +1,7 @@
 // The copied pages retain their visual interactions. Form submissions are local-only.
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('form').forEach((form) => {
+    if (form.id === 'sai-quote-form') return;
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       event.stopImmediatePropagation();
