@@ -13,17 +13,18 @@ document.addEventListener('DOMContentLoaded',()=>{
  const track=$('.machine-track');$$('[data-carousel]').forEach(b=>b.addEventListener('click',()=>track.scrollBy({left:Number(b.dataset.carousel)*(track.querySelector('.machine-card').offsetWidth+22),behavior:reduce?'instant':'smooth'})));
  $$('.process-list details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('.process-list details').forEach(other=>{if(other!==d)other.open=false})}));
  const journey=$('.journey-section'),slides=$$('.journey-slide'),stepButtons=$$('[data-step]');let activeStep=-1;
+ const journeyPath=$('.journey-path');if(journeyPath)journeyPath.replaceChildren(...Array.from({length:33},()=>document.createElement('span')));
  function updateJourney(){
   if(!journey||reduce)return;
   const r=journey.getBoundingClientRect(),progress=Math.max(0,Math.min(1,-r.top/Math.max(1,journey.offsetHeight-innerHeight)));
   journey.style.setProperty('--journey-progress',progress);
-  $$('.journey-path span').forEach((bar,i)=>bar.style.setProperty('--bar-scale',.15+.85*Math.max(0,1-Math.abs(i/8-progress)*2.8)));
+  $$('.journey-path span').forEach((bar,i,bars)=>{const point=i/(bars.length-1),center=Math.pow(Math.max(0,1-Math.abs(point-.5)*1.9),1.25),wave=Math.max(0,1-Math.abs(point-progress)*3);bar.style.setProperty('--bar-scale',(.12+.66*center+.22*wave).toFixed(3))});
   const step=Math.min(slides.length-1,Math.floor(progress*slides.length));
   if(step===activeStep)return;activeStep=step;
   slides.forEach((el,i)=>{el.classList.toggle('active',i===step);el.setAttribute('aria-hidden',String(i!==step));el.inert=i!==step});
   stepButtons.forEach((el,i)=>{el.classList.toggle('active',i===step);if(i===step)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current')});
  }
- stepButtons.forEach(b=>b.addEventListener('click',()=>{const top=journey.getBoundingClientRect().top+scrollY,travel=journey.offsetHeight-innerHeight;scrollTo({top:top+travel*(Number(b.dataset.step)+.25)/slides.length,behavior:reduce?'instant':'smooth'})}));
+ stepButtons.forEach(b=>b.addEventListener('click',()=>{const top=journey.getBoundingClientRect().top+scrollY,travel=journey.offsetHeight-innerHeight;scrollTo({top:top+travel*(Number(b.dataset.step)+.25)/slides.length,behavior:'instant'})}));
  const engineering=$('.engineering-section');if(engineering){const observer=new IntersectionObserver(entries=>entries.forEach(e=>engineering.classList.toggle('in-view',e.isIntersecting)),{threshold:.15});observer.observe(engineering)}
  const feature=$('.feature-section'),stories=$$('.feature-story'),footage=$('.process-footage video'),mediaLabel=$('.feature-media-label');let mediaTarget=0;
  function seekFootage(){if(!footage||reduce||!Number.isFinite(footage.duration)||footage.seeking)return;const time=mediaTarget*Math.max(0,footage.duration-.1);if(Math.abs(footage.currentTime-time)>.12){footage.pause();footage.currentTime=time}}
