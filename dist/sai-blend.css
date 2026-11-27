@@ -1,0 +1,61 @@
+/* Busybox's technical atmosphere meets the cinematic machinery sequence. */
+.site-header .inner{max-width:calc(100vw - 48px)!important;background:rgba(26,32,46,.9)!important;border:0!important;border-bottom:1px solid #ffffff30!important;border-radius:0!important;box-shadow:none!important}
+.site-header{padding-top:0!important}.site-header .logo-link:before{background:transparent;border:1px solid #ff1400;color:#fff;transform:translateY(-50%) rotate(-8deg)}
+.site-header .button-primary{background:#ff1400!important}
+.site-header .button-secondary,.site-header .button-tertiary{background:transparent!important;color:#fff!important;border:1px solid #ffffff30!important}
+.sai-hero-intro{position:absolute;z-index:3;left:4%;bottom:82px;pointer-events:none;color:white;max-width:370px;will-change:opacity,transform}
+.sai-hero-intro>span{display:block;font:9px/1.5 monospace;letter-spacing:.1em;color:#d8dde6a6;padding-bottom:18px;border-bottom:1px solid #ffffff30}
+.sai-hero-intro h1{font-family:var(--font-primary),sans-serif;font-size:clamp(32px,3.8vw,58px);font-weight:400;letter-spacing:-.05em;line-height:1.03;margin:22px 0}
+.sai-hero-intro p{font-size:14px;line-height:1.4;color:#c3cbd6;max-width:250px;margin:0}
+/* A dark, framed industry transition, with a restrained red atmospheric wash. */
+.logo-grid-wrapper.has-intro{background:#1a202e!important;color:white;background-image:radial-gradient(ellipse at 20% 100%,#ff14001c,transparent 65%)!important}
+.logo-grid-wrapper .logo-wall-intro .title-si{color:#fff!important}
+.logo-grid-wrapper .logo-grid>.logo{background:#ffffff05!important;border:1px solid #ffffff22!important;border-radius:0!important}
+.logo-grid-wrapper .logo-grid>.logo:hover{background:#ff140018!important;border-color:#ff140077!important}
+.logo-grid-wrapper .logo-grid>.logo img{filter:brightness(0) invert(1);opacity:.8}
+.logo-grid-wrapper .logo-grid>.logo .image{max-width:90%!important}
+.sai-workflow{position:relative;isolation:isolate;overflow:hidden;background:#1a202e;color:#f8f9fa;padding:40px 5% 80px;background-image:radial-gradient(ellipse at 45% 45%,#ff140021,transparent 52%)}
+.sai-workflow-grid{position:absolute;inset:0;z-index:-1;opacity:.2;background-image:radial-gradient(#aeb9c3 0.6px,transparent .6px),linear-gradient(90deg,transparent calc(25% - 1px),#ffffff22 25%,transparent calc(25% + 1px));background-size:9px 9px,25% 100%;mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent)}
+.sai-flow-top{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid #ffffff30;border-bottom:1px solid #ffffff15;font:9px/1.5 monospace;letter-spacing:.1em;color:#a3acba}
+.sai-flow-top>span:last-child{display:flex;align-items:center;gap:8px}.sai-flow-top i{width:4px;height:4px;background:#ff1400;box-shadow:0 0 12px #ff1400;border-radius:50%}
+.sai-flow-heading{display:grid;grid-template-columns:1fr 1fr;column-gap:15%;align-items:end;padding-top:70px;position:relative}
+.sai-outline-label{font:10px/1.4 monospace;letter-spacing:.05em;padding:4px 6px;border:1px solid #ffffff4d;width:max-content;color:#bec7d2}
+.sai-flow-heading>.sai-outline-label{grid-column:1/-1;margin-bottom:24px}
+.sai-flow-heading h2{font-size:clamp(40px,5.1vw,76px);line-height:1.02;font-weight:400;letter-spacing:-.055em;margin:0}
+.sai-flow-heading h2 em{font-style:normal;color:#a2adbb}
+.sai-flow-heading>p{font-size:17px;line-height:1.5;color:#9eabba;max-width:420px;padding-bottom:5px;margin:0}
+.sai-flow-visual{position:relative;margin-top:25px}
+.sai-flow-visual svg{width:100%;height:auto;min-height:280px;overflow:visible}
+.sai-wire-lines path{opacity:.6;stroke-dasharray:1200;stroke-dashoffset:0}
+.sai-flow-pulse{animation:sai-flow 12s linear infinite}
+@keyframes sai-flow{to{stroke-dashoffset:-1400}}
+.sai-flow-stages{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #ffffff26}
+.sai-flow-stages button{display:flex;gap:18px;align-items:center;text-align:left;color:#aeb8c7;background:#ffffff04;border:0;border-right:1px solid #ffffff26;padding:23px 22px;cursor:pointer;transition:background .25s,color .25s}
+.sai-flow-stages button:last-child{border-right:0}.sai-flow-stages button>span{font:9px monospace;color:#7b889b;border:1px solid #ffffff30;padding:3px}
+.sai-flow-stages button strong{font-size:17px;font-weight:400;letter-spacing:-.03em}.sai-flow-stages button b{font-weight:400;margin-left:auto}
+.sai-flow-stages button[aria-selected=true]{background:#ffffff0c;color:white;box-shadow:inset 0 2px #ff1400}
+.sai-flow-stages button[aria-selected=true]>span{color:#ff7266;border-color:#ff140066}.sai-flow-stages button:hover{background:#ff140012;color:#fff}
+.sai-flow-stages button:focus-visible,.sai-flow-enquiry:focus-visible{outline:2px solid #ff1400;outline-offset:-4px}
+.sai-flow-detail{display:grid;grid-template-columns:1fr 1fr;border:1px solid #ffffff26;border-top:0;background:#ffffff03;position:relative}
+.sai-flow-detail:before,.sai-flow-detail:after{content:'';position:absolute;width:9px;height:9px;border-bottom:1px solid #e5e9f0;bottom:-1px;pointer-events:none}.sai-flow-detail:before{left:-1px;border-left:1px solid #e5e9f0}.sai-flow-detail:after{right:-1px;border-right:1px solid #e5e9f0}
+.sai-flow-detail-copy{padding:45px;display:flex;align-items:start;flex-direction:column}
+.sai-flow-detail h3{font-weight:400;font-size:clamp(32px,3.3vw,50px);letter-spacing:-.04em;line-height:1.05;margin:30px 0 20px}
+.sai-flow-detail p{font-size:16px;line-height:1.5;color:#9eabba;max-width:420px;margin:0 0 35px}
+.sai-flow-enquiry{background:none;border:0;border-bottom:1px solid #c4ccd9;color:white;font:10px/1.5 monospace;letter-spacing:.1em;padding:12px 0;width:100%;margin-top:auto;text-align:left;display:flex;justify-content:space-between;cursor:pointer}
+.sai-flow-enquiry span{font-size:20px;transition:transform .25s}.sai-flow-enquiry:hover span{transform:translate(3px,-3px);color:#ff1400}
+.sai-flow-detail-media{position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:380px;background:#e9edf0;border-left:1px solid #ffffff26;color:#303849;padding:40px}
+.sai-flow-detail-media>span{position:absolute;top:18px;left:22px;font:8px/1.5 monospace;letter-spacing:.1em;color:#6c7885}
+.sai-flow-detail-media img{height:240px;max-width:95%;object-fit:contain;mix-blend-mode:multiply}
+.sai-flow-detail-media strong{font-size:13px;font-weight:400;margin-top:15px}
+/* Hairline surfaces and section labels carry the technical language through. */
+.product-grid .product-grid__card{border-radius:0!important;box-shadow:none!important}
+.product-grid .product-grid__card-media{border-radius:0!important}
+.product-grid .product-grid__eyebrow{width:max-content;border:1px solid #ff14004d;padding:4px 7px;font-size:9px}
+.product-grid .product-grid__card:nth-child(2){background:#1a202e!important}
+.expanded-card-wrapper-inner,.collapsed-card-wrapper-inner{border-radius:4px!important}
+.footer{background-image:radial-gradient(ellipse at 70% 15%,#ff14002b,transparent 65%);border-top:1px solid #ffffff20}
+@media(min-width:1024px){.logo-grid-wrapper .logo-grid-window{grid-column:1/span 12!important}.product-grid .product-grid__card:nth-child(2){margin-top:18px}.product-grid .product-grid__card:nth-child(3){margin-top:36px}}
+@media(max-width:1023px){.site-header .inner{max-width:calc(100vw - 28px)!important}.sai-hero-intro{left:6%;bottom:78px;max-width:260px}.sai-hero-intro>span{font-size:7px;padding-bottom:12px}.sai-hero-intro h1{font-size:34px;margin:15px 0}.sai-hero-intro p{display:none}.sai-workflow{padding:25px 6% 55px}.sai-flow-top{font-size:7px;gap:15px}.sai-flow-top>span:last-child{max-width:40%;text-align:right}.sai-flow-heading{padding-top:45px;grid-template-columns:1fr;gap:25px}.sai-flow-heading>.sai-outline-label{margin-bottom:0}.sai-flow-heading h2{font-size:45px}.sai-flow-heading>p{font-size:14px;max-width:340px}.sai-flow-visual{margin-top:12px}.sai-flow-visual svg{min-height:200px;transform:scale(1.2);margin:12px 0}.sai-flow-stages{grid-template-columns:1fr 1fr}.sai-flow-stages button{padding:17px 14px;gap:12px}.sai-flow-stages button strong{font-size:14px}.sai-flow-stages button:nth-child(2){border-right:0}.sai-flow-stages button:nth-child(-n+2){border-bottom:1px solid #ffffff26}.sai-flow-detail{display:flex;flex-direction:column-reverse}.sai-flow-detail-copy{padding:28px}.sai-flow-detail-media{min-height:280px;padding:40px 25px 25px}.sai-flow-detail-media img{height:185px}.sai-flow-detail-media>span{font-size:7px}.sai-flow-detail h3{font-size:35px;margin-top:23px}.sai-flow-detail p{font-size:14px;margin-bottom:22px}.sai-flow-enquiry{font-size:9px}.sai-flow-detail .sai-outline-label{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.sai-flow-pulse{animation:none}.sai-hero-intro{transform:none!important}.sai-flow-enquiry span{transition:none}}
+
+.site-header .logo-link:after{content:"Sai Paradise"!important;font-size:20px!important;line-height:1!important}.sai-workflow-grid{opacity:.11}

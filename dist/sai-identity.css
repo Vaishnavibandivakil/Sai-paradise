@@ -1,0 +1,45 @@
+/* Sai Paradise identity refinements, layered over the retained motion system. */
+.site-header .inner{background:rgba(26,32,46,.94)!important;border:1px solid #ffffff20!important;border-left:3px solid #ff1400!important;border-radius:5px!important;box-shadow:0 12px 35px #10141d20;backdrop-filter:blur(18px)}
+.site-header .logo-link{width:164px!important;padding-left:38px!important}
+.site-header .logo-link svg{width:164px!important}
+.site-header .logo-link:before{content:'SP';position:absolute;left:0;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:29px;height:33px;background:#ff1400;color:#fff;font:700 13px/1 system-ui;letter-spacing:-1px;border-radius:2px}
+.site-header .logo-link:after{content:'Sai Paradise\aMACHINE TOOLS';white-space:pre;left:38px;font-size:20px;line-height:1.15;letter-spacing:-.65px}
+.site-header .button{border-radius:3px!important}
+.video-carousel .sequence-background-wrapper:after{content:'WIRE PROCESSING / ENGINEERED IN HYDERABAD / SINCE 1991';position:absolute;left:4%;bottom:27px;z-index:2;padding-left:14px;border-left:2px solid #ff1400;color:#e3e7eeaa;font:500 9px/1.5 monospace;letter-spacing:.11em;pointer-events:none}
+/* Give the industry section an editorial alignment rather than a logo wall. */
+.logo-grid-wrapper.has-intro{background:#f7f8f8}
+.logo-grid-wrapper .logo-wall-intro{text-align:left!important;max-width:920px}
+.logo-grid-wrapper .logo-wall-intro:before{content:'APPLICATIONS / INDUSTRIES WE SERVE';display:block;font:500 10px/1.5 monospace;letter-spacing:.12em;color:#ff1400;margin-bottom:22px}
+.logo-grid-wrapper .logo-wall-intro .title-si{font-size:clamp(34px,4.1vw,64px)!important;line-height:1.06!important;letter-spacing:-.045em}
+.logo-grid-wrapper .logo-grid{gap:12px!important;padding-top:30px!important;padding-bottom:45px!important}
+.logo-grid-wrapper .logo-grid>.logo{flex:0 0 calc((100% - 60px)/6)!important;aspect-ratio:1.45!important;background:#fff;border:1px solid #dce0e4;border-radius:4px;transition:border-color .25s,background .25s}
+.logo-grid-wrapper .logo-grid>.logo:nth-child(n+7){display:none!important}
+.logo-grid-wrapper .logo-grid>.logo:hover{border-color:#ff1400;background:#ff140008}
+.logo-grid-wrapper .block__visual-divider{display:none!important}
+/* Staggered process cards with a distinct middle panel. */
+.product-grid .product-grid__intro{text-align:left!important;margin-left:0!important;max-width:850px;border-left:2px solid #ff1400;padding-left:24px}
+.product-grid .product-grid__heading{font-size:clamp(34px,3.9vw,62px);letter-spacing:-.04em;line-height:1.06}
+.product-grid .product-grid__card{border:1px solid #dce0e5;border-radius:6px!important;background:#fff!important;gap:24px;position:relative;transition:box-shadow .25s,border-color .25s}
+.product-grid .product-grid__card:before{content:'';position:absolute;left:0;right:0;top:0;height:3px;background:#303849}
+.product-grid .product-grid__card:nth-child(2){background:#303849!important;color:white;border-color:#303849}
+.product-grid .product-grid__card:nth-child(2):before{background:#ff1400}
+.product-grid .product-grid__card:nth-child(2) .product-grid__card-desc{color:#d0d6df}
+.product-grid .product-grid__card-heading{font-size:clamp(27px,2.35vw,38px);line-height:1.08;letter-spacing:-.035em}
+.product-grid .product-grid__eyebrow{color:#ff1400;font-size:10px;letter-spacing:.1em}
+.product-grid .product-grid__card:nth-child(2) .product-grid__eyebrow{color:#ff8d82}
+.product-grid .product-grid__card-media{border-radius:3px!important;background:#f1f3f4;border:0}
+.product-grid .product-grid__card-media img{object-fit:contain!important;object-position:center!important;mix-blend-mode:multiply;padding:12px}
+.product-grid .product-grid__cta-button{background:transparent!important;border-radius:0!important;border-bottom:1px solid #ff1400;color:#303849;justify-content:space-between!important}
+.product-grid .product-grid__card:nth-child(2) .product-grid__cta-button{color:#fff}
+.product-grid .product-grid__card:hover{box-shadow:0 18px 35px #30384912;border-color:#ff1400}
+.sai-plan-panel{clip-path:none;border-radius:5px 5px 42px 5px;border-top:3px solid #ff1400;background:linear-gradient(145deg,#303849,#1a202e)}
+.sai-plan-panel .sai-plan-note{border-radius:4px;border-left:1px solid #ffffff30;background:#ffffff08}
+.sai-action{border-radius:3px;letter-spacing:.1em}
+.expanded-card-wrapper-inner,.collapsed-card-wrapper-inner{border-radius:7px!important}
+.features-carousel-expandable-card.is-expanded .expanded-card-wrapper-inner{outline:1px solid #ff140066;outline-offset:-1px}
+.footer{border-top:2px solid #ff1400;background-color:#1a202e!important}
+.footer .logo-section:before{font-size:35px;letter-spacing:-1.4px}
+.footer .logo-section:after{font:10px/1.6 monospace;letter-spacing:.12em;text-transform:uppercase}
+@media(min-width:1024px){.site-header .inner{max-width:1080px!important}.product-grid .product-grid__card:nth-child(2){margin-top:26px}.product-grid .product-grid__card:nth-child(3){margin-top:52px}.logo-grid-wrapper .logo-grid-window{grid-column:1/span 12!important}}
+@media(max-width:1023px){.site-header .logo-link{width:165px!important}.site-header .logo-link:after{font-size:18px}.video-carousel .sequence-background-wrapper:after{content:'SAI PARADISE / PRECISION SINCE 1991';left:6%;bottom:24px;font-size:8px;max-width:86%}.logo-grid-wrapper .logo-wall-intro{padding-inline:6%!important}.logo-grid-wrapper .logo-wall-intro:before{font-size:8px;margin-bottom:16px}.logo-grid-wrapper .logo-grid>.logo{flex-basis:calc((100% - 24px)/3)!important}.logo-grid-wrapper .logo-grid{gap:12px!important}.logo-grid-wrapper .logo-grid>.logo .image{max-width:95%!important}.product-grid .product-grid__intro{padding-left:17px}.product-grid .product-grid__card{gap:20px}.product-grid .product-grid__heading{font-size:36px}.sai-plan-panel{border-bottom-right-radius:28px}}
+@media(prefers-reduced-motion:reduce){.product-grid .product-grid__card,.logo-grid-wrapper .logo-grid>.logo{transition:none}}
