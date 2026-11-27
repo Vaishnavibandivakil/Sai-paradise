@@ -5,7 +5,6 @@ from pathlib import Path
 sections = Path('source/sections.html').read_text().replace(
     '<!-- FEATURE_SECTION -->', Path('source/feature-section.html').read_text()
 )
-sections = sections.replace('<!-- INDUSTRY_SECTION -->', Path('source/industry-section.html').read_text())
 html = Path('source/page-shell.html').read_text() + sections + Path('source/dialogs.html').read_text()
 # Keep whitespace between visual lines when assistive tools read headings.
 html = html.replace('<br>', ' <br>')
