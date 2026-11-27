@@ -2,7 +2,7 @@
 
 The original Runway metal-to-wireframe hero video is retained. The sections below it follow the seven selected Terminal and Busybox references, adapted to Sai Paradise in charcoal and silver with subtle red accents.
 
-The page includes a customer grid with a pointer-following highlight, three machine cards and detail dialogs, a pinned production-video-to-technical-drawing sequence, a scroll-responsive harness diagram, numbered capability rows, a five-step pinned process sequence, and the closing CTA and footer.
+The page includes a customer grid with a soft red glow inside the hovered cell and illuminated edges and corners, three machine cards and detail dialogs, a pinned production-video-to-technical-drawing sequence, a scroll-responsive harness diagram, numbered capability rows, a five-step pinned process sequence, and the closing CTA and footer.
 
 ## Local preview
 
@@ -12,6 +12,7 @@ Run `python3 -m http.server 4173 --directory dist` and open http://localhost:417
 
 - `build_studio.py` assembles `source/page-shell.html`, `source/sections.html`, `source/feature-section.html`, and `source/dialogs.html` into `dist/index.html` and `source/studio.html`.
 - `dist/studio.css` retains the approved hero and dialog styles. `dist/reference-sections.css` and `dist/reference-motion.css` implement the selected section references.
+- `dist/client-hover.css` implements the supplied logo-grid hover reference: monochrome stationary logos, a fading colour bloom, and highlighted cell edges and corner marks. Keyboard focus receives the same effect.
 - `dist/studio.js` provides the interactions. The production video is scrubbed with native video seeking; the technical illustrations are SVG, not new generated footage.
 - `dist/sai-assets/original-motion.json` references the unchanged 410 desktop and 409 phone hero frames. The image cache is bounded for memory efficiency.
 - `source/studio-media.json` records media provenance.

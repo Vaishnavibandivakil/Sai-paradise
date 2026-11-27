@@ -25,7 +25,6 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
  stepButtons.forEach(b=>b.addEventListener('click',()=>{const top=journey.getBoundingClientRect().top+scrollY,travel=journey.offsetHeight-innerHeight;scrollTo({top:top+travel*(Number(b.dataset.step)+.25)/slides.length,behavior:reduce?'instant':'smooth'})}));
  const engineering=$('.engineering-section');if(engineering){const observer=new IntersectionObserver(entries=>entries.forEach(e=>engineering.classList.toggle('in-view',e.isIntersecting)),{threshold:.15});observer.observe(engineering)}
- const grid=$('.client-grid');if(grid&&!reduce){grid.addEventListener('pointermove',e=>{const r=grid.getBoundingClientRect();grid.style.setProperty('--pointer-x',`${e.clientX-r.left}px`);grid.style.setProperty('--pointer-y',`${e.clientY-r.top}px`)},{passive:true})}
  const feature=$('.feature-section'),stories=$$('.feature-story'),footage=$('.process-footage video'),mediaLabel=$('.feature-media-label');let mediaTarget=0;
  function seekFootage(){if(!footage||reduce||!Number.isFinite(footage.duration)||footage.seeking)return;const time=mediaTarget*Math.max(0,footage.duration-.1);if(Math.abs(footage.currentTime-time)>.12){footage.pause();footage.currentTime=time}}
  if(footage){footage.addEventListener('loadedmetadata',seekFootage);footage.addEventListener('seeked',seekFootage)}
