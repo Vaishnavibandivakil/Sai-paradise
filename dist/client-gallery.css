@@ -1,7 +1,7 @@
 .client-more{margin:0 6%;padding:30px 0 0;display:flex;justify-content:flex-end}
-.client-more a{display:inline-flex;align-items:center;justify-content:space-between;gap:45px;min-width:230px;border-bottom:1px solid #9a9da1;padding:12px 0;color:#373c42;font-size:14px;transition:color .25s,border-color .25s}
-.client-more a:hover,.client-more a:focus-visible{color:#b64d43;border-color:#b64d43}
-.client-more a span{font-size:22px;color:#b64d43}
+.client-more a{display:inline-flex;align-items:center;justify-content:space-between;gap:45px;min-width:230px;min-height:56px;border:1px solid #303849;border-radius:4px;background:#303849;padding:14px 20px;color:#fff;font-size:14px;transition:background .25s,border-color .25s,transform .25s}
+.client-more a:hover,.client-more a:focus-visible{background:#2f3e47;border-color:#b64d43;color:#fff;transform:translateY(-2px)}
+.client-more a span{font-size:22px;color:#ed776d}
 .client-page{background:#fafafa;color:#242629}
 .clients-nav{height:94px;background:#151618;color:#f5f5f5;padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid #ffffff25}
 .clients-brand{display:flex;align-items:center;gap:12px;font-size:22px;line-height:1;letter-spacing:-.04em;white-space:nowrap}
