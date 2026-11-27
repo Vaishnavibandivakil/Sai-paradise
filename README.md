@@ -1,9 +1,9 @@
-# Farm Minerals site copy
+# Sai Paradise landing page
 
-This is a local, static copy of the public Farm Minerals website captured on November 26, 2026. It includes the `/promo` page, linked product and science pages, blog pages, and the publicly linked supporting pages. HTML, CSS, JavaScript, images, videos, and fonts are served from `dist/`.
+The `/` and `/promo/` routes serve a responsive landing page for Sai Paradise Machine Tools (India) Pvt. Ltd. It uses the requested red and slate palette, Sai Paradise company and machine content, and locally stored photographs from the public company site.
 
-The original Webflow code drives the scrolling, hover, menu, slider, and panel animations. Forms are a local demo: submitting displays a notice and sends no data. Connect a form service before using this as a live request channel.
+The page includes a changing hero, scroll reveals, a mobile menu, machine category filters, enquiry shortcuts, and a quote form that opens the visitor's email application with a prepared message to `info@saiparadise.com`. It has no form backend.
 
-The revised theme uses the supplied red, slate, gray, and white palette. `dist/theme.css` defines the palette and applies it across all pages; `dist/anton.ttf` supplies the heading font locally. Farm and product photography retains its original colors.
+`dist/sai.css` contains the layout and palette. `dist/sai.js` contains the interactions. The original Farm Minerals mirror remains in the source tree at its older paths, but the active landing routes and navigation now show Sai Paradise content.
 
 Preview with `python3 -m http.server 4173 --directory dist`, then open `http://localhost:4173/promo/`.
