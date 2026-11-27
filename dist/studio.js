@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const menu=$('.menu-toggle');menu.addEventListener('click',()=>{const open=$('.navigation nav').classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.setAttribute('aria-label',open?'Close menu':'Open menu')});$$('.navigation nav a').forEach(a=>a.addEventListener('click',()=>{$('.navigation nav').classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu')}));
  const enquiry=$('.enquiry-dialog'),machineDialog=$('.machine-dialog');let selectedMachine='';
- function openEnquiry(product=''){if(machineDialog.open)machineDialog.close();if(product)enquiry.querySelector('[name=product]').value=product;enquiry.showModal()}
+ function openEnquiry(product=''){if(machineDialog.open)machineDialog.close();enquiry.querySelector('[name=product]').value=product;enquiry.showModal()}
  $$('[data-enquire]').forEach(b=>b.addEventListener('click',()=>openEnquiry(b.dataset.product||'')));
  const descriptions={'End Twisting Machine':'Prepare wire ends for harness assembly with dedicated end twisting equipment. Share your wire dimensions and application to discuss machine suitability.','Electrical Crimping EC-2000':'Explore electrical crimping equipment for your connection work. Discuss your wire sizes, terminals and production requirements with our team.','Harness Tester CT-32':'Bring a dedicated continuity check into the final stage of wire harness production. Talk to our team about your harness testing requirements.','Sleeve Cutting SL-300':'Start with accurate sleeve preparation. Discuss the materials, dimensions and cutting process your application needs.'};
  $$('.machine-card').forEach(b=>b.addEventListener('click',()=>{selectedMachine=b.dataset.machine;machineDialog.querySelector('h2').textContent=selectedMachine;machineDialog.querySelector('p').textContent=descriptions[selectedMachine];const img=machineDialog.querySelector('img');img.src=b.querySelector('img').src;img.alt=selectedMachine;machineDialog.showModal()}));
@@ -12,6 +12,36 @@ document.addEventListener('DOMContentLoaded',()=>{
  enquiry.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const form=e.target;if(!form.reportValidity())return;const d=new FormData(form),body=`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nMachine/process: ${d.get('product')}\n\n${d.get('message')}`;location.href='mailto:info@saiparadise.com?subject='+encodeURIComponent('Machine enquiry: '+d.get('product'))+'&body='+encodeURIComponent(body);form.querySelector('.form-status').textContent='Your email application will open with your enquiry ready to send.'});
  const track=$('.machine-track');$$('[data-carousel]').forEach(b=>b.addEventListener('click',()=>track.scrollBy({left:Number(b.dataset.carousel)*(track.querySelector('.machine-card').offsetWidth+22),behavior:reduce?'instant':'smooth'})));
  $$('.process-list details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('.process-list details').forEach(other=>{if(other!==d)other.open=false})}));
+ const journey=$('.journey-section'),slides=$$('.journey-slide'),stepButtons=$$('[data-step]');let activeStep=-1;
+ function updateJourney(){
+  if(!journey||reduce)return;
+  const r=journey.getBoundingClientRect(),progress=Math.max(0,Math.min(1,-r.top/Math.max(1,journey.offsetHeight-innerHeight)));
+  journey.style.setProperty('--journey-progress',progress);
+  $$('.journey-path span').forEach((bar,i)=>bar.style.setProperty('--bar-scale',.15+.85*Math.max(0,1-Math.abs(i/8-progress)*2.8)));
+  const step=Math.min(slides.length-1,Math.floor(progress*slides.length));
+  if(step===activeStep)return;activeStep=step;
+  slides.forEach((el,i)=>{el.classList.toggle('active',i===step);el.setAttribute('aria-hidden',String(i!==step));el.inert=i!==step});
+  stepButtons.forEach((el,i)=>{el.classList.toggle('active',i===step);if(i===step)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current')});
+ }
+ stepButtons.forEach(b=>b.addEventListener('click',()=>{const top=journey.getBoundingClientRect().top+scrollY,travel=journey.offsetHeight-innerHeight;scrollTo({top:top+travel*(Number(b.dataset.step)+.25)/slides.length,behavior:reduce?'instant':'smooth'})}));
+ const engineering=$('.engineering-section');if(engineering){const observer=new IntersectionObserver(entries=>entries.forEach(e=>engineering.classList.toggle('in-view',e.isIntersecting)),{threshold:.15});observer.observe(engineering)}
+ const grid=$('.client-grid');if(grid&&!reduce){grid.addEventListener('pointermove',e=>{const r=grid.getBoundingClientRect();grid.style.setProperty('--pointer-x',`${e.clientX-r.left}px`);grid.style.setProperty('--pointer-y',`${e.clientY-r.top}px`)},{passive:true})}
+ const feature=$('.feature-section'),stories=$$('.feature-story'),footage=$('.process-footage video'),mediaLabel=$('.feature-media-label');let mediaTarget=0;
+ function seekFootage(){if(!footage||reduce||!Number.isFinite(footage.duration)||footage.seeking)return;const time=mediaTarget*Math.max(0,footage.duration-.1);if(Math.abs(footage.currentTime-time)>.12){footage.pause();footage.currentTime=time}}
+ if(footage){footage.addEventListener('loadedmetadata',seekFootage);footage.addEventListener('seeked',seekFootage)}
+ const capabilityRows=$$('.capability-row');
+ function updateSections(){
+  if(feature){const r=feature.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){
+   const progress=Math.max(0,Math.min(1,-r.top/Math.max(1,feature.offsetHeight-innerHeight)));
+   feature.style.setProperty('--feature-progress',progress);feature.style.setProperty('--blueprint',reduce?0:Math.max(0,Math.min(1,(progress-.4)*2.5)));
+   mediaTarget=progress;seekFootage();
+   let nearest=0,distance=Infinity;stories.forEach((story,i)=>{const sr=story.getBoundingClientRect(),d=Math.abs(sr.top+sr.height*.5-innerHeight*.55);if(d<distance){distance=d;nearest=i}});
+   stories.forEach((story,i)=>story.classList.toggle('active',reduce||i===nearest));
+   mediaLabel.textContent=['01 / PREPARE','02 / CONNECT','03 / DEVELOP'][nearest];
+  }}
+  if(engineering){const r=engineering.getBoundingClientRect(),progress=Math.max(0,Math.min(1,(innerHeight-r.top)/(r.height+innerHeight)));engineering.style.setProperty('--panel-progress',reduce?1:Math.min(1,progress*2));engineering.style.setProperty('--wire-progress',progress);engineering.style.setProperty('--ambient-y',`${progress*100}%`)}
+  let closest=null,distance=Infinity;capabilityRows.forEach(row=>{const r=row.getBoundingClientRect(),d=Math.abs(r.top+r.height*.5-innerHeight*.55);if(d<distance){closest=row;distance=d}});capabilityRows.forEach(row=>row.classList.toggle('active',row===closest));
+ }
  if(!reduce&&'IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});$$('.reveal').forEach(e=>io.observe(e))}else $$('.reveal').forEach(e=>e.classList.add('visible'));
  // A bounded image cache makes scroll scrubbing independent of video seeking.
  const hero=$('.hero'),canvas=$('.hero-canvas'),ctx=canvas.getContext('2d',{alpha:false}),poster=new Image(),cache=new Map(),loading=new Set();
@@ -23,8 +53,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  function requestFrame(index){if(!motion||index<0||index>=motion.count||cache.has(index)||loading.has(index))return;loading.add(index);const requestGeneration=generation;const img=new Image();img.decoding='async';img.src=motion.template.replace('{index}',index);img.onload=()=>{if(requestGeneration!==generation)return;loading.delete(index);cache.set(index,img);while(cache.size>24)cache.delete(cache.keys().next().value);if(index===frame){draw(img);lastDraw=index}};img.onerror=()=>loading.delete(index)}
  function render(){const p=Math.max(0,Math.min(1,displayed));hero.style.setProperty('--progress',`${p*100}%`);const note=$('.hero-note');note.style.opacity=String(Math.max(0,1-p*9));const pulse=(v,a,b)=>Math.min(Math.max(0,Math.min(1,(v-a)/.07)),Math.max(0,Math.min(1,(b-v)/.07)));$$('.hero-scroll-copy p').forEach((el,i)=>el.style.opacity=String(pulse(p,[.08,.37,.68][i],[.38,.71,1.1][i])));$('.hero-frame').textContent=String(Math.round(p*99)+1).padStart(2,'0')+' — 100';if(!motion||reduce){draw(poster);return}frame=Math.min(motion.count-1,Math.round(p*(motion.count-1)));if(frame!==lastDraw){const im=imageFor(frame);if(im){draw(im);lastDraw=frame}else requestFrame(frame)}for(let i=1;i<=3;i++){requestFrame(frame+i);requestFrame(frame-i)}}
  function tick(){raf=0;displayed+= (target-displayed)*.22;if(Math.abs(target-displayed)<.0005)displayed=target;render();if(displayed!==target)raf=requestAnimationFrame(tick)}
- function update(){$('.navigation').classList.toggle('scrolled',scrollY>innerHeight*.3);const r=hero.getBoundingClientRect();target=Math.max(0,Math.min(1,-r.top/Math.max(1,hero.offsetHeight-innerHeight)));if(reduce)target=0;if(!raf)raf=requestAnimationFrame(tick)}
+ function update(){$('.navigation').classList.toggle('scrolled',scrollY>innerHeight*.3);$('.navigation').classList.toggle('on-light',$$('.light-section').some(el=>{const r=el.getBoundingClientRect();return r.top<70&&r.bottom>70}));updateJourney();updateSections();const r=hero.getBoundingClientRect();target=Math.max(0,Math.min(1,-r.top/Math.max(1,hero.offsetHeight-innerHeight)));if(reduce)target=0;if(!raf)raf=requestAnimationFrame(tick)}
  fetch('/sai-assets/original-motion.json').then(r=>r.ok?r.json():null).then(m=>{if(m){config=m;motion=mobile?m.mobile:m.desktop;requestFrame(0);render()}}).catch(()=>{});
- const productionVideo=$('.process-footage video');if(productionVideo&&!reduce){const videoObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)productionVideo.play().catch(()=>{});else productionVideo.pause()}),{threshold:.25});videoObserver.observe(productionVideo)}
  addEventListener('scroll',update,{passive:true});addEventListener('resize',()=>{resize();update()});resize();update();
 });
