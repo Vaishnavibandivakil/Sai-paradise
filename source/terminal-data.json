@@ -1,0 +1,10017 @@
+[
+  [
+    "ShallowReactive",
+    1
+  ],
+  {
+    "data": 2,
+    "state": 2753,
+    "once": 2762,
+    "_errors": 2763,
+    "serverRendered": 34,
+    "path": 1369,
+    "pinia": 2765
+  },
+  [
+    "ShallowReactive",
+    3
+  ],
+  {
+    "config:storyblok": 4,
+    "{\"version\":\"published\",\"resolve_relations\":[\"FormReference.form\",\"LinksList.sections\",\"CaseStudyReference.case_study\",\"ROICalculatorReference.calculator\",\"GraderReference.grader\"]}home": 1449,
+    "features-carousel-expandable-items:49b45e2c-17fb-4619-82fe-1fbdebed21f0,fe9b1e18-bb07-461e-bfea-2d551efa8d26,94f2bebb-17bd-4ab3-b680-143d666b7ec0,b82a5139-4326-4f29-a6be-2bd62e7c85a4": 2640
+  },
+  {
+    "story": 5,
+    "cv": 1391,
+    "rels": 1392,
+    "links": 1393
+  },
+  {
+    "name": 6,
+    "created_at": 7,
+    "published_at": 8,
+    "updated_at": 9,
+    "id": 10,
+    "uuid": 11,
+    "content": 12,
+    "slug": 73,
+    "full_slug": 73,
+    "sort_by_date": 147,
+    "position": 1385,
+    "tag_list": 1386,
+    "is_startpage": 58,
+    "parent_id": 147,
+    "meta_data": 147,
+    "group_id": 1387,
+    "first_published_at": 1388,
+    "release_id": 147,
+    "lang": 1389,
+    "path": 147,
+    "alternates": 1390,
+    "default_full_slug": 147,
+    "translated_slugs": 147
+  },
+  "Config",
+  "2025-04-29T16:44:48.873Z",
+  "2026-10-20T18:01:18.686Z",
+  "2026-10-20T18:01:18.713Z",
+  662512260,
+  "254d63d0-5043-4215-b97a-0d9c7d54568b",
+  {
+    "cta": 13,
+    "_uid": 47,
+    "fields": 48,
+    "component": 73,
+    "footer_title": 74,
+    "request_types": 85,
+    "footer_networks": 99,
+    "footer_copyright": 117,
+    "navigation_items": 124,
+    "seo_image_default": 1332,
+    "contact_role_label": 1337,
+    "footer_button_link": 1338,
+    "footer_button_label": 1340,
+    "footer_contact_link": 1341,
+    "footer_contact_text": 1343,
+    "footer_company_links": 1344,
+    "footer_contact_label": 1357,
+    "footer_contact_phone": 17,
+    "contact_fullname_label": 1358,
+    "contact_requests_label": 1359,
+    "footer_technology_links": 1360,
+    "footer_contact_phone_label": 17,
+    "contact_fullname_placeholder": 1384
+  },
+  [
+    14,
+    25,
+    37
+  ],
+  {
+    "_uid": 15,
+    "link": 16,
+    "label": 22,
+    "style": 23,
+    "component": 24
+  },
+  "36628fce-0bbf-4455-a094-a02cc96e8e67",
+  {
+    "id": 17,
+    "url": 18,
+    "target": 19,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 18
+  },
+  "",
+  "https://explore.terminal-industries.com/?utm_source=website&utm_medium=header_cta",
+  "_blank",
+  "url",
+  "multilink",
+  "EXPLORE PRODUCT",
+  "primary",
+  "Button",
+  {
+    "_uid": 26,
+    "link": 27,
+    "label": 35,
+    "style": 36,
+    "component": 24
+  },
+  "3c65d206-126c-4ada-8522-964f302428a5",
+  {
+    "id": 28,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 30,
+    "story": 31
+  },
+  "05a85dad-f78a-4062-bfc0-d19b9b98c793",
+  "story",
+  "demo-landing-page",
+  {
+    "name": 32,
+    "id": 33,
+    "uuid": 28,
+    "slug": 30,
+    "url": 30,
+    "full_slug": 30,
+    "_stopResolving": 34
+  },
+  "Demo landing page ",
+  168012856672441,
+  true,
+  "REQUEST DEMO",
+  "secondary",
+  {
+    "_uid": 38,
+    "link": 39,
+    "label": 45,
+    "style": 46,
+    "component": 24
+  },
+  "18ed9891-babe-4553-9ff2-3746ad2587b4",
+  {
+    "id": 40,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 41,
+    "story": 42
+  },
+  "2d622a29-c904-4bd0-a7c1-4c0f27a4dae3",
+  "contact",
+  {
+    "name": 43,
+    "id": 44,
+    "uuid": 40,
+    "slug": 41,
+    "url": 41,
+    "full_slug": 41,
+    "_stopResolving": 34
+  },
+  "Contact",
+  667404274,
+  "CONTACT US",
+  "tertiary",
+  "85589a37-a53b-4ffd-9f20-e01b4fe8eebd",
+  [
+    49,
+    55,
+    62,
+    67
+  ],
+  {
+    "_uid": 50,
+    "label": 51,
+    "required": 34,
+    "component": 52,
+    "placeholder": 53,
+    "salesforce_field_id": 54
+  },
+  "25f3167b-8d9f-44a1-aba1-a20e7097b85e",
+  "Role or position",
+  "text_field",
+  "(Role)",
+  "title",
+  {
+    "_uid": 56,
+    "label": 57,
+    "required": 58,
+    "component": 59,
+    "placeholder": 60,
+    "salesforce_field_id": 61
+  },
+  "e555c207-6e36-4f54-a2de-c0cc156f2ac2",
+  "Phone Number",
+  false,
+  "phone_field",
+  "(Optional)",
+  "phone",
+  {
+    "_uid": 63,
+    "label": 64,
+    "required": 34,
+    "component": 52,
+    "placeholder": 65,
+    "salesforce_field_id": 66
+  },
+  "c59eb7cb-5f6a-44fc-beab-4bcac2625597",
+  "Company Name",
+  "(Company)",
+  "company",
+  {
+    "_uid": 68,
+    "label": 69,
+    "required": 34,
+    "component": 70,
+    "placeholder": 71,
+    "salesforce_field_id": 72
+  },
+  "79bc7e69-5c52-46f1-972a-06bf931b6f9a",
+  "Email",
+  "email_field",
+  "name@email.com",
+  "email",
+  "config",
+  {
+    "type": 75,
+    "content": 76
+  },
+  "doc",
+  [
+    77
+  ],
+  {
+    "type": 78,
+    "attrs": 79,
+    "content": 81
+  },
+  "heading",
+  {
+    "level": 80
+  },
+  1,
+  [
+    82
+  ],
+  {
+    "text": 83,
+    "type": 84
+  },
+  "The yard of the future starts today.",
+  "text",
+  [
+    86,
+    91,
+    95
+  ],
+  {
+    "key": 87,
+    "_uid": 88,
+    "value": 89,
+    "component": 90
+  },
+  "schedule_demo",
+  "bfa0c5d0-0e68-463f-8931-509e931911e7",
+  "Schedule a demo",
+  "Contact Request Type",
+  {
+    "key": 92,
+    "_uid": 93,
+    "value": 94,
+    "component": 90
+  },
+  "learn_more",
+  "9144f230-6e35-4bc8-95ec-36b703e31d14",
+  "Learn more about the product",
+  {
+    "key": 96,
+    "_uid": 97,
+    "value": 98,
+    "component": 90
+  },
+  "get_quote",
+  "d254b361-36d2-471c-b3d7-613854b47ba4",
+  "Get a quote",
+  [
+    100,
+    106,
+    112
+  ],
+  {
+    "_uid": 101,
+    "icon": 102,
+    "link": 103,
+    "label": 17,
+    "component": 105
+  },
+  "6bf4f71d-5718-4921-a062-e1d621265ee8",
+  "linkedin",
+  {
+    "id": 17,
+    "url": 104,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 104
+  },
+  "https://www.linkedin.com/company/terminal-industries/",
+  "Link",
+  {
+    "_uid": 107,
+    "icon": 108,
+    "link": 109,
+    "type": 17,
+    "label": 111,
+    "component": 105
+  },
+  "71b5f2d2-9c9d-407f-973f-4cfef02ec133",
+  "x",
+  {
+    "id": 17,
+    "url": 110,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 110
+  },
+  "https://x.com/Terminal_Indust",
+  " ",
+  {
+    "_uid": 113,
+    "icon": 114,
+    "link": 115,
+    "label": 17,
+    "component": 105
+  },
+  "2bfde044-9159-43a4-b948-b485ba616f2e",
+  "youtube",
+  {
+    "id": 17,
+    "url": 116,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 116
+  },
+  "https://www.youtube.com/@Terminal-Industries",
+  {
+    "type": 75,
+    "content": 118
+  },
+  [
+    119
+  ],
+  {
+    "type": 120,
+    "content": 121
+  },
+  "paragraph",
+  [
+    122
+  ],
+  {
+    "text": 123,
+    "type": 84
+  },
+  "Copyright Terminal Industries \u00a9 2025 All Rights Reserved ",
+  [
+    125,
+    468,
+    804,
+    1009,
+    1324
+  ],
+  {
+    "_uid": 126,
+    "label": 127,
+    "sections": 128,
+    "component": 467
+  },
+  "db36ea94-d866-48c7-8084-5808a0625598",
+  "System",
+  [
+    129,
+    161,
+    239,
+    260,
+    287,
+    305,
+    331,
+    441
+  ],
+  {
+    "_uid": 130,
+    "links": 131,
+    "title": 141,
+    "content": 142,
+    "component": 160
+  },
+  "bab5566c-4c3e-435b-8398-5410caa93277",
+  [
+    132
+  ],
+  {
+    "_uid": 133,
+    "icon": 17,
+    "link": 134,
+    "label": 140,
+    "component": 105
+  },
+  "20b5b824-121c-4fb9-9b16-465cc010cbcf",
+  {
+    "id": 135,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 136,
+    "story": 137
+  },
+  "34433b23-9279-43e4-a94c-4761a513eb7a",
+  "why-terminal",
+  {
+    "name": 138,
+    "id": 139,
+    "uuid": 135,
+    "slug": 136,
+    "url": 136,
+    "full_slug": 136,
+    "_stopResolving": 34
+  },
+  "Why Terminal",
+  109517767222884,
+  "Read More",
+  "Why Terminal?",
+  {
+    "type": 75,
+    "content": 143
+  },
+  [
+    144,
+    150
+  ],
+  {
+    "type": 78,
+    "attrs": 145,
+    "content": 148
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  2,
+  null,
+  [
+    149
+  ],
+  {
+    "text": 141,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 151,
+    "content": 152
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    153
+  ],
+  {
+    "text": 154,
+    "type": 84,
+    "marks": 155
+  },
+  "Terminal was founded by industry leaders to establish a new standard in yard execution that unifies critical yard functions within a full-stack, modern platform. ",
+  [
+    156
+  ],
+  {
+    "type": 157,
+    "attrs": 158
+  },
+  "textStyle",
+  {
+    "color": 159
+  },
+  "#C2C2C2",
+  "NavigationDropdownSection",
+  {
+    "_uid": 162,
+    "links": 163,
+    "title": 224,
+    "content": 225,
+    "component": 160
+  },
+  "71812c9c-6331-4b50-93f4-d7e75a44e30b",
+  [
+    164,
+    173,
+    181,
+    190,
+    198,
+    207,
+    215
+  ],
+  {
+    "_uid": 165,
+    "icon": 17,
+    "link": 166,
+    "label": 172,
+    "component": 105
+  },
+  "913284f2-fe4c-4aaa-bace-6fad48b9dcae",
+  {
+    "id": 167,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 168,
+    "story": 169
+  },
+  "6649ab9b-bfc2-4191-b9a9-f9464d36ccf7",
+  "what-is-terminal-yos",
+  {
+    "name": 170,
+    "id": 171,
+    "uuid": 167,
+    "slug": 168,
+    "url": 168,
+    "full_slug": 168,
+    "_stopResolving": 34
+  },
+  "What is Terminal YOS",
+  111686951483415,
+  "What is YOS\u2122",
+  {
+    "_uid": 174,
+    "icon": 17,
+    "link": 175,
+    "label": 179,
+    "component": 105
+  },
+  "ae74a3ef-fcb5-44ec-8d8e-c3f9a69ec47c",
+  {
+    "id": 176,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 177,
+    "story": 178
+  },
+  "03ab1343-f2f4-4671-a76d-fe6dc7cf40c5",
+  "smart-yard-tm-yms",
+  {
+    "name": 179,
+    "id": 180,
+    "uuid": 176,
+    "slug": 177,
+    "url": 177,
+    "full_slug": 177,
+    "_stopResolving": 34
+  },
+  "SmartYard\u2122 YMS",
+  114173833754967,
+  {
+    "_uid": 182,
+    "icon": 17,
+    "link": 183,
+    "label": 187,
+    "component": 105
+  },
+  "b5f0c3a2-287b-4c12-b979-c02095212013",
+  {
+    "id": 184,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 185,
+    "story": 186
+  },
+  "ceccff72-4483-40ff-a70c-5628bbcbebcc",
+  "the-ai-powered-yard",
+  {
+    "name": 187,
+    "id": 188,
+    "uuid": 184,
+    "slug": 189,
+    "url": 189,
+    "full_slug": 189,
+    "_stopResolving": 34
+  },
+  "The Agentic AI Yard",
+  121307061871703,
+  "the-agentic-ai-yard",
+  {
+    "_uid": 191,
+    "icon": 17,
+    "link": 192,
+    "label": 196,
+    "component": 105
+  },
+  "82499506-5007-45c2-90de-8de49f9c1ae2",
+  {
+    "id": 193,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 194,
+    "story": 195
+  },
+  "dc0aa5dd-5152-48c6-afb4-1196484796bf",
+  "terminal-at-the-gate",
+  {
+    "name": 196,
+    "id": 197,
+    "uuid": 193,
+    "slug": 194,
+    "url": 194,
+    "full_slug": 194,
+    "_stopResolving": 34
+  },
+  "Terminal at the Gate",
+  114836971251552,
+  {
+    "_uid": 199,
+    "icon": 17,
+    "link": 200,
+    "label": 206,
+    "component": 105
+  },
+  "74e7bac7-50ed-4dc9-9d3c-456784dd38cb",
+  {
+    "id": 201,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 202,
+    "story": 203
+  },
+  "6f295f59-72f3-42cd-a21d-4a92c8354a64",
+  "terminal-in-the-yard",
+  {
+    "name": 204,
+    "id": 205,
+    "uuid": 201,
+    "slug": 202,
+    "url": 202,
+    "full_slug": 202,
+    "_stopResolving": 34
+  },
+  "Terminal in the Yard",
+  118256026622342,
+  "Terminal In the Yard",
+  {
+    "_uid": 208,
+    "icon": 17,
+    "link": 209,
+    "label": 213,
+    "component": 105
+  },
+  "010b1150-1c04-4926-851b-4f8341fb6abb",
+  {
+    "id": 210,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 211,
+    "story": 212
+  },
+  "26da13af-4100-427e-a103-84ecc49d9f44",
+  "terminal-at-the-dock",
+  {
+    "name": 213,
+    "id": 214,
+    "uuid": 210,
+    "slug": 211,
+    "url": 211,
+    "full_slug": 211,
+    "_stopResolving": 34
+  },
+  "Terminal at the Dock",
+  118261936568416,
+  {
+    "_uid": 216,
+    "icon": 17,
+    "link": 217,
+    "label": 223,
+    "component": 105
+  },
+  "0cca3893-3acb-44a4-bb66-df8b0d82ff9c",
+  {
+    "id": 218,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 219,
+    "story": 220
+  },
+  "263b1fcd-b4fe-4506-98de-faf0c02774c5",
+  "terminal-across-your-operation",
+  {
+    "name": 221,
+    "id": 222,
+    "uuid": 218,
+    "slug": 219,
+    "url": 219,
+    "full_slug": 219,
+    "_stopResolving": 34
+  },
+  "Terminal Across Your Operation",
+  118265684035828,
+  "Terminal Across Your Operations",
+  "The Yard Operating System\u2122",
+  {
+    "type": 75,
+    "content": 226
+  },
+  [
+    227,
+    231
+  ],
+  {
+    "type": 78,
+    "attrs": 228,
+    "content": 229
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    230
+  ],
+  {
+    "text": 224,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 232,
+    "content": 233
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    234
+  ],
+  {
+    "text": 235,
+    "type": 84,
+    "marks": 236
+  },
+  "Terminal\u2019s comprehensive AI-native system, including its own SmartYard YMS, automates and optimizes every aspect of your yard operations into a single source of truth. Modular, configurable, integrated.",
+  [
+    237
+  ],
+  {
+    "type": 157,
+    "attrs": 238
+  },
+  {
+    "color": 159
+  },
+  {
+    "_uid": 240,
+    "links": 241,
+    "title": 187,
+    "content": 246,
+    "component": 160
+  },
+  "be322287-e251-4ae6-9ce3-9a56e7ffe607",
+  [
+    242
+  ],
+  {
+    "_uid": 243,
+    "icon": 17,
+    "link": 244,
+    "label": 140,
+    "component": 105
+  },
+  "d0a1a76e-69c3-460c-90eb-0d0a215a1b10",
+  {
+    "id": 184,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 189,
+    "story": 245
+  },
+  {
+    "name": 187,
+    "id": 188,
+    "uuid": 184,
+    "slug": 189,
+    "url": 189,
+    "full_slug": 189,
+    "_stopResolving": 34
+  },
+  {
+    "type": 75,
+    "content": 247
+  },
+  [
+    248,
+    252
+  ],
+  {
+    "type": 78,
+    "attrs": 249,
+    "content": 250
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    251
+  ],
+  {
+    "text": 187,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 253,
+    "content": 254
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    255
+  ],
+  {
+    "text": 256,
+    "type": 84,
+    "marks": 257
+  },
+  "Our AI agentic-enabled  system orchestrates yard operations in real time, using AI to make autonomous decisions, and continuously adapts to changing conditions, reducing delays, improving asset utilization, and providing a single coherent view of the entire yard.",
+  [
+    258
+  ],
+  {
+    "type": 157,
+    "attrs": 259
+  },
+  {
+    "color": 159
+  },
+  {
+    "_uid": 261,
+    "links": 262,
+    "title": 272,
+    "content": 273,
+    "component": 160
+  },
+  "397b22be-998d-402d-bd88-a77efbb9beb0",
+  [
+    263
+  ],
+  {
+    "_uid": 264,
+    "icon": 17,
+    "link": 265,
+    "label": 271,
+    "component": 105
+  },
+  "7b13aaf5-13b9-4e1a-84f3-42037f33738c",
+  {
+    "id": 266,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 267,
+    "story": 268
+  },
+  "2c22085b-19ca-40a4-a949-1fa78468b627",
+  "terminal-ai-computer-vision",
+  {
+    "name": 269,
+    "id": 270,
+    "uuid": 266,
+    "slug": 267,
+    "url": 267,
+    "full_slug": 267,
+    "_stopResolving": 34
+  },
+  "Terminal AI Computer Vision",
+  117661117776734,
+  "Learn More",
+  "Terminal Computer Vision",
+  {
+    "type": 75,
+    "content": 274
+  },
+  [
+    275,
+    279
+  ],
+  {
+    "type": 78,
+    "attrs": 276,
+    "content": 277
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    278
+  ],
+  {
+    "text": 272,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 280,
+    "content": 281
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    282
+  ],
+  {
+    "text": 283,
+    "type": 84,
+    "marks": 284
+  },
+  "Turn a manual, fragmented logistics yard into an AI-driven system that automates operations, tracks assets, detects damage, and enhances security.",
+  [
+    285
+  ],
+  {
+    "type": 157,
+    "attrs": 286
+  },
+  {
+    "color": 159
+  },
+  {
+    "_uid": 288,
+    "links": 289,
+    "title": 296,
+    "content": 298,
+    "component": 160
+  },
+  "13f1cc35-769d-47e4-85b5-55f424ad9480",
+  [
+    290
+  ],
+  {
+    "_uid": 291,
+    "icon": 17,
+    "link": 292,
+    "label": 140,
+    "component": 105
+  },
+  "6645c957-5188-49f8-a4c8-010b591d0130",
+  {
+    "id": 293,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 294,
+    "story": 295
+  },
+  "b6982371-fc3f-4806-85ec-151b7dfece56",
+  "yard-security",
+  {
+    "name": 296,
+    "id": 297,
+    "uuid": 293,
+    "slug": 294,
+    "url": 294,
+    "full_slug": 294,
+    "_stopResolving": 34
+  },
+  "Yard Security",
+  121407129951879,
+  {
+    "type": 75,
+    "content": 299
+  },
+  [
+    300
+  ],
+  {
+    "type": 120,
+    "attrs": 301,
+    "content": 302
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    303
+  ],
+  {
+    "text": 304,
+    "type": 84
+  },
+  "The yard is the most exposed surface of the supply chain. Terminal YOS\u2122 mitigates security risks by binding security,  cargo fraud prevention, and custody with core yard management, delivering the industry's only closed-loop system of record for yard operations.",
+  {
+    "_uid": 306,
+    "links": 307,
+    "title": 316,
+    "content": 317,
+    "component": 160
+  },
+  "eaac3052-bd97-4ef6-835e-28ae066c106d",
+  [
+    308
+  ],
+  {
+    "_uid": 309,
+    "icon": 17,
+    "link": 310,
+    "label": 271,
+    "component": 105
+  },
+  "f4ca424d-588f-4739-a712-76e0d2834f0a",
+  {
+    "id": 311,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 312,
+    "story": 313
+  },
+  "5671241e-69c2-4a8e-8762-0be53bc228f1",
+  "yos-vs-yms",
+  {
+    "name": 314,
+    "id": 315,
+    "uuid": 311,
+    "slug": 312,
+    "url": 312,
+    "full_slug": 312,
+    "_stopResolving": 34
+  },
+  "YOS vs YMS",
+  118042581409567,
+  "YOS vs. YMS",
+  {
+    "type": 75,
+    "content": 318
+  },
+  [
+    319,
+    323
+  ],
+  {
+    "type": 78,
+    "attrs": 320,
+    "content": 321
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    322
+  ],
+  {
+    "text": 316,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 324,
+    "content": 325
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    326
+  ],
+  {
+    "text": 327,
+    "type": 84,
+    "marks": 328
+  },
+  "See how our AI-native and vision-ready Yard Operating System goes beyond traditional Yard Management Systems to provide a complete, end-to-end solution.",
+  [
+    329
+  ],
+  {
+    "type": 157,
+    "attrs": 330
+  },
+  {
+    "color": 159
+  },
+  {
+    "_uid": 332,
+    "links": 333,
+    "title": 426,
+    "content": 427,
+    "component": 160
+  },
+  "b9c32a0c-9ceb-45f4-ae6c-178c79b6b6ae",
+  [
+    334,
+    343,
+    352,
+    361,
+    370,
+    379,
+    389,
+    399,
+    408,
+    417
+  ],
+  {
+    "_uid": 335,
+    "icon": 17,
+    "link": 336,
+    "label": 340,
+    "component": 105
+  },
+  "1f779293-0eb2-445a-8543-a14906911b32",
+  {
+    "id": 337,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 338,
+    "story": 339
+  },
+  "a6159fac-78a5-45c9-871d-227cde466c7d",
+  "top-yard-problems/real-time-visibility",
+  {
+    "name": 340,
+    "id": 341,
+    "uuid": 337,
+    "slug": 342,
+    "url": 338,
+    "full_slug": 338,
+    "_stopResolving": 34
+  },
+  "Real-Time Visibility",
+  119493574230922,
+  "real-time-visibility",
+  {
+    "_uid": 344,
+    "icon": 17,
+    "link": 345,
+    "label": 349,
+    "component": 105
+  },
+  "3d9b24e7-466a-4fff-81e4-3457cbedd910",
+  {
+    "id": 346,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 347,
+    "story": 348
+  },
+  "5a307719-d3dc-4cc6-98e0-189f95f291f1",
+  "top-yard-problems/inefficient-operations",
+  {
+    "name": 349,
+    "id": 350,
+    "uuid": 346,
+    "slug": 351,
+    "url": 347,
+    "full_slug": 347,
+    "_stopResolving": 34
+  },
+  "Inefficient Operations",
+  119494045885336,
+  "inefficient-operations",
+  {
+    "_uid": 353,
+    "icon": 17,
+    "link": 354,
+    "label": 358,
+    "component": 105
+  },
+  "cf742056-3d96-4cc7-814b-3da73c536704",
+  {
+    "id": 355,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 356,
+    "story": 357
+  },
+  "14f36ff3-7619-44fa-a562-14b48a1855f2",
+  "top-yard-problems/high-operational-costs",
+  {
+    "name": 358,
+    "id": 359,
+    "uuid": 355,
+    "slug": 360,
+    "url": 356,
+    "full_slug": 356,
+    "_stopResolving": 34
+  },
+  "High Operational Costs",
+  119499506866383,
+  "high-operational-costs",
+  {
+    "_uid": 362,
+    "icon": 17,
+    "link": 363,
+    "label": 367,
+    "component": 105
+  },
+  "47a33425-a484-4375-bf21-dc45c425b40d",
+  {
+    "id": 364,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 365,
+    "story": 366
+  },
+  "b1836374-b4f0-4863-9316-d699e4ff5ab5",
+  "top-yard-problems/poor-customer-experience",
+  {
+    "name": 367,
+    "id": 368,
+    "uuid": 364,
+    "slug": 369,
+    "url": 365,
+    "full_slug": 365,
+    "_stopResolving": 34
+  },
+  "Poor Customer Experience",
+  120646779309316,
+  "poor-customer-experience",
+  {
+    "_uid": 371,
+    "icon": 17,
+    "link": 372,
+    "label": 376,
+    "component": 105
+  },
+  "d14d0104-6faf-46f2-8bb3-50aceae9618a",
+  {
+    "id": 373,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 374,
+    "story": 375
+  },
+  "2eb4ab13-eb41-402e-84f1-4071144d1591",
+  "top-yard-problems/security-safety-and-fraud",
+  {
+    "name": 376,
+    "id": 377,
+    "uuid": 373,
+    "slug": 378,
+    "url": 374,
+    "full_slug": 374,
+    "_stopResolving": 34
+  },
+  "Security, Safety, and Fraud",
+  120626754448708,
+  "security-safety-and-fraud",
+  {
+    "_uid": 380,
+    "icon": 17,
+    "link": 381,
+    "label": 388,
+    "component": 105
+  },
+  "0193163f-2bdc-47c9-8e5c-08fc28fdfcfd",
+  {
+    "id": 382,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 383,
+    "story": 384
+  },
+  "7a38cdd3-99ed-4ae8-b9ae-bee6676328e9",
+  "top-yard-problems/lack-of-supply-chain-resilience",
+  {
+    "name": 385,
+    "id": 386,
+    "uuid": 382,
+    "slug": 387,
+    "url": 383,
+    "full_slug": 383,
+    "_stopResolving": 34
+  },
+  "Lack of Supply Chain Resilience",
+  120648261696781,
+  "lack-of-supply-chain-resilience",
+  "Supply Chain Resilience",
+  {
+    "_uid": 390,
+    "icon": 17,
+    "link": 391,
+    "label": 398,
+    "component": 105
+  },
+  "d1e0afd4-3f74-4330-9024-72c15f5d18b4",
+  {
+    "id": 392,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 393,
+    "story": 394
+  },
+  "b0523179-b2ce-4162-9a66-47e1fd43f0c2",
+  "top-yard-problems/slow-technology-adoption",
+  {
+    "name": 395,
+    "id": 396,
+    "uuid": 392,
+    "slug": 397,
+    "url": 393,
+    "full_slug": 393,
+    "_stopResolving": 34
+  },
+  "Slow Technology Adoption",
+  120652162243655,
+  "slow-technology-adoption",
+  "Slow Tech Adoption",
+  {
+    "_uid": 400,
+    "icon": 17,
+    "link": 401,
+    "label": 405,
+    "component": 105
+  },
+  "b97de9af-6b35-4b8a-b603-28dd631b7b02",
+  {
+    "id": 402,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 403,
+    "story": 404
+  },
+  "3f782d4b-fa99-4bd0-86d8-3faf4eada96a",
+  "top-yard-problems/meeting-sustainability-targets",
+  {
+    "name": 405,
+    "id": 406,
+    "uuid": 402,
+    "slug": 407,
+    "url": 403,
+    "full_slug": 403,
+    "_stopResolving": 34
+  },
+  "Meeting Sustainability Targets",
+  120650094144574,
+  "meeting-sustainability-targets",
+  {
+    "_uid": 409,
+    "icon": 17,
+    "link": 410,
+    "label": 414,
+    "component": 105
+  },
+  "99025535-fca9-4c3d-ab3d-b5ae7bbf507e",
+  {
+    "id": 411,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 412,
+    "story": 413
+  },
+  "3640332e-07f4-46dc-a880-80c328b2fb7a",
+  "top-yard-problems/labor-shortages-and-workforce-issues",
+  {
+    "name": 414,
+    "id": 415,
+    "uuid": 411,
+    "slug": 416,
+    "url": 412,
+    "full_slug": 412,
+    "_stopResolving": 34
+  },
+  "Labor Shortages and Workforce Issues",
+  120642068966852,
+  "labor-shortages-and-workforce-issues",
+  {
+    "_uid": 418,
+    "icon": 17,
+    "link": 419,
+    "label": 423,
+    "component": 105
+  },
+  "1a5c70a7-541c-4939-acf5-ae1c2215a5a8",
+  {
+    "id": 420,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 421,
+    "story": 422
+  },
+  "fc3614ee-9980-4738-be3a-5ec7a13b3547",
+  "top-yard-problems/lack-of-integration-and-data",
+  {
+    "name": 423,
+    "id": 424,
+    "uuid": 420,
+    "slug": 425,
+    "url": 421,
+    "full_slug": 421,
+    "_stopResolving": 34
+  },
+  "Lack of Integration and Data",
+  120640419847617,
+  "lack-of-integration-and-data",
+  "Top 10 Yard Problems",
+  {
+    "type": 75,
+    "content": 428
+  },
+  [
+    429,
+    433
+  ],
+  {
+    "type": 78,
+    "attrs": 430,
+    "content": 431
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    432
+  ],
+  {
+    "text": 426,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 434,
+    "content": 435
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    436
+  ],
+  {
+    "text": 437,
+    "type": 84,
+    "marks": 438
+  },
+  "We know the yard. Explore the Top 10 challenges in yard logistics today and how Terminal provides specific, effective solutions for each one.",
+  [
+    439
+  ],
+  {
+    "type": 157,
+    "attrs": 440
+  },
+  {
+    "color": 159
+  },
+  {
+    "_uid": 442,
+    "links": 443,
+    "title": 452,
+    "content": 453,
+    "component": 160
+  },
+  "a85d3a92-14dc-44a0-9af8-a0120c5d2dbe",
+  [
+    444
+  ],
+  {
+    "_uid": 445,
+    "icon": 17,
+    "link": 446,
+    "label": 140,
+    "component": 105
+  },
+  "9ec655d0-5e86-47d8-be6d-3d9b1f9d3536",
+  {
+    "id": 447,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 448,
+    "story": 449
+  },
+  "a2354ecd-d8ba-4d92-8814-2d554db0cc9d",
+  "get-more-out-of-your-wms-and-tms",
+  {
+    "name": 450,
+    "id": 451,
+    "uuid": 447,
+    "slug": 448,
+    "url": 448,
+    "full_slug": 448,
+    "_stopResolving": 34
+  },
+  "Get More Out of Your WMS and TMS",
+  121253813967297,
+  "Get More out of TMS/WMS",
+  {
+    "type": 75,
+    "content": 454
+  },
+  [
+    455,
+    459
+  ],
+  {
+    "type": 78,
+    "attrs": 456,
+    "content": 457
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    458
+  ],
+  {
+    "text": 452,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 460,
+    "content": 461
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    462
+  ],
+  {
+    "text": 463,
+    "type": 84,
+    "marks": 464
+  },
+  "Terminal was designed to be a new industry standard in the yard to help unleash the performance and unlock the value and of your existing WMS and TMS systems.",
+  [
+    465
+  ],
+  {
+    "type": 157,
+    "attrs": 466
+  },
+  {
+    "color": 159
+  },
+  "NavigationDropdown",
+  {
+    "_uid": 469,
+    "label": 470,
+    "sections": 471,
+    "component": 467
+  },
+  "6252c9fa-6264-406b-a34a-c09e01c277b8",
+  "Markets",
+  [
+    472,
+    507,
+    587,
+    676,
+    746
+  ],
+  {
+    "_uid": 473,
+    "links": 474,
+    "title": 490,
+    "content": 491,
+    "component": 160
+  },
+  "1696e917-046a-49e7-8c91-efb501da4d7c",
+  [
+    475,
+    480
+  ],
+  {
+    "_uid": 476,
+    "icon": 17,
+    "link": 477,
+    "label": 479,
+    "component": 105
+  },
+  "6041d494-9f6a-47bb-8fea-dbf1ce4c6aee",
+  {
+    "id": 167,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 168,
+    "story": 478
+  },
+  {
+    "name": 170,
+    "id": 171,
+    "uuid": 167,
+    "slug": 168,
+    "url": 168,
+    "full_slug": 168,
+    "_stopResolving": 34
+  },
+  "Enterprise Operations",
+  {
+    "_uid": 481,
+    "icon": 17,
+    "link": 482,
+    "label": 489,
+    "component": 105
+  },
+  "b2b0e687-4e35-4170-9378-2c7b760da2b9",
+  {
+    "id": 483,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 484,
+    "story": 485
+  },
+  "164e7400-b297-42be-a579-369da3cf641d",
+  "markets/terminal-for-medium-sized-operations",
+  {
+    "name": 486,
+    "id": 487,
+    "uuid": 483,
+    "slug": 488,
+    "url": 484,
+    "full_slug": 484,
+    "_stopResolving": 34
+  },
+  "Terminal for Medium-Sized Operations",
+  186013407987344,
+  "terminal-for-medium-sized-operations",
+  "Medium-Sized Operations",
+  "By Size",
+  {
+    "type": 75,
+    "content": 492
+  },
+  [
+    493,
+    498
+  ],
+  {
+    "type": 78,
+    "attrs": 494,
+    "content": 495
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    496
+  ],
+  {
+    "text": 497,
+    "type": 84
+  },
+  "By Size ",
+  {
+    "type": 120,
+    "attrs": 499,
+    "content": 500
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    501
+  ],
+  {
+    "text": 502,
+    "type": 84,
+    "marks": 503
+  },
+  "From medium-sized operations with a handful of yards, to large-enterprises with hundreds of yards under management, Terminal is easily configurable to your unique needs.",
+  [
+    504
+  ],
+  {
+    "type": 157,
+    "attrs": 505
+  },
+  {
+    "color": 506
+  },
+  "#A7A1A1",
+  {
+    "_uid": 508,
+    "links": 509,
+    "title": 571,
+    "content": 572,
+    "component": 160
+  },
+  "ab6f6f97-1cab-4df7-8b50-a83892fc8c1b",
+  [
+    510,
+    519,
+    529,
+    539,
+    548,
+    557,
+    566
+  ],
+  {
+    "_uid": 511,
+    "icon": 17,
+    "link": 512,
+    "label": 516,
+    "component": 105
+  },
+  "4d2207db-3050-4601-8001-c001ca5a4ac6",
+  {
+    "id": 513,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 514,
+    "story": 515
+  },
+  "24b9b49e-c083-4634-bc24-2289c6cdce53",
+  "modules/gate-management",
+  {
+    "name": 516,
+    "id": 517,
+    "uuid": 513,
+    "slug": 518,
+    "url": 514,
+    "full_slug": 514,
+    "_stopResolving": 34
+  },
+  "Gate Management",
+  186480810726358,
+  "gate-management",
+  {
+    "_uid": 520,
+    "icon": 17,
+    "link": 521,
+    "label": 528,
+    "component": 105
+  },
+  "8b0f6085-16e0-45c7-b718-33eedabbdb2e",
+  {
+    "id": 522,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 523,
+    "story": 524
+  },
+  "d5e33c3b-63e3-47cc-9fde-57a36c8cca30",
+  "modules/carrier-risk-assessment-and-driver-id",
+  {
+    "name": 525,
+    "id": 526,
+    "uuid": 522,
+    "slug": 527,
+    "url": 523,
+    "full_slug": 523,
+    "_stopResolving": 34
+  },
+  "Carrier Risk Assessment and Driver ID",
+  195957890628751,
+  "carrier-risk-assessment-and-driver-id",
+  "Carrier Risk Assessment & Driver ID",
+  {
+    "_uid": 530,
+    "icon": 17,
+    "link": 531,
+    "label": 538,
+    "component": 105
+  },
+  "3640e73c-f562-4cda-871c-8fbdeeecf2b3",
+  {
+    "id": 532,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 533,
+    "story": 534
+  },
+  "9d216a8a-6419-45ff-85b5-4afd1fdd000d",
+  "modules/dispatch-and-spotter-orchestration",
+  {
+    "name": 535,
+    "id": 536,
+    "uuid": 532,
+    "slug": 537,
+    "url": 533,
+    "full_slug": 533,
+    "_stopResolving": 34
+  },
+  "Dispatch and Spotter Orchestration",
+  196297560084779,
+  "dispatch-and-spotter-orchestration",
+  "Dispatch & Spotter Orchestration",
+  {
+    "_uid": 540,
+    "icon": 17,
+    "link": 541,
+    "label": 545,
+    "component": 105
+  },
+  "1eaf5e09-574b-475b-b682-127156ff7dac",
+  {
+    "id": 542,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 543,
+    "story": 544
+  },
+  "673b941d-b622-4651-85c3-d7dcd8ef7c68",
+  "modules/yard-visibility",
+  {
+    "name": 545,
+    "id": 546,
+    "uuid": 542,
+    "slug": 547,
+    "url": 543,
+    "full_slug": 543,
+    "_stopResolving": 34
+  },
+  "Yard Visibility",
+  196008762494604,
+  "yard-visibility",
+  {
+    "_uid": 549,
+    "icon": 17,
+    "link": 550,
+    "label": 554,
+    "component": 105
+  },
+  "7465ce97-8bba-4078-909c-838fcd999a42",
+  {
+    "id": 551,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 552,
+    "story": 553
+  },
+  "39aef715-ae19-4d0a-85cc-017160df1fe8",
+  "modules/load-verification",
+  {
+    "name": 554,
+    "id": 555,
+    "uuid": 551,
+    "slug": 556,
+    "url": 552,
+    "full_slug": 552,
+    "_stopResolving": 34
+  },
+  "Load Verification",
+  191718421089201,
+  "load-verification",
+  {
+    "_uid": 558,
+    "icon": 17,
+    "link": 559,
+    "label": 563,
+    "component": 105
+  },
+  "f483554f-34f3-42a2-a43c-a71cf0bdc6e2",
+  {
+    "id": 560,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 561,
+    "story": 562
+  },
+  "1cd2bdc0-f243-457f-ab42-6ce3bbfdd618",
+  "modules/carrier-appointments",
+  {
+    "name": 563,
+    "id": 564,
+    "uuid": 560,
+    "slug": 565,
+    "url": 561,
+    "full_slug": 561,
+    "_stopResolving": 34
+  },
+  "Carrier Appointments",
+  196279501708489,
+  "carrier-appointments",
+  {
+    "_uid": 567,
+    "icon": 17,
+    "link": 568,
+    "label": 570,
+    "component": 105
+  },
+  "6bf8ba7c-c4df-47ec-ad88-d7bb23170cea",
+  {
+    "id": 293,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 294,
+    "story": 569
+  },
+  {
+    "name": 296,
+    "id": 297,
+    "uuid": 293,
+    "slug": 294,
+    "url": 294,
+    "full_slug": 294,
+    "_stopResolving": 34
+  },
+  "End to End Yard Security",
+  "By Need",
+  {
+    "type": 75,
+    "content": 573
+  },
+  [
+    574,
+    579
+  ],
+  {
+    "type": 78,
+    "attrs": 575,
+    "content": 576
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    577
+  ],
+  {
+    "text": 578,
+    "type": 84
+  },
+  "By Need ",
+  {
+    "type": 120,
+    "attrs": 580,
+    "content": 581
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    582
+  ],
+  {
+    "text": 583,
+    "type": 84,
+    "marks": 584
+  },
+  "Powered by AI-Native computer vision, the Terminal Yard Operating System extends beyond traditional yard management. ",
+  [
+    585
+  ],
+  {
+    "type": 157,
+    "attrs": 586
+  },
+  {
+    "color": 506
+  },
+  {
+    "_uid": 588,
+    "links": 589,
+    "title": 660,
+    "content": 661,
+    "component": 160
+  },
+  "3de1de63-3809-4cf3-80c5-5c99f6220bb5",
+  [
+    590,
+    600,
+    610,
+    620,
+    630,
+    640,
+    650
+  ],
+  {
+    "_uid": 591,
+    "icon": 17,
+    "link": 592,
+    "label": 599,
+    "component": 105
+  },
+  "b0dc965b-df44-4890-9ce4-3a5ba996693f",
+  {
+    "id": 593,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 594,
+    "story": 595
+  },
+  "0e83067d-cf32-45a8-b4c2-bac9e6118953",
+  "terminal-for-executive-leadership",
+  {
+    "name": 596,
+    "id": 597,
+    "uuid": 593,
+    "slug": 594,
+    "url": 598,
+    "full_slug": 598,
+    "_stopResolving": 34
+  },
+  "Terminal for Executive Leadership",
+  121687914361009,
+  "markets/terminal-for-executive-leadership",
+  "Executive Leadership",
+  {
+    "_uid": 601,
+    "icon": 17,
+    "link": 602,
+    "label": 609,
+    "component": 105
+  },
+  "b2754228-6152-4db2-b175-c1cdbd6dc1ae",
+  {
+    "id": 603,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 604,
+    "story": 605
+  },
+  "77b5b2fe-12cf-4bd9-97cc-38d7f53b5041",
+  "terminal-for-financial-decision-makers",
+  {
+    "name": 606,
+    "id": 607,
+    "uuid": 603,
+    "slug": 604,
+    "url": 608,
+    "full_slug": 608,
+    "_stopResolving": 34
+  },
+  "Terminal for Financial Decision Makers",
+  121695913843755,
+  "markets/terminal-for-financial-decision-makers",
+  "Financial Decision Makers",
+  {
+    "_uid": 611,
+    "icon": 17,
+    "link": 612,
+    "label": 619,
+    "component": 105
+  },
+  "026e35fe-c324-47e0-b41d-b40d01b128e9",
+  {
+    "id": 613,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 614,
+    "story": 615
+  },
+  "90bd9700-2fbf-43dd-9137-d149a98d91f9",
+  "terminal-for-digital-transformation-innovation-teams",
+  {
+    "name": 616,
+    "id": 617,
+    "uuid": 613,
+    "slug": 614,
+    "url": 618,
+    "full_slug": 618,
+    "_stopResolving": 34
+  },
+  "Terminal for Digital Transformation & Innovation Teams",
+  121706832157310,
+  "markets/terminal-for-digital-transformation-innovation-teams",
+  "Digital Transformation & Innovation",
+  {
+    "_uid": 621,
+    "icon": 17,
+    "link": 622,
+    "label": 629,
+    "component": 105
+  },
+  "df5498f3-541b-44c6-b60e-97106985089e",
+  {
+    "id": 623,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 624,
+    "story": 625
+  },
+  "83e140c8-8387-47a1-bc67-c8b7cf9f65c6",
+  "terminal-for-it-technology-professionals",
+  {
+    "name": 626,
+    "id": 627,
+    "uuid": 623,
+    "slug": 624,
+    "url": 628,
+    "full_slug": 628,
+    "_stopResolving": 34
+  },
+  "Terminal for IT & Technology Professionals",
+  121712378942662,
+  "markets/terminal-for-it-technology-professionals",
+  "IT & Technology Professionals",
+  {
+    "_uid": 631,
+    "icon": 17,
+    "link": 632,
+    "label": 639,
+    "component": 105
+  },
+  "6f9ec1a5-5866-4405-9c73-a26f689b647e",
+  {
+    "id": 633,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 634,
+    "story": 635
+  },
+  "b366971f-8c66-44c4-8402-741477e1543a",
+  "terminal-for-operations-management",
+  {
+    "name": 636,
+    "id": 637,
+    "uuid": 633,
+    "slug": 634,
+    "url": 638,
+    "full_slug": 638,
+    "_stopResolving": 34
+  },
+  "Terminal for Operations Management",
+  121690744772724,
+  "markets/terminal-for-operations-management",
+  "Operations Management",
+  {
+    "_uid": 641,
+    "icon": 17,
+    "link": 642,
+    "label": 649,
+    "component": 105
+  },
+  "6005d6fd-38ee-4354-87e5-dc1b01d3968c",
+  {
+    "id": 643,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 644,
+    "story": 645
+  },
+  "664be22d-6a6d-43d1-83b3-0cc70cef7484",
+  "terminal-for-logistics-specialists",
+  {
+    "name": 646,
+    "id": 647,
+    "uuid": 643,
+    "slug": 644,
+    "url": 648,
+    "full_slug": 648,
+    "_stopResolving": 34
+  },
+  "Terminal for Logistics Specialists",
+  121709997734811,
+  "markets/terminal-for-logistics-specialists",
+  "Logistics Specialists",
+  {
+    "_uid": 651,
+    "icon": 17,
+    "link": 652,
+    "label": 659,
+    "component": 105
+  },
+  "62c3a95d-0b4b-4cd9-94c9-1917bf4ddef9",
+  {
+    "id": 653,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 654,
+    "story": 655
+  },
+  "c33c677c-9aeb-4399-966f-758110525ef5",
+  "terminal-for-frontline-users",
+  {
+    "name": 656,
+    "id": 657,
+    "uuid": 653,
+    "slug": 654,
+    "url": 658,
+    "full_slug": 658,
+    "_stopResolving": 34
+  },
+  "Terminal for Frontline Users",
+  121668854947962,
+  "markets/terminal-for-frontline-users",
+  "Frontline Users",
+  "By Role",
+  {
+    "type": 75,
+    "content": 662
+  },
+  [
+    663,
+    668
+  ],
+  {
+    "type": 78,
+    "attrs": 664,
+    "content": 665
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    666
+  ],
+  {
+    "text": 667,
+    "type": 84
+  },
+  "By Role ",
+  {
+    "type": 120,
+    "attrs": 669,
+    "content": 670
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    671
+  ],
+  {
+    "text": 672,
+    "type": 84,
+    "marks": 673
+  },
+  "From gate to boardroom, Terminal addresses the need of the many different constituents interested in improving yard operations. ",
+  [
+    674
+  ],
+  {
+    "type": 157,
+    "attrs": 675
+  },
+  {
+    "color": 506
+  },
+  {
+    "_uid": 677,
+    "links": 678,
+    "title": 729,
+    "content": 730,
+    "component": 160
+  },
+  "3854e345-3914-4ca9-ab3b-2bba5d1b829e",
+  [
+    679,
+    689,
+    699,
+    709,
+    719
+  ],
+  {
+    "_uid": 680,
+    "icon": 17,
+    "link": 681,
+    "label": 688,
+    "component": 105
+  },
+  "8fbd3c9c-0128-4edb-92b3-9d3e2cd283bb",
+  {
+    "id": 682,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 683,
+    "story": 684
+  },
+  "3d2b05a8-5002-4e1f-b77f-b97ba917664e",
+  "terminal-for-3pls",
+  {
+    "name": 685,
+    "id": 686,
+    "uuid": 682,
+    "slug": 683,
+    "url": 687,
+    "full_slug": 687,
+    "_stopResolving": 34
+  },
+  "Terminal for 3PLs",
+  121645740827815,
+  "markets/terminal-for-3pls",
+  "Third Party Logistics",
+  {
+    "_uid": 690,
+    "icon": 17,
+    "link": 691,
+    "label": 698,
+    "component": 105
+  },
+  "0ca86e11-083b-4705-9f6c-c910df8e3018",
+  {
+    "id": 692,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 693,
+    "story": 694
+  },
+  "8f74556f-9299-488b-82f7-c3b7fec9c38e",
+  "terminal-for-retail-grocery",
+  {
+    "name": 695,
+    "id": 696,
+    "uuid": 692,
+    "slug": 693,
+    "url": 697,
+    "full_slug": 697,
+    "_stopResolving": 34
+  },
+  "Terminal for Retail & Grocery",
+  121716139893702,
+  "markets/terminal-for-retail-grocery",
+  "Retail & Grocery",
+  {
+    "_uid": 700,
+    "icon": 17,
+    "link": 701,
+    "label": 708,
+    "component": 105
+  },
+  "d962abca-65c5-43f9-9e43-87e633a390d6",
+  {
+    "id": 702,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 703,
+    "story": 704
+  },
+  "2f027905-4f1c-4574-a16a-8e79a5820129",
+  "terminal-for-consumer-packaged-goods-cpg-",
+  {
+    "name": 705,
+    "id": 706,
+    "uuid": 702,
+    "slug": 703,
+    "url": 707,
+    "full_slug": 707,
+    "_stopResolving": 34
+  },
+  "Terminal for Consumer Packaged Goods (CPG)",
+  121723162196093,
+  "markets/terminal-for-consumer-packaged-goods-cpg-",
+  "Consumer Packaged Goods",
+  {
+    "_uid": 710,
+    "icon": 17,
+    "link": 711,
+    "label": 718,
+    "component": 105
+  },
+  "c37cb36d-d8ab-42f6-8dec-0f58d0be0ac0",
+  {
+    "id": 712,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 713,
+    "story": 714
+  },
+  "d13d291a-0bae-4538-a36f-7a116e741ab0",
+  "terminal-for-refrigerated-warehousing",
+  {
+    "name": 715,
+    "id": 716,
+    "uuid": 712,
+    "slug": 713,
+    "url": 717,
+    "full_slug": 717,
+    "_stopResolving": 34
+  },
+  "Terminal for Refrigerated Warehousing",
+  121728213216823,
+  "markets/terminal-for-refrigerated-warehousing",
+  "Refrigerated Warehousing",
+  {
+    "_uid": 720,
+    "icon": 17,
+    "link": 721,
+    "label": 728,
+    "component": 105
+  },
+  "820801e3-c871-4143-8342-867cfd65b763",
+  {
+    "id": 722,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 723,
+    "story": 724
+  },
+  "611f0960-8e63-409b-bc7d-dcf229e55c8d",
+  "terminal-for-contract-carriers",
+  {
+    "name": 725,
+    "id": 726,
+    "uuid": 722,
+    "slug": 723,
+    "url": 727,
+    "full_slug": 727,
+    "_stopResolving": 34
+  },
+  "Terminal for Contract Carriers",
+  121731392515907,
+  "markets/terminal-for-contract-carriers",
+  "Contract Carriers",
+  "By Industry",
+  {
+    "type": 75,
+    "content": 731
+  },
+  [
+    732,
+    736
+  ],
+  {
+    "type": 78,
+    "attrs": 733,
+    "content": 734
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    735
+  ],
+  {
+    "text": 729,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 737,
+    "content": 738
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    739,
+    741
+  ],
+  {
+    "type": 740
+  },
+  "hard_break",
+  {
+    "text": 742,
+    "type": 84,
+    "marks": 743
+  },
+  "Terminal's intelligent solutions are engineered to meet the unique and complex operational needs of leading companies across a wide range of industries.",
+  [
+    744
+  ],
+  {
+    "type": 157,
+    "attrs": 745
+  },
+  {
+    "color": 506
+  },
+  {
+    "_uid": 747,
+    "links": 748,
+    "title": 789,
+    "content": 790,
+    "component": 160
+  },
+  "b72b6ca4-111b-4c99-8ae8-ed81308433ff",
+  [
+    749,
+    759,
+    769,
+    779
+  ],
+  {
+    "_uid": 750,
+    "icon": 17,
+    "link": 751,
+    "label": 758,
+    "component": 105
+  },
+  "09bde29b-18b3-4d38-b35a-6a72185c7b2a",
+  {
+    "id": 752,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 753,
+    "story": 754
+  },
+  "76020ecd-64a0-4981-8848-2460239028ca",
+  "terminal-for-warehouse-yards",
+  {
+    "name": 755,
+    "id": 756,
+    "uuid": 752,
+    "slug": 753,
+    "url": 757,
+    "full_slug": 757,
+    "_stopResolving": 34
+  },
+  "Terminal for Warehouse Yards",
+  121658564120915,
+  "markets/terminal-for-warehouse-yards",
+  "Warehouse Yards",
+  {
+    "_uid": 760,
+    "icon": 17,
+    "link": 761,
+    "label": 768,
+    "component": 105
+  },
+  "e829e418-d014-4fe7-bd5a-80553596e9f2",
+  {
+    "id": 762,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 763,
+    "story": 764
+  },
+  "cc0de23d-096c-4fc0-860c-0d1826fd50f5",
+  "terminal-for-manufacturing-facilities",
+  {
+    "name": 765,
+    "id": 766,
+    "uuid": 762,
+    "slug": 763,
+    "url": 767,
+    "full_slug": 767,
+    "_stopResolving": 34
+  },
+  "Terminal for Manufacturing Facilities",
+  121993039966033,
+  "markets/terminal-for-manufacturing-facilities",
+  "Manufacturing Facilities",
+  {
+    "_uid": 770,
+    "icon": 17,
+    "link": 771,
+    "label": 778,
+    "component": 105
+  },
+  "0392edc3-96cc-4363-8583-d889133e288b",
+  {
+    "id": 772,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 773,
+    "story": 774
+  },
+  "2ffe0944-c54f-4913-9d6f-6be6b963ce7e",
+  "terminal-for-drop-lots",
+  {
+    "name": 775,
+    "id": 776,
+    "uuid": 772,
+    "slug": 773,
+    "url": 777,
+    "full_slug": 777,
+    "_stopResolving": 34
+  },
+  "Terminal for Drop Lots",
+  121973782876936,
+  "markets/terminal-for-drop-lots",
+  "Drop Lots",
+  {
+    "_uid": 780,
+    "icon": 17,
+    "link": 781,
+    "label": 788,
+    "component": 105
+  },
+  "3b6faf14-16c9-4ddb-a45e-9cf282488812",
+  {
+    "id": 782,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 783,
+    "story": 784
+  },
+  "c62778fe-7c28-4110-adfd-81b304976119",
+  "terminal-for-maintenance-fueling-depots",
+  {
+    "name": 785,
+    "id": 786,
+    "uuid": 782,
+    "slug": 783,
+    "url": 787,
+    "full_slug": 787,
+    "_stopResolving": 34
+  },
+  "Terminal for Maintenance & Fueling Depots",
+  121996963452360,
+  "markets/terminal-for-maintenance-fueling-depots",
+  "Maintenance & Fueling Depots",
+  "By Facility",
+  {
+    "type": 75,
+    "content": 791
+  },
+  [
+    792,
+    796
+  ],
+  {
+    "type": 78,
+    "attrs": 793,
+    "content": 794
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    795
+  ],
+  {
+    "text": 789,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 797,
+    "content": 798
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    799
+  ],
+  {
+    "text": 800,
+    "type": 84,
+    "marks": 801
+  },
+  "Terminal provides a comprehensive operating system that optimizes efficiency and increases visibility for diverse facility types at scale.",
+  [
+    802
+  ],
+  {
+    "type": 157,
+    "attrs": 803
+  },
+  {
+    "color": 506
+  },
+  {
+    "_uid": 805,
+    "label": 806,
+    "sections": 807,
+    "component": 467
+  },
+  "f5b20eeb-5eac-4b16-a755-0a37557df731",
+  "Featured",
+  [
+    808,
+    851,
+    892,
+    930,
+    968
+  ],
+  {
+    "_uid": 809,
+    "links": 810,
+    "title": 820,
+    "content": 821,
+    "component": 160
+  },
+  "7be77edf-156c-4c40-a742-83f0c3931e37",
+  [
+    811
+  ],
+  {
+    "_uid": 812,
+    "icon": 17,
+    "link": 813,
+    "label": 819,
+    "component": 105
+  },
+  "77ff9c91-7a3a-497d-a140-4fd14c8482f0",
+  {
+    "id": 814,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 815,
+    "story": 816
+  },
+  "37509315-8c44-4d23-8586-ae2d0145aadf",
+  "interactive-highlights-2026-state-of-the-yard-survey",
+  {
+    "name": 817,
+    "id": 818,
+    "uuid": 814,
+    "slug": 815,
+    "url": 815,
+    "full_slug": 815,
+    "_stopResolving": 34
+  },
+  "Interactive Highlights 2026 State of the yard survey",
+  153455463137592,
+  "Explore the Survey",
+  "2026 State of the Yard Survey",
+  {
+    "type": 75,
+    "content": 822
+  },
+  [
+    823,
+    833,
+    842
+  ],
+  {
+    "type": 78,
+    "attrs": 824,
+    "content": 825
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    826
+  ],
+  {
+    "text": 820,
+    "type": 84,
+    "marks": 827
+  },
+  [
+    828,
+    831
+  ],
+  {
+    "type": 157,
+    "attrs": 829
+  },
+  {
+    "color": 830
+  },
+  "#FFFFFF",
+  {
+    "type": 832
+  },
+  "bold",
+  {
+    "type": 120,
+    "attrs": 834,
+    "content": 835
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    836
+  ],
+  {
+    "text": 837,
+    "type": 84,
+    "marks": 838
+  },
+  "Explore interactive insights from 2000 respondents on the current state of yard management: what\u2019s working, what\u2019s not, and where logistics is headed.",
+  [
+    839
+  ],
+  {
+    "type": 157,
+    "attrs": 840
+  },
+  {
+    "color": 841
+  },
+  "#A7A7A7",
+  {
+    "type": 120,
+    "attrs": 843,
+    "content": 844
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    845
+  ],
+  {
+    "type": 846,
+    "attrs": 847
+  },
+  "image",
+  {
+    "id": 848,
+    "alt": 17,
+    "src": 849,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 850
+  },
+  151011554876200,
+  "https://a.storyblok.com/f/337048/1292x1278/b04bc8f650/screenshot-2026-03-03-at-11-05-56-am.png",
+  {},
+  {
+    "_uid": 852,
+    "links": 853,
+    "title": 863,
+    "content": 864,
+    "component": 160
+  },
+  "b3b29d25-9087-4b4f-b4c5-29c7bfa8f171",
+  [
+    854
+  ],
+  {
+    "_uid": 855,
+    "icon": 17,
+    "link": 856,
+    "label": 862,
+    "component": 105
+  },
+  "8822e34f-82eb-4858-9f09-c5e6d05cc63e",
+  {
+    "id": 857,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 858,
+    "story": 859
+  },
+  "73fc7ede-ca3b-4dbe-b769-1b8e56c5729d",
+  "events",
+  {
+    "name": 860,
+    "id": 861,
+    "uuid": 857,
+    "slug": 858,
+    "url": 858,
+    "full_slug": 858,
+    "_stopResolving": 34
+  },
+  "Events",
+  203687289430051,
+  "Terminal on the Road",
+  "2026 Events",
+  {
+    "type": 75,
+    "content": 865
+  },
+  [
+    866,
+    875,
+    883
+  ],
+  {
+    "type": 78,
+    "attrs": 867,
+    "content": 868
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    869
+  ],
+  {
+    "text": 870,
+    "type": 84,
+    "marks": 871
+  },
+  "Meet with Terminal on the Road",
+  [
+    872,
+    874
+  ],
+  {
+    "type": 157,
+    "attrs": 873
+  },
+  {
+    "color": 830
+  },
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 876,
+    "content": 877
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    878
+  ],
+  {
+    "text": 879,
+    "type": 84,
+    "marks": 880
+  },
+  "Meet with Terminal executives and GTM teams on the road at the industry's most compelling events. ",
+  [
+    881
+  ],
+  {
+    "type": 157,
+    "attrs": 882
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 884,
+    "content": 885
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    886
+  ],
+  {
+    "type": 846,
+    "attrs": 887
+  },
+  {
+    "id": 888,
+    "alt": 17,
+    "src": 889,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 890
+  },
+  203720569335048,
+  "https://a.storyblok.com/f/337048/1904x1738/29ce6f78a3/events.png",
+  {
+    "size": 891
+  },
+  "1904x1738",
+  {
+    "_uid": 893,
+    "links": 894,
+    "title": 901,
+    "content": 904,
+    "component": 160
+  },
+  "0a654040-b2e1-498f-908f-6c0bbff40c85",
+  [
+    895
+  ],
+  {
+    "_uid": 896,
+    "icon": 17,
+    "link": 897,
+    "label": 903,
+    "component": 105
+  },
+  "6fad49aa-8eda-405e-941e-6c9fb0ef734c",
+  {
+    "id": 898,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 899,
+    "story": 900
+  },
+  "29a10a9f-7870-4178-b4cf-d0ab45e9c99e",
+  "yard-security-grader",
+  {
+    "name": 901,
+    "id": 902,
+    "uuid": 898,
+    "slug": 899,
+    "url": 899,
+    "full_slug": 899,
+    "_stopResolving": 34
+  },
+  "Yard Security Grader",
+  200084311095313,
+  "Grade your yard security now.",
+  {
+    "type": 75,
+    "content": 905
+  },
+  [
+    906,
+    914,
+    922
+  ],
+  {
+    "type": 78,
+    "attrs": 907,
+    "content": 908
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    909
+  ],
+  {
+    "text": 901,
+    "type": 84,
+    "marks": 910
+  },
+  [
+    911,
+    913
+  ],
+  {
+    "type": 157,
+    "attrs": 912
+  },
+  {
+    "color": 830
+  },
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 915,
+    "content": 916
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    917
+  ],
+  {
+    "text": 918,
+    "type": 84,
+    "marks": 919
+  },
+  "Fill our an interactive questionnaire to grade your yard security capabilities across 5 distinct layers. Download a detailed report. ",
+  [
+    920
+  ],
+  {
+    "type": 157,
+    "attrs": 921
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 923,
+    "content": 924
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    925
+  ],
+  {
+    "type": 846,
+    "attrs": 926
+  },
+  {
+    "id": 927,
+    "alt": 17,
+    "src": 928,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 929
+  },
+  200934573925455,
+  "https://a.storyblok.com/f/337048/1650x902/a1d8281708/screenshot-2026-07-22-at-2-44-29-pm.png",
+  {
+    "alt": 17,
+    "title": 17,
+    "source": 17,
+    "copyright": 17
+  },
+  {
+    "_uid": 931,
+    "links": 932,
+    "title": 939,
+    "content": 942,
+    "component": 160
+  },
+  "ff1268ba-2048-41e9-b634-f3acdf7dabc8",
+  [
+    933
+  ],
+  {
+    "_uid": 934,
+    "icon": 17,
+    "link": 935,
+    "label": 941,
+    "component": 105
+  },
+  "c918f18f-3c35-4ba3-a3e5-76a7486d97e1",
+  {
+    "id": 936,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 937,
+    "story": 938
+  },
+  "66933761-8093-4744-9f53-5eec0590bc40",
+  "yard-efficiency-calculator",
+  {
+    "name": 939,
+    "id": 940,
+    "uuid": 936,
+    "slug": 937,
+    "url": 937,
+    "full_slug": 937,
+    "_stopResolving": 34
+  },
+  "Yard Efficiency Calculator",
+  148128622170157,
+  "Go to Calculator",
+  {
+    "type": 75,
+    "content": 943
+  },
+  [
+    944,
+    952,
+    960
+  ],
+  {
+    "type": 78,
+    "attrs": 945,
+    "content": 946
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    947
+  ],
+  {
+    "text": 939,
+    "type": 84,
+    "marks": 948
+  },
+  [
+    949,
+    951
+  ],
+  {
+    "type": 157,
+    "attrs": 950
+  },
+  {
+    "color": 830
+  },
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 953,
+    "content": 954
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    955
+  ],
+  {
+    "text": 956,
+    "type": 84,
+    "marks": 957
+  },
+  "See exactly how much you could save. Get real, customized results in seconds based on your current yard operations.",
+  [
+    958
+  ],
+  {
+    "type": 157,
+    "attrs": 959
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 961,
+    "content": 962
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    963
+  ],
+  {
+    "type": 846,
+    "attrs": 964
+  },
+  {
+    "id": 965,
+    "alt": 17,
+    "src": 966,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 967
+  },
+  150429552955191,
+  "https://a.storyblok.com/f/337048/1369x1176/f88dc2dede/terminal-industries-com_-1.webp",
+  {},
+  {
+    "_uid": 969,
+    "links": 970,
+    "title": 981,
+    "content": 982,
+    "component": 160
+  },
+  "7556a339-6256-4b88-abd5-3274919d8150",
+  [
+    971
+  ],
+  {
+    "_uid": 972,
+    "icon": 17,
+    "link": 973,
+    "label": 980,
+    "component": 105
+  },
+  "fb955e6a-ecb1-4981-a30f-9cc82709fbde",
+  {
+    "id": 974,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 975,
+    "story": 976
+  },
+  "a3cf688e-d111-4c7d-8e26-98c67465c670",
+  "all-resources/lights-out-yard-episode-5",
+  {
+    "name": 977,
+    "id": 978,
+    "uuid": 974,
+    "slug": 979,
+    "url": 975,
+    "full_slug": 975,
+    "_stopResolving": 34
+  },
+  "Lights Out Yard: Episode 5 ",
+  185393206209516,
+  "lights-out-yard-episode-5",
+  "Register Today",
+  "Lights-Out Yard Webinar",
+  {
+    "type": 75,
+    "content": 983
+  },
+  [
+    984,
+    992,
+    1000
+  ],
+  {
+    "type": 78,
+    "attrs": 985,
+    "content": 986
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    987
+  ],
+  {
+    "text": 981,
+    "type": 84,
+    "marks": 988
+  },
+  [
+    989,
+    991
+  ],
+  {
+    "type": 157,
+    "attrs": 990
+  },
+  {
+    "color": 830
+  },
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 993,
+    "content": 994
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    995
+  ],
+  {
+    "text": 996,
+    "type": 84,
+    "marks": 997
+  },
+  "Tune in monthly for real conversations on supply chain challenges, new technology, and the role of AI in modern yard operations.",
+  [
+    998
+  ],
+  {
+    "type": 157,
+    "attrs": 999
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1001,
+    "content": 1002
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1003
+  ],
+  {
+    "type": 846,
+    "attrs": 1004
+  },
+  {
+    "id": 1005,
+    "alt": 17,
+    "src": 1006,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1007
+  },
+  205218201015755,
+  "https://a.storyblok.com/f/337048/1886x1052/debfa63227/screenshot-2026-08-03-at-4-14-00-pm.png",
+  {
+    "size": 1008
+  },
+  "1886x1052",
+  {
+    "_uid": 1010,
+    "label": 1011,
+    "sections": 1012,
+    "component": 467
+  },
+  "42592081-697a-439d-a15e-4a418f3fc04f",
+  "Resources",
+  [
+    1013,
+    1046,
+    1076,
+    1107,
+    1138,
+    1168,
+    1200,
+    1228,
+    1267,
+    1294
+  ],
+  {
+    "_uid": 1014,
+    "links": 1015,
+    "title": 1011,
+    "content": 1024,
+    "component": 160
+  },
+  "1ea8748b-648d-4dbe-b79b-8f269396e3c4",
+  [
+    1016
+  ],
+  {
+    "_uid": 1017,
+    "icon": 17,
+    "link": 1018,
+    "label": 1023,
+    "component": 105
+  },
+  "a34a83c8-27b9-4e96-95f2-6602edd78af0",
+  {
+    "id": 1019,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 1020,
+    "story": 1021
+  },
+  "7ecf6888-6eb3-402d-833f-d1a3db68c0cf",
+  "resources",
+  {
+    "name": 1011,
+    "id": 1022,
+    "uuid": 1019,
+    "slug": 1020,
+    "url": 1020,
+    "full_slug": 1020,
+    "_stopResolving": 34
+  },
+  85808357017467,
+  "All Resources",
+  {
+    "type": 75,
+    "content": 1025
+  },
+  [
+    1026,
+    1030
+  ],
+  {
+    "type": 78,
+    "attrs": 1027,
+    "content": 1028
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1029
+  ],
+  {
+    "text": 1023,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 1031,
+    "content": 1032
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1033,
+    1038,
+    1039,
+    1040,
+    1045
+  ],
+  {
+    "text": 1034,
+    "type": 84,
+    "marks": 1035
+  },
+  "Access our full collection of news, press, podcasts, videos, case studies, blogs,  webinars, and more.",
+  [
+    1036
+  ],
+  {
+    "type": 157,
+    "attrs": 1037
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 740
+  },
+  {
+    "type": 740
+  },
+  {
+    "type": 846,
+    "attrs": 1041
+  },
+  {
+    "id": 1042,
+    "alt": 17,
+    "src": 1043,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1044
+  },
+  159588917435522,
+  "https://a.storyblok.com/f/337048/1220x858/9d0e2e740e/resources.png",
+  {},
+  {
+    "type": 740
+  },
+  {
+    "_uid": 1047,
+    "links": 1048,
+    "title": 1053,
+    "content": 1054,
+    "component": 160
+  },
+  "1d07a90d-6ac6-4dcb-b075-5d3c5f588ec6",
+  [
+    1049
+  ],
+  {
+    "_uid": 1050,
+    "icon": 17,
+    "link": 1051,
+    "label": 140,
+    "component": 105
+  },
+  "eabe157b-0c6d-4903-8de8-82316f4f795d",
+  {
+    "id": 17,
+    "url": 1052,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 1052
+  },
+  "/resources/press-releases",
+  "Press Releases",
+  {
+    "type": 75,
+    "content": 1055
+  },
+  [
+    1056,
+    1060,
+    1068
+  ],
+  {
+    "type": 78,
+    "attrs": 1057,
+    "content": 1058
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1059
+  ],
+  {
+    "text": 1053,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 1061,
+    "content": 1062
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1063
+  ],
+  {
+    "text": 1064,
+    "type": 84,
+    "marks": 1065
+  },
+  "Explore our latest press releases covering product launches, company updates, and key developments.",
+  [
+    1066
+  ],
+  {
+    "type": 157,
+    "attrs": 1067
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1069,
+    "content": 1070
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1071
+  ],
+  {
+    "type": 846,
+    "attrs": 1072
+  },
+  {
+    "id": 1073,
+    "alt": 17,
+    "src": 1074,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1075
+  },
+  188887733653911,
+  "https://a.storyblok.com/f/337048/1724x1092/2ee54cc703/security-pr-social-post-1.jpg",
+  {},
+  {
+    "_uid": 1077,
+    "links": 1078,
+    "title": 1083,
+    "content": 1084,
+    "component": 160
+  },
+  "84d153a6-948b-4e36-bb34-2bd249e32c1b",
+  [
+    1079
+  ],
+  {
+    "_uid": 1080,
+    "icon": 17,
+    "link": 1081,
+    "label": 140,
+    "component": 105
+  },
+  "1ac6b6f0-b71d-44b7-9be3-73848da01a01",
+  {
+    "id": 17,
+    "url": 1082,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 1082
+  },
+  "/resources/podcasts-articles",
+  "Podcasts & Articles",
+  {
+    "type": 75,
+    "content": 1085
+  },
+  [
+    1086,
+    1090,
+    1098
+  ],
+  {
+    "type": 78,
+    "attrs": 1087,
+    "content": 1088
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1089
+  ],
+  {
+    "text": 1083,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 1091,
+    "content": 1092
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1093
+  ],
+  {
+    "text": 1094,
+    "type": 84,
+    "marks": 1095
+  },
+  "Explore thought-provoking discussions featuring our team and top voices across the industry.",
+  [
+    1096
+  ],
+  {
+    "type": 157,
+    "attrs": 1097
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1099,
+    "content": 1100
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1101
+  ],
+  {
+    "type": 846,
+    "attrs": 1102
+  },
+  {
+    "id": 1103,
+    "alt": 17,
+    "src": 1104,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1105
+  },
+  158062612571678,
+  "https://a.storyblok.com/f/337048/846x790/c7755afd9f/ltsc.png",
+  {
+    "size": 1106
+  },
+  "846x688",
+  {
+    "_uid": 1108,
+    "links": 1109,
+    "title": 1115,
+    "content": 1116,
+    "component": 160
+  },
+  "bb0df6a0-4cb7-4580-ac49-59f6ae1631a0",
+  [
+    1110
+  ],
+  {
+    "_uid": 1111,
+    "icon": 17,
+    "link": 1112,
+    "label": 1114,
+    "component": 105
+  },
+  "f17d0e7a-eed1-4543-bf28-727c66f1e06d",
+  {
+    "id": 17,
+    "url": 1113,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 1113
+  },
+  "/resources/videos",
+  "Watch Now",
+  "Videos",
+  {
+    "type": 75,
+    "content": 1117
+  },
+  [
+    1118,
+    1122,
+    1130
+  ],
+  {
+    "type": 78,
+    "attrs": 1119,
+    "content": 1120
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1121
+  ],
+  {
+    "text": 1115,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 1123,
+    "content": 1124
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1125
+  ],
+  {
+    "text": 1126,
+    "type": 84,
+    "marks": 1127
+  },
+  "Watch videos of our computer vision, AI technology, and yard operations at work in real environments.",
+  [
+    1128
+  ],
+  {
+    "type": 157,
+    "attrs": 1129
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1131,
+    "content": 1132
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1133
+  ],
+  {
+    "type": 846,
+    "attrs": 1134
+  },
+  {
+    "id": 1135,
+    "alt": 17,
+    "src": 1136,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1137
+  },
+  69254781091203,
+  "https://a.storyblok.com/f/337048/x/8e06b95cb7/fleetowner.avif",
+  {},
+  {
+    "_uid": 1139,
+    "links": 1140,
+    "title": 1145,
+    "content": 1146,
+    "component": 160
+  },
+  "6ae46954-8226-4e45-ac6f-ebb18b887a98",
+  [
+    1141
+  ],
+  {
+    "_uid": 1142,
+    "icon": 17,
+    "link": 1143,
+    "label": 140,
+    "component": 105
+  },
+  "1f3c0b57-0ce8-4fbd-b39d-459e51ad63bc",
+  {
+    "id": 17,
+    "url": 1144,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 1144
+  },
+  "/resources/blogs",
+  "Blogs",
+  {
+    "type": 75,
+    "content": 1147
+  },
+  [
+    1148,
+    1152,
+    1160
+  ],
+  {
+    "type": 78,
+    "attrs": 1149,
+    "content": 1150
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1151
+  ],
+  {
+    "text": 1145,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 1153,
+    "content": 1154
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1155
+  ],
+  {
+    "text": 1156,
+    "type": 84,
+    "marks": 1157
+  },
+  "Read insights, analysis, and opinions from leaders driving the future of supply chain and yard operations.",
+  [
+    1158
+  ],
+  {
+    "type": 157,
+    "attrs": 1159
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1161,
+    "content": 1162
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1163
+  ],
+  {
+    "type": 846,
+    "attrs": 1164
+  },
+  {
+    "id": 1165,
+    "alt": 17,
+    "src": 1166,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1167
+  },
+  92492814314790,
+  "https://a.storyblok.com/f/337048/1658x1208/06b3dc0e03/j.jpg",
+  {},
+  {
+    "_uid": 1169,
+    "links": 1170,
+    "title": 1176,
+    "content": 1177,
+    "component": 160
+  },
+  "000d7ef0-8286-4f53-b963-bc8a6c841ccf",
+  [
+    1171
+  ],
+  {
+    "_uid": 1172,
+    "icon": 17,
+    "link": 1173,
+    "label": 1175,
+    "component": 105
+  },
+  "ea82f1c4-6dcc-4e97-95bd-75488e6ff50c",
+  {
+    "id": 17,
+    "url": 1174,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 1174
+  },
+  "https://terminal-industries.com/resources/case-studies",
+  "Read More ",
+  "Case Studies ",
+  {
+    "type": 75,
+    "content": 1178
+  },
+  [
+    1179,
+    1184,
+    1192
+  ],
+  {
+    "type": 78,
+    "attrs": 1180,
+    "content": 1181
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1182
+  ],
+  {
+    "text": 1183,
+    "type": 84
+  },
+  "Case Studies",
+  {
+    "type": 120,
+    "attrs": 1185,
+    "content": 1186
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1187
+  ],
+  {
+    "text": 1188,
+    "type": 84,
+    "marks": 1189
+  },
+  "Read case studies from leading supply chain teams and the results they\u2019ve achieved with our platform.",
+  [
+    1190
+  ],
+  {
+    "type": 157,
+    "attrs": 1191
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1193,
+    "content": 1194
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1195
+  ],
+  {
+    "type": 846,
+    "attrs": 1196
+  },
+  {
+    "id": 1197,
+    "alt": 17,
+    "src": 1198,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1199
+  },
+  148523675400492,
+  "https://a.storyblok.com/f/337048/936x844/196d93a0e7/peer.png",
+  {},
+  {
+    "_uid": 1201,
+    "links": 1202,
+    "title": 1208,
+    "content": 1209,
+    "component": 160
+  },
+  "630e65d4-41b2-4c61-a273-eaadd4cd5454",
+  [
+    1203
+  ],
+  {
+    "_uid": 1204,
+    "icon": 17,
+    "link": 1205,
+    "label": 1207,
+    "component": 105
+  },
+  "52490164-ada8-42e7-90a6-5d2ffd0e801a",
+  {
+    "id": 17,
+    "url": 1206,
+    "linktype": 20,
+    "fieldtype": 21,
+    "cached_url": 1206
+  },
+  "https://terminal-industries.com/resources/webinars",
+  "Check them out!",
+  "Webinars",
+  {
+    "type": 75,
+    "content": 1210
+  },
+  [
+    1211,
+    1215,
+    1222
+  ],
+  {
+    "type": 78,
+    "attrs": 1212,
+    "content": 1213
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1214
+  ],
+  {
+    "text": 981,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 1216,
+    "content": 1217
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1218
+  ],
+  {
+    "text": 996,
+    "type": 84,
+    "marks": 1219
+  },
+  [
+    1220
+  ],
+  {
+    "type": 157,
+    "attrs": 1221
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1223,
+    "content": 1224
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1225
+  ],
+  {
+    "type": 846,
+    "attrs": 1226
+  },
+  {
+    "id": 1005,
+    "alt": 17,
+    "src": 1006,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1227
+  },
+  {
+    "size": 1008
+  },
+  {
+    "_uid": 1229,
+    "links": 1230,
+    "title": 939,
+    "content": 1235,
+    "component": 160
+  },
+  "c28b7670-b6ef-44f1-91ea-2aa5228d60ff",
+  [
+    1231
+  ],
+  {
+    "_uid": 1232,
+    "icon": 17,
+    "link": 1233,
+    "label": 941,
+    "component": 105
+  },
+  "4f18f14d-97a3-4f6e-b98e-80afa94a026c",
+  {
+    "id": 936,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 937,
+    "story": 1234
+  },
+  {
+    "name": 939,
+    "id": 940,
+    "uuid": 936,
+    "slug": 937,
+    "url": 937,
+    "full_slug": 937,
+    "_stopResolving": 34
+  },
+  {
+    "type": 75,
+    "content": 1236
+  },
+  [
+    1237,
+    1245,
+    1253,
+    1261
+  ],
+  {
+    "type": 78,
+    "attrs": 1238,
+    "content": 1239
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1240
+  ],
+  {
+    "text": 939,
+    "type": 84,
+    "marks": 1241
+  },
+  [
+    1242,
+    1244
+  ],
+  {
+    "type": 157,
+    "attrs": 1243
+  },
+  {
+    "color": 830
+  },
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 1246,
+    "content": 1247
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1248
+  ],
+  {
+    "text": 1249,
+    "type": 84,
+    "marks": 1250
+  },
+  "See exactly how much you could save.",
+  [
+    1251
+  ],
+  {
+    "type": 157,
+    "attrs": 1252
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1254,
+    "content": 1255
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1256
+  ],
+  {
+    "text": 1257,
+    "type": 84,
+    "marks": 1258
+  },
+  "Get real, customized results in seconds based on your current yard operations. ",
+  [
+    1259
+  ],
+  {
+    "type": 157,
+    "attrs": 1260
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1262,
+    "content": 1263
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1264
+  ],
+  {
+    "type": 846,
+    "attrs": 1265
+  },
+  {
+    "id": 965,
+    "alt": 17,
+    "src": 966,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1266
+  },
+  {},
+  {
+    "_uid": 1268,
+    "links": 1269,
+    "title": 820,
+    "content": 1274,
+    "component": 160
+  },
+  "a747632a-a1fb-476c-9860-da3efb142af6",
+  [
+    1270
+  ],
+  {
+    "_uid": 1271,
+    "icon": 17,
+    "link": 1272,
+    "label": 819,
+    "component": 105
+  },
+  "d3d96119-11f4-4146-b7df-6daef70657a9",
+  {
+    "id": 814,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 815,
+    "story": 1273
+  },
+  {
+    "name": 817,
+    "id": 818,
+    "uuid": 814,
+    "slug": 815,
+    "url": 815,
+    "full_slug": 815,
+    "_stopResolving": 34
+  },
+  {
+    "type": 75,
+    "content": 1275
+  },
+  [
+    1276,
+    1280,
+    1288
+  ],
+  {
+    "type": 78,
+    "attrs": 1277,
+    "content": 1278
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1279
+  ],
+  {
+    "text": 820,
+    "type": 84
+  },
+  {
+    "type": 120,
+    "attrs": 1281,
+    "content": 1282
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1283
+  ],
+  {
+    "text": 1284,
+    "type": 84,
+    "marks": 1285
+  },
+  "Explore interactive insights from 2,000 respondents on the current state of yard management: what's working, what's not, and where things are headed.",
+  [
+    1286
+  ],
+  {
+    "type": 157,
+    "attrs": 1287
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1289,
+    "content": 1290
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1291
+  ],
+  {
+    "type": 846,
+    "attrs": 1292
+  },
+  {
+    "id": 848,
+    "alt": 17,
+    "src": 849,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1293
+  },
+  {},
+  {
+    "_uid": 1295,
+    "links": 1296,
+    "title": 901,
+    "content": 1301,
+    "component": 160
+  },
+  "47c72d87-097c-4625-9ad8-e6eca27a2834",
+  [
+    1297
+  ],
+  {
+    "_uid": 1298,
+    "icon": 17,
+    "link": 1299,
+    "label": 903,
+    "component": 105
+  },
+  "082fe225-55a0-4aec-955c-44a19c39f7dc",
+  {
+    "id": 898,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 899,
+    "story": 1300
+  },
+  {
+    "name": 901,
+    "id": 902,
+    "uuid": 898,
+    "slug": 899,
+    "url": 899,
+    "full_slug": 899,
+    "_stopResolving": 34
+  },
+  {
+    "type": 75,
+    "content": 1302
+  },
+  [
+    1303,
+    1311,
+    1318
+  ],
+  {
+    "type": 78,
+    "attrs": 1304,
+    "content": 1305
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1306
+  ],
+  {
+    "text": 820,
+    "type": 84,
+    "marks": 1307
+  },
+  [
+    1308,
+    1310
+  ],
+  {
+    "type": 157,
+    "attrs": 1309
+  },
+  {
+    "color": 830
+  },
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 1312,
+    "content": 1313
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1314
+  ],
+  {
+    "text": 918,
+    "type": 84,
+    "marks": 1315
+  },
+  [
+    1316
+  ],
+  {
+    "type": 157,
+    "attrs": 1317
+  },
+  {
+    "color": 841
+  },
+  {
+    "type": 120,
+    "attrs": 1319,
+    "content": 1320
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1321
+  ],
+  {
+    "type": 846,
+    "attrs": 1322
+  },
+  {
+    "id": 927,
+    "alt": 17,
+    "src": 928,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 1323
+  },
+  {
+    "alt": 17,
+    "title": 17,
+    "source": 17,
+    "copyright": 17
+  },
+  {
+    "_uid": 1325,
+    "icon": 17,
+    "link": 1326,
+    "label": 1330,
+    "component": 105
+  },
+  "c45865d4-55e5-4f7d-97b3-4958316111ce",
+  {
+    "id": 1327,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 1328,
+    "story": 1329
+  },
+  "9eef17ea-e107-40cf-a960-0862c13d2fc7",
+  "about",
+  {
+    "name": 1330,
+    "id": 1331,
+    "uuid": 1327,
+    "slug": 1328,
+    "url": 1328,
+    "full_slug": 1328,
+    "_stopResolving": 34
+  },
+  "About",
+  662525477,
+  {
+    "id": 1333,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1334,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1336,
+    "is_external_url": 58
+  },
+  22045602,
+  "https://a.storyblok.com/f/337048/1600x960/af6630c057/social-image.webp",
+  "asset",
+  {},
+  "Role or position *",
+  {
+    "id": 40,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 41,
+    "story": 1339
+  },
+  {
+    "name": 43,
+    "id": 44,
+    "uuid": 40,
+    "slug": 41,
+    "url": 41,
+    "full_slug": 41,
+    "_stopResolving": 34
+  },
+  "Take charge of your yard",
+  {
+    "id": 40,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 41,
+    "story": 1342
+  },
+  {
+    "name": 43,
+    "id": 44,
+    "uuid": 40,
+    "slug": 41,
+    "url": 41,
+    "full_slug": 41,
+    "_stopResolving": 34
+  },
+  "Follow us today.",
+  [
+    1345,
+    1349,
+    1353
+  ],
+  {
+    "_uid": 1346,
+    "link": 1347,
+    "label": 1330,
+    "component": 105
+  },
+  "fc0b7ddd-2001-47e4-8747-025c739dbcd0",
+  {
+    "id": 1327,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 1328,
+    "story": 1348
+  },
+  {
+    "name": 1330,
+    "id": 1331,
+    "uuid": 1327,
+    "slug": 1328,
+    "url": 1328,
+    "full_slug": 1328,
+    "_stopResolving": 34
+  },
+  {
+    "_uid": 1350,
+    "icon": 17,
+    "link": 1351,
+    "label": 1011,
+    "component": 105
+  },
+  "a7b2f5a4-87e9-43d4-a2a7-34208d382f57",
+  {
+    "id": 1019,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 1020,
+    "story": 1352
+  },
+  {
+    "name": 1011,
+    "id": 1022,
+    "uuid": 1019,
+    "slug": 1020,
+    "url": 1020,
+    "full_slug": 1020,
+    "_stopResolving": 34
+  },
+  {
+    "_uid": 1354,
+    "icon": 17,
+    "link": 1355,
+    "label": 43,
+    "component": 105
+  },
+  "4a2a4fd3-1b5f-43bb-9a00-1d99b66bb6a3",
+  {
+    "id": 40,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 41,
+    "story": 1356
+  },
+  {
+    "name": 43,
+    "id": 44,
+    "uuid": 40,
+    "slug": 41,
+    "url": 41,
+    "full_slug": 41,
+    "_stopResolving": 34
+  },
+  "Ready for your yard of the future? ",
+  "Full Name *",
+  "How can we help?",
+  [
+    1361,
+    1371,
+    1376,
+    1380
+  ],
+  {
+    "_uid": 1362,
+    "icon": 17,
+    "link": 1363,
+    "label": 1370,
+    "component": 105
+  },
+  "37011c42-cbb1-4531-878d-8024f4e61c91",
+  {
+    "id": 1364,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 1365,
+    "story": 1366
+  },
+  "8762d420-f6f4-49a7-8188-ec3afd857497",
+  "home",
+  {
+    "name": 1367,
+    "id": 1368,
+    "uuid": 1364,
+    "slug": 1365,
+    "url": 1369,
+    "full_slug": 1365,
+    "_stopResolving": 34
+  },
+  "Home",
+  662502919,
+  "/",
+  "Homepage",
+  {
+    "_uid": 1372,
+    "icon": 17,
+    "link": 1373,
+    "label": 1375,
+    "component": 105
+  },
+  "7bfcce67-b043-4b52-9860-0159f0f1d1b0",
+  {
+    "id": 167,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 168,
+    "story": 1374
+  },
+  {
+    "name": 170,
+    "id": 171,
+    "uuid": 167,
+    "slug": 168,
+    "url": 168,
+    "full_slug": 168,
+    "_stopResolving": 34
+  },
+  "Yard Operating System",
+  {
+    "_uid": 1377,
+    "icon": 17,
+    "link": 1378,
+    "label": 187,
+    "component": 105
+  },
+  "1ae5a517-1750-432a-8537-af1481a54e28",
+  {
+    "id": 184,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 189,
+    "story": 1379
+  },
+  {
+    "name": 187,
+    "id": 188,
+    "uuid": 184,
+    "slug": 189,
+    "url": 189,
+    "full_slug": 189,
+    "_stopResolving": 34
+  },
+  {
+    "_uid": 1381,
+    "icon": 17,
+    "link": 1382,
+    "label": 939,
+    "component": 105
+  },
+  "3277ef11-2975-45d2-aa5d-531aad2e5475",
+  {
+    "id": 936,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 937,
+    "story": 1383
+  },
+  {
+    "name": 939,
+    "id": 940,
+    "uuid": 936,
+    "slug": 937,
+    "url": 937,
+    "full_slug": 937,
+    "_stopResolving": 34
+  },
+  "(Name)",
+  0,
+  [],
+  "d1ab5439-edb7-464c-96f6-44390d25561b",
+  "2025-05-01T08:03:55.244Z",
+  "default",
+  [],
+  1795111167,
+  [],
+  [
+    1394,
+    1395,
+    1396,
+    1397,
+    1398,
+    1399,
+    1400,
+    1401,
+    1402,
+    1403,
+    1404,
+    1405,
+    1406,
+    1407,
+    1408,
+    1409,
+    1410,
+    1411,
+    1412,
+    1413,
+    1414,
+    1415,
+    1416,
+    1417,
+    1418,
+    1419,
+    1420,
+    1421,
+    1422,
+    1423,
+    1424,
+    1425,
+    1426,
+    1427,
+    1428,
+    1429,
+    1430,
+    1431,
+    1432,
+    1433,
+    1434,
+    1435,
+    1436,
+    1437,
+    1438,
+    1439,
+    1440,
+    1441,
+    1442,
+    1443,
+    1444,
+    1445,
+    1446,
+    1447,
+    1448
+  ],
+  {
+    "name": 179,
+    "id": 180,
+    "uuid": 176,
+    "slug": 177,
+    "url": 177,
+    "full_slug": 177
+  },
+  {
+    "name": 32,
+    "id": 33,
+    "uuid": 28,
+    "slug": 30,
+    "url": 30,
+    "full_slug": 30
+  },
+  {
+    "name": 596,
+    "id": 597,
+    "uuid": 593,
+    "slug": 594,
+    "url": 598,
+    "full_slug": 598
+  },
+  {
+    "name": 358,
+    "id": 359,
+    "uuid": 355,
+    "slug": 360,
+    "url": 356,
+    "full_slug": 356
+  },
+  {
+    "name": 486,
+    "id": 487,
+    "uuid": 483,
+    "slug": 488,
+    "url": 484,
+    "full_slug": 484
+  },
+  {
+    "name": 563,
+    "id": 564,
+    "uuid": 560,
+    "slug": 565,
+    "url": 561,
+    "full_slug": 561
+  },
+  {
+    "name": 516,
+    "id": 517,
+    "uuid": 513,
+    "slug": 518,
+    "url": 514,
+    "full_slug": 514
+  },
+  {
+    "name": 221,
+    "id": 222,
+    "uuid": 218,
+    "slug": 219,
+    "url": 219,
+    "full_slug": 219
+  },
+  {
+    "name": 213,
+    "id": 214,
+    "uuid": 210,
+    "slug": 211,
+    "url": 211,
+    "full_slug": 211
+  },
+  {
+    "name": 901,
+    "id": 902,
+    "uuid": 898,
+    "slug": 899,
+    "url": 899,
+    "full_slug": 899
+  },
+  {
+    "name": 269,
+    "id": 270,
+    "uuid": 266,
+    "slug": 267,
+    "url": 267,
+    "full_slug": 267
+  },
+  {
+    "name": 43,
+    "id": 44,
+    "uuid": 40,
+    "slug": 41,
+    "url": 41,
+    "full_slug": 41
+  },
+  {
+    "name": 376,
+    "id": 377,
+    "uuid": 373,
+    "slug": 378,
+    "url": 374,
+    "full_slug": 374
+  },
+  {
+    "name": 705,
+    "id": 706,
+    "uuid": 702,
+    "slug": 703,
+    "url": 707,
+    "full_slug": 707
+  },
+  {
+    "name": 775,
+    "id": 776,
+    "uuid": 772,
+    "slug": 773,
+    "url": 777,
+    "full_slug": 777
+  },
+  {
+    "name": 138,
+    "id": 139,
+    "uuid": 135,
+    "slug": 136,
+    "url": 136,
+    "full_slug": 136
+  },
+  {
+    "name": 414,
+    "id": 415,
+    "uuid": 411,
+    "slug": 416,
+    "url": 412,
+    "full_slug": 412
+  },
+  {
+    "name": 817,
+    "id": 818,
+    "uuid": 814,
+    "slug": 815,
+    "url": 815,
+    "full_slug": 815
+  },
+  {
+    "name": 554,
+    "id": 555,
+    "uuid": 551,
+    "slug": 556,
+    "url": 552,
+    "full_slug": 552
+  },
+  {
+    "name": 685,
+    "id": 686,
+    "uuid": 682,
+    "slug": 683,
+    "url": 687,
+    "full_slug": 687
+  },
+  {
+    "name": 405,
+    "id": 406,
+    "uuid": 402,
+    "slug": 407,
+    "url": 403,
+    "full_slug": 403
+  },
+  {
+    "name": 314,
+    "id": 315,
+    "uuid": 311,
+    "slug": 312,
+    "url": 312,
+    "full_slug": 312
+  },
+  {
+    "name": 349,
+    "id": 350,
+    "uuid": 346,
+    "slug": 351,
+    "url": 347,
+    "full_slug": 347
+  },
+  {
+    "name": 725,
+    "id": 726,
+    "uuid": 722,
+    "slug": 723,
+    "url": 727,
+    "full_slug": 727
+  },
+  {
+    "name": 170,
+    "id": 171,
+    "uuid": 167,
+    "slug": 168,
+    "url": 168,
+    "full_slug": 168
+  },
+  {
+    "name": 646,
+    "id": 647,
+    "uuid": 643,
+    "slug": 644,
+    "url": 648,
+    "full_slug": 648
+  },
+  {
+    "name": 939,
+    "id": 940,
+    "uuid": 936,
+    "slug": 937,
+    "url": 937,
+    "full_slug": 937
+  },
+  {
+    "name": 545,
+    "id": 546,
+    "uuid": 542,
+    "slug": 547,
+    "url": 543,
+    "full_slug": 543
+  },
+  {
+    "name": 204,
+    "id": 205,
+    "uuid": 201,
+    "slug": 202,
+    "url": 202,
+    "full_slug": 202
+  },
+  {
+    "name": 860,
+    "id": 861,
+    "uuid": 857,
+    "slug": 858,
+    "url": 858,
+    "full_slug": 858
+  },
+  {
+    "name": 755,
+    "id": 756,
+    "uuid": 752,
+    "slug": 753,
+    "url": 757,
+    "full_slug": 757
+  },
+  {
+    "name": 606,
+    "id": 607,
+    "uuid": 603,
+    "slug": 604,
+    "url": 608,
+    "full_slug": 608
+  },
+  {
+    "name": 385,
+    "id": 386,
+    "uuid": 382,
+    "slug": 387,
+    "url": 383,
+    "full_slug": 383
+  },
+  {
+    "name": 1011,
+    "id": 1022,
+    "uuid": 1019,
+    "slug": 1020,
+    "url": 1020,
+    "full_slug": 1020
+  },
+  {
+    "name": 626,
+    "id": 627,
+    "uuid": 623,
+    "slug": 624,
+    "url": 628,
+    "full_slug": 628
+  },
+  {
+    "name": 1367,
+    "id": 1368,
+    "uuid": 1364,
+    "slug": 1365,
+    "url": 1369,
+    "full_slug": 1365
+  },
+  {
+    "name": 695,
+    "id": 696,
+    "uuid": 692,
+    "slug": 693,
+    "url": 697,
+    "full_slug": 697
+  },
+  {
+    "name": 616,
+    "id": 617,
+    "uuid": 613,
+    "slug": 614,
+    "url": 618,
+    "full_slug": 618
+  },
+  {
+    "name": 535,
+    "id": 536,
+    "uuid": 532,
+    "slug": 537,
+    "url": 533,
+    "full_slug": 533
+  },
+  {
+    "name": 1330,
+    "id": 1331,
+    "uuid": 1327,
+    "slug": 1328,
+    "url": 1328,
+    "full_slug": 1328
+  },
+  {
+    "name": 450,
+    "id": 451,
+    "uuid": 447,
+    "slug": 448,
+    "url": 448,
+    "full_slug": 448
+  },
+  {
+    "name": 977,
+    "id": 978,
+    "uuid": 974,
+    "slug": 979,
+    "url": 975,
+    "full_slug": 975
+  },
+  {
+    "name": 340,
+    "id": 341,
+    "uuid": 337,
+    "slug": 342,
+    "url": 338,
+    "full_slug": 338
+  },
+  {
+    "name": 395,
+    "id": 396,
+    "uuid": 392,
+    "slug": 397,
+    "url": 393,
+    "full_slug": 393
+  },
+  {
+    "name": 367,
+    "id": 368,
+    "uuid": 364,
+    "slug": 369,
+    "url": 365,
+    "full_slug": 365
+  },
+  {
+    "name": 636,
+    "id": 637,
+    "uuid": 633,
+    "slug": 634,
+    "url": 638,
+    "full_slug": 638
+  },
+  {
+    "name": 296,
+    "id": 297,
+    "uuid": 293,
+    "slug": 294,
+    "url": 294,
+    "full_slug": 294
+  },
+  {
+    "name": 656,
+    "id": 657,
+    "uuid": 653,
+    "slug": 654,
+    "url": 658,
+    "full_slug": 658
+  },
+  {
+    "name": 785,
+    "id": 786,
+    "uuid": 782,
+    "slug": 783,
+    "url": 787,
+    "full_slug": 787
+  },
+  {
+    "name": 765,
+    "id": 766,
+    "uuid": 762,
+    "slug": 763,
+    "url": 767,
+    "full_slug": 767
+  },
+  {
+    "name": 187,
+    "id": 188,
+    "uuid": 184,
+    "slug": 189,
+    "url": 189,
+    "full_slug": 189
+  },
+  {
+    "name": 715,
+    "id": 716,
+    "uuid": 712,
+    "slug": 713,
+    "url": 717,
+    "full_slug": 717
+  },
+  {
+    "name": 525,
+    "id": 526,
+    "uuid": 522,
+    "slug": 527,
+    "url": 523,
+    "full_slug": 523
+  },
+  {
+    "name": 196,
+    "id": 197,
+    "uuid": 193,
+    "slug": 194,
+    "url": 194,
+    "full_slug": 194
+  },
+  {
+    "name": 423,
+    "id": 424,
+    "uuid": 420,
+    "slug": 425,
+    "url": 421,
+    "full_slug": 421
+  },
+  {
+    "data": 1450,
+    "headers": 2616
+  },
+  {
+    "story": 1451,
+    "cv": 1391,
+    "rels": 2496,
+    "links": 2615
+  },
+  {
+    "name": 1367,
+    "created_at": 1452,
+    "published_at": 1453,
+    "updated_at": 1454,
+    "id": 1368,
+    "uuid": 1364,
+    "content": 1455,
+    "slug": 1365,
+    "full_slug": 1365,
+    "sort_by_date": 147,
+    "position": 2491,
+    "tag_list": 2492,
+    "is_startpage": 58,
+    "parent_id": 1385,
+    "meta_data": 147,
+    "group_id": 2493,
+    "first_published_at": 2494,
+    "release_id": 147,
+    "lang": 1389,
+    "path": 1369,
+    "alternates": 2495,
+    "default_full_slug": 147,
+    "translated_slugs": 147
+  },
+  "2025-04-29T15:55:15.042Z",
+  "2026-09-25T14:06:50.591Z",
+  "2026-09-25T14:06:50.611Z",
+  {
+    "_uid": 1456,
+    "body": 1457,
+    "component": 2486,
+    "seo_image": 2487,
+    "seo_title": 2489,
+    "seo_noindex": 58,
+    "show_footer": 34,
+    "seo_description": 2490,
+    "footer_visibility": 34,
+    "header_visibility": 1389
+  },
+  "5d3e462a-7228-45df-bacf-244da42b9ded",
+  [
+    1458,
+    1480,
+    1485,
+    1625,
+    1695,
+    1697,
+    1714,
+    1748,
+    1767,
+    1852,
+    1886,
+    1901,
+    1928,
+    1939,
+    2131
+  ],
+  {
+    "_uid": 1459,
+    "items": 1460,
+    "component": 1479
+  },
+  "c5b26c01-5d83-450e-8437-d4429c3d0ce0",
+  [
+    1461,
+    1469,
+    1476
+  ],
+  {
+    "_uid": 1462,
+    "label": 1463,
+    "video": 1464,
+    "component": 1468
+  },
+  "8d715b57-4b64-47fb-9d63-664baf49bb59",
+  "We have reinvented the future of logistics through the yard.",
+  {
+    "id": 1465,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1466,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1467,
+    "is_external_url": 58
+  },
+  22072626,
+  "https://a.storyblok.com/f/337048/x/41cc2fcad6/dummy-01.mp4",
+  {},
+  "VideoCarouselItem",
+  {
+    "_uid": 1470,
+    "label": 1471,
+    "video": 1472,
+    "component": 1468
+  },
+  "222e3a02-b4c8-42fd-8faa-0ea211b0a266",
+  "AI-native technology that turns the space between your gate and your dock... ",
+  {
+    "id": 1473,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1474,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1475,
+    "is_external_url": 58
+  },
+  22072628,
+  "https://a.storyblok.com/f/337048/x/a652cecb9b/dummy-02.mp4",
+  {},
+  {
+    "_uid": 1477,
+    "label": 1478,
+    "component": 1468
+  },
+  "ecc736cf-8b87-421d-8aab-28b2d5e8d5a9",
+  "into one connected, automated system. ",
+  "VideoCarousel",
+  {
+    "_uid": 1481,
+    "side": 1482,
+    "Color": 1483,
+    "component": 1484,
+    "top_color": 1483,
+    "bottom_color": 17
+  },
+  "9d97d536-90c3-4d62-88ad-9cf033950ef1",
+  "top",
+  "white",
+  "SeparatorNotch",
+  {
+    "_uid": 1486,
+    "intro": 1487,
+    "logos": 1494,
+    "animation": 1622,
+    "component": 1623,
+    "padding_top": 1624,
+    "padding_bottom": 1624
+  },
+  "cd4abf88-eac4-407d-a18d-0b9a1c2ff1f5",
+  {
+    "type": 75,
+    "content": 1488
+  },
+  [
+    1489
+  ],
+  {
+    "type": 78,
+    "attrs": 1490,
+    "content": 1491
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1492
+  ],
+  {
+    "text": 1493,
+    "type": 84
+  },
+  "Powering the yards behind the  brands you know",
+  [
+    1495,
+    1503,
+    1510,
+    1517,
+    1524,
+    1531,
+    1537,
+    1543,
+    1549,
+    1555,
+    1561,
+    1567,
+    1573,
+    1580,
+    1586,
+    1592,
+    1598,
+    1604,
+    1610,
+    1616
+  ],
+  {
+    "_uid": 1496,
+    "logo": 1497,
+    "scale": 1501,
+    "component": 1502
+  },
+  "17caf17d-669b-4230-8596-5b2f4852af46",
+  {
+    "id": 1498,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1499,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1500,
+    "is_external_url": 58
+  },
+  184002820472297,
+  "https://a.storyblok.com/f/337048/1280x395/5d869ff961/dsv-b-w.svg",
+  {},
+  "70",
+  "LogoItem",
+  {
+    "_uid": 1504,
+    "logo": 1505,
+    "scale": 1509,
+    "component": 1502
+  },
+  "61204d8f-a27f-468a-ba6e-be7d4e3d3762",
+  {
+    "id": 1506,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1507,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1508,
+    "is_external_url": 58
+  },
+  22312692,
+  "https://a.storyblok.com/f/337048/170x44/9386c9fae8/lineage.svg",
+  {},
+  "85",
+  {
+    "_uid": 1511,
+    "logo": 1512,
+    "scale": 1516,
+    "component": 1502
+  },
+  "ddedeaa2-81b6-4257-acc6-b65b42d74c42",
+  {
+    "id": 1513,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1514,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1515,
+    "is_external_url": 58
+  },
+  184011970674299,
+  "https://a.storyblok.com/f/337048/160x120/90aa0c203e/goodyear2.svg",
+  {},
+  "115",
+  {
+    "_uid": 1518,
+    "logo": 1519,
+    "scale": 1509,
+    "component": 1502
+  },
+  "afe25f6f-c696-4b15-ac30-d669e0e666ce",
+  {
+    "id": 1520,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1521,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1522,
+    "is_external_url": 58
+  },
+  206526049811987,
+  "https://a.storyblok.com/f/337048/3105x2321/a78fb6a73e/mile-hi.png",
+  {
+    "size": 1523
+  },
+  "3105x2321",
+  {
+    "_uid": 1525,
+    "logo": 1526,
+    "scale": 1509,
+    "component": 1502
+  },
+  "d763cbb7-64d8-4cc1-9bdf-a2d0c864c52d",
+  {
+    "id": 1527,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1528,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1529,
+    "is_external_url": 58
+  },
+  206523025865742,
+  "https://a.storyblok.com/f/337048/3840x2160/a5610b2e1d/honda-logo-2000.png",
+  {
+    "size": 1530
+  },
+  "3840x2160",
+  {
+    "_uid": 1532,
+    "logo": 1533,
+    "scale": 1509,
+    "component": 1502
+  },
+  "46efa278-f6c4-4ff1-b674-7be60e3cc0e8",
+  {
+    "id": 1534,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1535,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1536,
+    "is_external_url": 58
+  },
+  171197818841720,
+  "https://a.storyblok.com/f/337048/161x62/44ea74f049/nfi.svg",
+  {},
+  {
+    "_uid": 1538,
+    "logo": 1539,
+    "scale": 1509,
+    "component": 1502
+  },
+  "fd3df34f-487b-4d43-a361-f0effd9d276c",
+  {
+    "id": 1540,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1541,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1542,
+    "is_external_url": 58
+  },
+  171197819357817,
+  "https://a.storyblok.com/f/337048/176x49/27affef2ea/ryder-green.svg",
+  {},
+  {
+    "_uid": 1544,
+    "logo": 1545,
+    "scale": 1501,
+    "component": 1502
+  },
+  "9e765488-1e9e-4c69-8af0-139f5ee164b8",
+  {
+    "id": 1546,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1547,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1548,
+    "is_external_url": 58
+  },
+  69591845915391,
+  "https://a.storyblok.com/f/337048/2500x2500/6c9f6434ea/hp.svg",
+  {},
+  {
+    "_uid": 1550,
+    "logo": 1551,
+    "scale": 17,
+    "component": 1502
+  },
+  "741c08f2-1748-4301-89a9-e26db8c47abe",
+  {
+    "id": 1552,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1553,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1554,
+    "is_external_url": 58
+  },
+  184001072291292,
+  "https://a.storyblok.com/f/337048/1280x319/621d5efa86/tjx-b-w.svg",
+  {},
+  {
+    "_uid": 1556,
+    "logo": 1557,
+    "scale": 17,
+    "component": 1502
+  },
+  "152787f0-5438-4045-a018-c757f2a45f03",
+  {
+    "id": 1558,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1559,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1560,
+    "is_external_url": 58
+  },
+  171197818813046,
+  "https://a.storyblok.com/f/337048/249x47/15a7349d4e/prologis.svg",
+  {},
+  {
+    "_uid": 1562,
+    "logo": 1563,
+    "scale": 17,
+    "component": 1502
+  },
+  "282f57ea-05ea-4b03-8c37-3977b6d9acce",
+  {
+    "id": 1564,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1565,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1566,
+    "is_external_url": 58
+  },
+  186026419413019,
+  "https://a.storyblok.com/f/337048/900x500/fe6a1384ae/vince-logo-vector.png",
+  {},
+  {
+    "_uid": 1568,
+    "logo": 1569,
+    "scale": 1509,
+    "component": 1502
+  },
+  "3e8b8ad0-bf19-4d9c-bb25-ab8c364b30cb",
+  {
+    "id": 1570,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1571,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1572,
+    "is_external_url": 58
+  },
+  184010160975460,
+  "https://a.storyblok.com/f/337048/1366x768/f672774b7b/untitled-design-2.svg",
+  {},
+  {
+    "_uid": 1574,
+    "logo": 1575,
+    "scale": 1579,
+    "component": 1502
+  },
+  "129c0b20-a1d9-4458-82de-cb948ffa379b",
+  {
+    "id": 1576,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1577,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1578,
+    "is_external_url": 58
+  },
+  184010933681771,
+  "https://a.storyblok.com/f/337048/1366x768/3b2ae6c538/rac-b-w-website.svg",
+  {},
+  "175",
+  {
+    "_uid": 1581,
+    "logo": 1582,
+    "scale": 17,
+    "component": 1502
+  },
+  "192586cc-020a-40dc-9eb9-0a21caf98eec",
+  {
+    "id": 1583,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1584,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1585,
+    "is_external_url": 58
+  },
+  186429731723373,
+  "https://a.storyblok.com/f/337048/1366x768/802a86b588/marc-jacobs2.svg",
+  {},
+  {
+    "_uid": 1587,
+    "logo": 1588,
+    "scale": 17,
+    "component": 1502
+  },
+  "b1209ba0-4256-43b9-9327-887f20127d92",
+  {
+    "id": 1589,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1590,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1591,
+    "is_external_url": 58
+  },
+  184000481066459,
+  "https://a.storyblok.com/f/337048/1280x302/92b80c4809/pods-b-w-1.svg",
+  {},
+  {
+    "_uid": 1593,
+    "logo": 1594,
+    "scale": 17,
+    "component": 1502
+  },
+  "b8a1d9ab-3b00-423d-bbb9-ab2f21c048e1",
+  {
+    "id": 1595,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1596,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1597,
+    "is_external_url": 58
+  },
+  184002820509164,
+  "https://a.storyblok.com/f/337048/1280x142/4da4eb329e/foxconn-b-w.svg",
+  {},
+  {
+    "_uid": 1599,
+    "logo": 1600,
+    "scale": 1509,
+    "component": 1502
+  },
+  "e78e4607-0ea7-4c4d-875e-9c2792d8edad",
+  {
+    "id": 1601,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1602,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1603,
+    "is_external_url": 58
+  },
+  184004474695209,
+  "https://a.storyblok.com/f/337048/200x100/3cd9d313bd/nine-west-b-w-200-x-100-px-1.svg",
+  {},
+  {
+    "_uid": 1605,
+    "logo": 1606,
+    "scale": 17,
+    "component": 1502
+  },
+  "63fbbb32-8132-45b3-9b01-aa5c1309f268",
+  {
+    "id": 1607,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1608,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1609,
+    "is_external_url": 58
+  },
+  184000481058266,
+  "https://a.storyblok.com/f/337048/3840x1181/df7256d5e0/kirkland-b-w.svg",
+  {},
+  {
+    "_uid": 1611,
+    "logo": 1612,
+    "scale": 17,
+    "component": 1502
+  },
+  "dea85644-d213-4499-b1af-fb53f7c03e2e",
+  {
+    "id": 1613,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1614,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1615,
+    "is_external_url": 58
+  },
+  186429731719276,
+  "https://a.storyblok.com/f/337048/869x147/26858fd378/db-schenker-2.svg",
+  {},
+  {
+    "_uid": 1617,
+    "logo": 1618,
+    "scale": 17,
+    "component": 1502
+  },
+  "89c07093-e99e-4930-93ba-86355a730f6b",
+  {
+    "id": 1619,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1620,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1621,
+    "is_external_url": 58
+  },
+  186026971922561,
+  "https://a.storyblok.com/f/337048/225x225/fc77667383/kasper-logo.png",
+  {},
+  "fade-up",
+  "LogoWall",
+  "sm",
+  {
+    "_uid": 1626,
+    "items": 1627,
+    "columns": 1690,
+    "heading": 1691,
+    "subhead": 17,
+    "component": 1692,
+    "padding_top": 1693,
+    "padding_bottom": 1694,
+    "background_color": 1483
+  },
+  "30506058-e2f9-48ec-bedc-ee9960f4a59d",
+  [
+    1628,
+    1649,
+    1670
+  ],
+  {
+    "_uid": 1629,
+    "media": 1630,
+    "button": 1634,
+    "eyebrow": 1639,
+    "heading": 1640,
+    "component": 1641,
+    "description": 1642
+  },
+  "6e634a54-fd5a-408d-a02a-667cda79bbbd",
+  {
+    "id": 1631,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1632,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1633,
+    "is_external_url": 58
+  },
+  120978580976576,
+  "https://a.storyblok.com/f/337048/768x432/ce73b10067/gate-entry.jpg",
+  {},
+  [
+    1635
+  ],
+  {
+    "_uid": 1636,
+    "link": 1637,
+    "label": 1638,
+    "style": 23,
+    "component": 24
+  },
+  "b057ad3f-4a56-427f-b791-d5e6bc9dc1b9",
+  {
+    "id": 483,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 484
+  },
+  "FIX NOW",
+  "01 FAST START",
+  "Fix One Problem in the Yard",
+  "ProductGridItem",
+  {
+    "type": 75,
+    "content": 1643
+  },
+  [
+    1644
+  ],
+  {
+    "type": 120,
+    "attrs": 1645,
+    "content": 1646
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1647
+  ],
+  {
+    "text": 1648,
+    "type": 84
+  },
+  "Gate, security, dock \u2014 start with the single problem slowing your yard down today. Go live in days with no disruption and at low cost. ",
+  {
+    "_uid": 1650,
+    "media": 1651,
+    "button": 1655,
+    "eyebrow": 1660,
+    "heading": 1661,
+    "component": 1641,
+    "description": 1662
+  },
+  "4059e292-fe53-42a5-80ce-916190fb83ba",
+  {
+    "id": 1652,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1653,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1654,
+    "is_external_url": 58
+  },
+  91036990733742,
+  "https://a.storyblok.com/f/337048/1272x1196/29dcba4210/yard.png",
+  {},
+  [
+    1656
+  ],
+  {
+    "_uid": 1657,
+    "link": 1658,
+    "label": 1659,
+    "style": 23,
+    "component": 24
+  },
+  "691685d6-e4d4-4b14-b16f-d158e6dd3235",
+  {
+    "id": 483,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 484
+  },
+  "LEARN MORE",
+  "02 Single Site & Growing",
+  "I Have a Few Yards to Optimize",
+  {
+    "type": 75,
+    "content": 1663
+  },
+  [
+    1664
+  ],
+  {
+    "type": 120,
+    "attrs": 1665,
+    "content": 1666
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1667,
+    1669
+  ],
+  {
+    "text": 1668,
+    "type": 84
+  },
+  "Begin with one site, prove the value, and roll out to the rest on your own timeline. No big platform commitment to get started.",
+  {
+    "type": 740
+  },
+  {
+    "_uid": 1671,
+    "media": 1672,
+    "button": 1676,
+    "eyebrow": 1681,
+    "heading": 1682,
+    "component": 1641,
+    "description": 1683
+  },
+  "50178b49-3d58-4f41-85f8-74f317ac72a0",
+  {
+    "id": 1673,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1674,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1675,
+    "is_external_url": 58
+  },
+  110544897979801,
+  "https://a.storyblok.com/f/337048/2034x1150/c561abc6ba/r.webp",
+  {},
+  [
+    1677
+  ],
+  {
+    "_uid": 1678,
+    "link": 1679,
+    "label": 1680,
+    "style": 23,
+    "component": 24
+  },
+  "f7b9b9c4-b016-47a2-b906-d80da3412721",
+  {
+    "id": 167,
+    "url": 17,
+    "linktype": 29,
+    "fieldtype": 21,
+    "cached_url": 168
+  },
+  "ONE SYSTEM FOR ALL",
+  "03 ENTERPRISE NETWORK",
+  "I Run a Network of Yards",
+  {
+    "type": 75,
+    "content": 1684
+  },
+  [
+    1685
+  ],
+  {
+    "type": 120,
+    "attrs": 1686,
+    "content": 1687
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1688
+  ],
+  {
+    "text": 1689,
+    "type": 84
+  },
+  "One control tower across every site, with the analytics and orchestration to manage your whole operation from a single view.",
+  "3",
+  "Fix one yard problem today. Expand on your timetable.",
+  "ProductGrid",
+  "xl",
+  "lg",
+  {
+    "_uid": 1696,
+    "side": 1482,
+    "Color": 1483,
+    "component": 1484,
+    "top_color": 1483,
+    "bottom_color": 17
+  },
+  "9fbc002b-dd76-4703-beda-ff2967d9488e",
+  {
+    "css": 1698,
+    "_uid": 1699,
+    "copy": 1700,
+    "label": 939,
+    "title": 1704,
+    "buttons": 1711,
+    "component": 1712,
+    "isFullscreen": 58,
+    "background_type": 1713,
+    "multipleColumns": 58,
+    "background_theme": 17,
+    "buttons_underlined": 58,
+    "isFollowingLogosGrid": 58
+  },
+  "hp-si2",
+  "e536d570-52f6-43f6-bbbd-dfb97a085dd6",
+  {
+    "type": 75,
+    "content": 1701
+  },
+  [
+    1702,
+    1703
+  ],
+  {
+    "type": 120
+  },
+  {
+    "type": 120
+  },
+  {
+    "type": 75,
+    "content": 1705
+  },
+  [
+    1706
+  ],
+  {
+    "type": 78,
+    "attrs": 1707,
+    "content": 1708
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1709
+  ],
+  {
+    "text": 1710,
+    "type": 84
+  },
+  "What's your yard costing you?",
+  [],
+  "SectionIntroduction",
+  "none",
+  {
+    "_uid": 1715,
+    "component": 1716,
+    "calculator": 1717
+  },
+  "db7dcf4f-2ae8-466e-9409-9396f3386f3b",
+  "ROICalculatorReference",
+  [
+    1718
+  ],
+  {
+    "name": 1719,
+    "created_at": 1720,
+    "published_at": 1721,
+    "updated_at": 1722,
+    "id": 1723,
+    "uuid": 1724,
+    "content": 1725,
+    "slug": 1741,
+    "full_slug": 1742,
+    "sort_by_date": 147,
+    "position": 1385,
+    "tag_list": 1743,
+    "is_startpage": 34,
+    "parent_id": 1744,
+    "meta_data": 147,
+    "group_id": 1745,
+    "first_published_at": 1746,
+    "release_id": 147,
+    "lang": 1389,
+    "path": 147,
+    "alternates": 1747,
+    "default_full_slug": 147,
+    "translated_slugs": 147,
+    "_stopResolving": 34
+  },
+  "ROICalculator",
+  "2026-02-23T14:01:05.142Z",
+  "2026-07-14T16:45:57.764Z",
+  "2026-07-14T16:45:57.775Z",
+  148134564453004,
+  "52c4613f-1bb4-44fd-a82a-51d9a33a9cce",
+  {
+    "_uid": 1726,
+    "label": 1727,
+    "title": 1728,
+    "component": 1719,
+    "cta_title": 1729,
+    "disclaimer": 17,
+    "campaign_id": 1730,
+    "cta_button_text": 1731,
+    "cta_description": 1732,
+    "field_label_wage": 1733,
+    "field_label_gates": 1734,
+    "field_label_shifts": 1735,
+    "cta_success_message": 1736,
+    "field_label_checkins": 1737,
+    "field_label_spotters": 1738,
+    "field_label_demurrage": 1739,
+    "field_label_operating_days": 1740
+  },
+  "62f13b63-d704-49b7-94ab-46b12b449f72",
+  "Calculator",
+  "Tell us about your yard:",
+  "Want to know more?\n",
+  "701cx00000fZ0XE",
+  "SUBMIT",
+  "Enter your work email below if you would like to run a custom ROI analysis with one of our team of yard experts.",
+  "Blended hourly wage",
+  "Number of gates",
+  "Shifts per day",
+  "Thank you for submitting your data! A Terminal Yard Expert will be in touch within 1-business day to set up a cost savings consultation with you.",
+  "Check-ins per day",
+  "Spotters per shift",
+  "How significant are your annual detention and demurrage costs?",
+  "Operating days per week",
+  "roi-calculator",
+  "global/roi-calculator/",
+  [],
+  148134457817718,
+  "90706ffa-a811-4893-9915-1bac9d67b5b1",
+  "2026-02-23T14:01:16.056Z",
+  [],
+  {
+    "css": 1698,
+    "_uid": 1749,
+    "copy": 1750,
+    "wide": 34,
+    "label": 138,
+    "title": 1759,
+    "buttons": 1766,
+    "component": 1712,
+    "isFullscreen": 58,
+    "background_type": 1713,
+    "multipleColumns": 58,
+    "background_theme": 17,
+    "buttons_underlined": 58,
+    "isFollowingLogosGrid": 58
+  },
+  "602f636a-c95d-43be-8b2e-ebc6c17a58da",
+  {
+    "type": 75,
+    "content": 1751
+  },
+  [
+    1752,
+    1757
+  ],
+  {
+    "type": 120,
+    "attrs": 1753,
+    "content": 1754
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1755
+  ],
+  {
+    "text": 1756,
+    "type": 84
+  },
+  "The Terminal Yard Operating System\u2122 (YOS\u2122) uses computer vision and autonomous decision intelligence to turn chaotic, manually run yards into self-aware logistics environments. Its key benefits include:",
+  {
+    "type": 120,
+    "attrs": 1758
+  },
+  {
+    "textAlign": 147
+  },
+  {
+    "type": 75,
+    "content": 1760
+  },
+  [
+    1761
+  ],
+  {
+    "type": 78,
+    "attrs": 1762,
+    "content": 1763
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    1764
+  ],
+  {
+    "text": 1765,
+    "type": 84
+  },
+  "Introducing the Terminal Yard Operating System",
+  [],
+  {
+    "_uid": 1768,
+    "items": 1769,
+    "component": 1851
+  },
+  "9bfe5859-a755-4bb2-8b4c-830e6ecd101f",
+  [
+    1770,
+    1791,
+    1811,
+    1831
+  ],
+  {
+    "_uid": 1771,
+    "image": 1772,
+    "label": 1776,
+    "component": 1777,
+    "label_rich": 1778
+  },
+  "04a1fedd-0e46-4f88-84ac-2dd969a1f91b",
+  {
+    "id": 1773,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1774,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1775,
+    "is_external_url": 58
+  },
+  23045135,
+  "https://a.storyblok.com/f/337048/x/f0f51ea10f/vid_3-1_prerender_1.mp4",
+  {},
+  "Check-in process time and asset location time shrinks to seconds.",
+  "FeaturesStepsItem",
+  {
+    "type": 75,
+    "content": 1779
+  },
+  [
+    1780
+  ],
+  {
+    "type": 120,
+    "attrs": 1781,
+    "content": 1782
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1783,
+    1787,
+    1788,
+    1789
+  ],
+  {
+    "text": 1784,
+    "type": 84,
+    "marks": 1785
+  },
+  "Orchestrate Yard Execution",
+  [
+    1786
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 740
+  },
+  {
+    "type": 740
+  },
+  {
+    "text": 1790,
+    "type": 84
+  },
+  "Computer vision automates check-in, location, and validation gate to dock \u2014 up to 50% more throughput and 85% faster gate processing.",
+  {
+    "_uid": 1792,
+    "image": 1793,
+    "label": 1797,
+    "component": 1777,
+    "label_rich": 1798
+  },
+  "4c5ae568-989b-4ec3-9857-7ae102cb2235",
+  {
+    "id": 1794,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1795,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1796,
+    "is_external_url": 58
+  },
+  23045138,
+  "https://a.storyblok.com/f/337048/x/5c039660e1/vid_3-3_prerender_1.mp4",
+  {},
+  "OTIF penalties fade away.",
+  {
+    "type": 75,
+    "content": 1799
+  },
+  [
+    1800
+  ],
+  {
+    "type": 120,
+    "attrs": 1801,
+    "content": 1802
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1803,
+    1807,
+    1808,
+    1809
+  ],
+  {
+    "text": 1804,
+    "type": 84,
+    "marks": 1805
+  },
+  "Build System You Need",
+  [
+    1806
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 740
+  },
+  {
+    "type": 740
+  },
+  {
+    "text": 1810,
+    "type": 84
+  },
+  "Start with the applications your need most and then expand as your needs grow or as your operations become more complex. Live in 5 days, low IT lift, no third-party devices to support. ",
+  {
+    "_uid": 1812,
+    "image": 1813,
+    "label": 1817,
+    "component": 1777,
+    "label_rich": 1818
+  },
+  "ed9d8e96-b973-4118-bdff-9da9ef94cc48",
+  {
+    "id": 1814,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1815,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1816,
+    "is_external_url": 58
+  },
+  23045136,
+  "https://a.storyblok.com/f/337048/x/daeedd63c8/vid_3-5_prerender_1.mp4",
+  {},
+  "Every asset is fully visible and predictable throughout its full journey.",
+  {
+    "type": 75,
+    "content": 1819
+  },
+  [
+    1820
+  ],
+  {
+    "type": 120,
+    "attrs": 1821,
+    "content": 1822
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1823,
+    1827,
+    1828,
+    1829
+  ],
+  {
+    "text": 1824,
+    "type": 84,
+    "marks": 1825
+  },
+  "Eliminates Unnecessary Labor",
+  [
+    1826
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 740
+  },
+  {
+    "type": 740
+  },
+  {
+    "text": 1830,
+    "type": 84
+  },
+  "Automated workflows eliminate the need for labor at the gate, dispatch, yard checks, and makes the dock more efficient.",
+  {
+    "_uid": 1832,
+    "image": 1833,
+    "label": 1837,
+    "component": 1777,
+    "label_rich": 1838
+  },
+  "76cafd04-cf27-4b62-9c30-45a1269c88e4",
+  {
+    "id": 1834,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1835,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1836,
+    "is_external_url": 58
+  },
+  23045137,
+  "https://a.storyblok.com/f/337048/x/5d1992bef6/vid_3-2_prerender_1.mp4",
+  {},
+  "Information silos across the supply chain vanish.",
+  {
+    "type": 75,
+    "content": 1839
+  },
+  [
+    1840
+  ],
+  {
+    "type": 120,
+    "attrs": 1841,
+    "content": 1842
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1843,
+    1847,
+    1848,
+    1849
+  ],
+  {
+    "text": 1844,
+    "type": 84,
+    "marks": 1845
+  },
+  "Fast Payback",
+  [
+    1846
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 740
+  },
+  {
+    "type": 740
+  },
+  {
+    "text": 1850,
+    "type": 84
+  },
+  "All-inclusive, priced as a service. Measurable payback in months, without a capital project.",
+  "FeaturesSteps",
+  {
+    "_uid": 1853,
+    "copy": 1854,
+    "items": 1862,
+    "label": 1867,
+    "title": 1868,
+    "component": 1885
+  },
+  "821c2d77-e0f5-45e8-9054-c2c88f089773",
+  {
+    "type": 75,
+    "attrs": 1855,
+    "content": 1856
+  },
+  {
+    "backgroundColor": 147
+  },
+  [
+    1857
+  ],
+  {
+    "type": 120,
+    "attrs": 1858,
+    "content": 1859
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1860
+  ],
+  {
+    "text": 1861,
+    "type": 84
+  },
+  "Build your Yard Operating System one application at a time. From gate to dock,  start with the application you need most and then expands as your needs grow. Terminal is designed to automate workflows, optimize worker productivity, and deliver maximum visibility of every asset and movement in the yard.",
+  [
+    1863,
+    1864,
+    1865,
+    1866
+  ],
+  "49b45e2c-17fb-4619-82fe-1fbdebed21f0",
+  "fe9b1e18-bb07-461e-bfea-2d551efa8d26",
+  "94f2bebb-17bd-4ab3-b680-143d666b7ec0",
+  "b82a5139-4326-4f29-a6be-2bd62e7c85a4",
+  "Platform",
+  {
+    "type": 75,
+    "content": 1869
+  },
+  [
+    1870
+  ],
+  {
+    "type": 78,
+    "attrs": 1871,
+    "content": 1873
+  },
+  {
+    "level": 1872,
+    "textAlign": 147
+  },
+  3,
+  [
+    1874,
+    1880
+  ],
+  {
+    "text": 1875,
+    "type": 84,
+    "marks": 1876
+  },
+  "One Modular Platform",
+  [
+    1877,
+    1879
+  ],
+  {
+    "type": 157,
+    "attrs": 1878
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 832
+  },
+  {
+    "text": 1881,
+    "type": 84,
+    "marks": 1882
+  },
+  " Infinite Possibilities",
+  [
+    1883
+  ],
+  {
+    "type": 157,
+    "attrs": 1884
+  },
+  {
+    "color": 17
+  },
+  "FeaturesCarouselExpandable",
+  {
+    "css": 1698,
+    "_uid": 1887,
+    "copy": 1888,
+    "label": 1892,
+    "title": 1893,
+    "buttons": 1900,
+    "component": 1712,
+    "isFullscreen": 58,
+    "background_type": 1713,
+    "multipleColumns": 58,
+    "buttons_underlined": 58,
+    "isFollowingLogosGrid": 58
+  },
+  "972fd381-bdf9-4886-8b15-f7174b977988",
+  {
+    "type": 75,
+    "content": 1889
+  },
+  [
+    1890,
+    1891
+  ],
+  {
+    "type": 120
+  },
+  {
+    "type": 120
+  },
+  "Built by the Industry",
+  {
+    "type": 75,
+    "content": 1894
+  },
+  [
+    1895
+  ],
+  {
+    "type": 78,
+    "attrs": 1896,
+    "content": 1897
+  },
+  {
+    "level": 146
+  },
+  [
+    1898
+  ],
+  {
+    "text": 1899,
+    "type": 84
+  },
+  "Built by logistics leaders who want a new industry standard in the yard",
+  [],
+  {
+    "_uid": 1902,
+    "items": 1903,
+    "logos": 1904,
+    "component": 1927
+  },
+  "0cbcbbfc-a82c-402e-9bf6-10c499bc38fd",
+  [],
+  [
+    1905,
+    1911,
+    1915,
+    1919,
+    1923
+  ],
+  {
+    "_uid": 1906,
+    "logo": 1907,
+    "scale": 1501,
+    "component": 1502
+  },
+  "5d87797a-5117-4f21-96be-38f66c4c6e92",
+  {
+    "id": 1908,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1909,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1910,
+    "is_external_url": 58
+  },
+  22312694,
+  "https://a.storyblok.com/f/337048/114x45/04e08dca33/8vc.svg",
+  {},
+  {
+    "_uid": 1912,
+    "logo": 1913,
+    "scale": 1509,
+    "component": 1502
+  },
+  "28b1d702-13f6-4ac5-a3ad-26081af4a349",
+  {
+    "id": 1540,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1541,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1914,
+    "is_external_url": 58
+  },
+  {},
+  {
+    "_uid": 1916,
+    "logo": 1917,
+    "scale": 1509,
+    "component": 1502
+  },
+  "c525e8dd-0b89-4bb5-bc86-13393d839d6c",
+  {
+    "id": 1506,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1507,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1918,
+    "is_external_url": 58
+  },
+  {},
+  {
+    "_uid": 1920,
+    "logo": 1921,
+    "scale": 1509,
+    "component": 1502
+  },
+  "e0d87e88-298b-4bf1-8794-2c93681f2857",
+  {
+    "id": 1558,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1559,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1922,
+    "is_external_url": 58
+  },
+  {},
+  {
+    "_uid": 1924,
+    "logo": 1925,
+    "scale": 1509,
+    "component": 1502
+  },
+  "189b906a-fa38-4910-8aad-e2b0580b2a9f",
+  {
+    "id": 1534,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1535,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1926,
+    "is_external_url": 58
+  },
+  {},
+  "LogoGrid",
+  {
+    "_uid": 1929,
+    "name": 1930,
+    "role": 1931,
+    "image": 1932,
+    "quote": 1936,
+    "company": 1937,
+    "component": 1938
+  },
+  "a27d1a65-edd0-4709-8b2f-7995ecc6d47b",
+  "Karen Jones",
+  "Head of New Product",
+  {
+    "id": 1933,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1934,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 1935,
+    "is_external_url": 58
+  },
+  69858300719140,
+  "https://a.storyblok.com/f/337048/5112x3410/74c4e40128/quote-image.jpg",
+  {},
+  "\u201cWe have not seen this kind of accuracy with computer-vision technology\u2026 this is a significant milestone in the race to modernize the yard.\u201d",
+  "Ryder System, Inc.",
+  "Quote",
+  {
+    "_uid": 1940,
+    "form": 1941,
+    "component": 2130
+  },
+  "31dd6580-cd9d-4cbc-87fe-8a8509263d33",
+  [
+    1942
+  ],
+  {
+    "name": 1943,
+    "created_at": 1944,
+    "published_at": 1945,
+    "updated_at": 1946,
+    "id": 1947,
+    "uuid": 1948,
+    "content": 1949,
+    "slug": 2122,
+    "full_slug": 2123,
+    "sort_by_date": 147,
+    "position": 2124,
+    "tag_list": 2125,
+    "is_startpage": 58,
+    "parent_id": 2126,
+    "meta_data": 147,
+    "group_id": 2127,
+    "first_published_at": 2128,
+    "release_id": 147,
+    "lang": 1389,
+    "path": 147,
+    "alternates": 2129,
+    "default_full_slug": 147,
+    "translated_slugs": 147,
+    "_stopResolving": 34
+  },
+  "Contact Us Interior Pages",
+  "2025-11-29T12:23:43.758Z",
+  "2026-07-14T16:45:50.195Z",
+  "2026-07-14T16:45:50.208Z",
+  117675719741847,
+  "dac48279-df53-4d3e-8245-d3c5edee217c",
+  {
+    "_uid": 1950,
+    "info": 1951,
+    "step": 2014,
+    "theme": 2019,
+    "fields": 2020,
+    "headline": 2076,
+    "component": 2112,
+    "info_image": 2113,
+    "campaign_id": 2115,
+    "footer_info": 2116,
+    "success_message": 2120,
+    "notification_style": 1389,
+    "submit_button_text": 1731,
+    "default_error_message": 2121
+  },
+  "e404e9db-959f-4811-9e68-310f3c264c49",
+  {
+    "type": 75,
+    "content": 1952
+  },
+  [
+    1953,
+    1961,
+    1995,
+    2006
+  ],
+  {
+    "type": 120,
+    "attrs": 1954,
+    "content": 1955
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1956
+  ],
+  {
+    "text": 1957,
+    "type": 84,
+    "marks": 1958
+  },
+  "Fill out the form, and we\u2019ll be happy to discuss how Terminal can help you with your yard of the future:",
+  [
+    1959
+  ],
+  {
+    "type": 157,
+    "attrs": 1960
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 1962,
+    "content": 1963
+  },
+  "bullet_list",
+  [
+    1964,
+    1975,
+    1985
+  ],
+  {
+    "type": 1965,
+    "content": 1966
+  },
+  "list_item",
+  [
+    1967
+  ],
+  {
+    "type": 120,
+    "attrs": 1968,
+    "content": 1969
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1970
+  ],
+  {
+    "text": 1971,
+    "type": 84,
+    "marks": 1972
+  },
+  "30-minute demo",
+  [
+    1973
+  ],
+  {
+    "type": 157,
+    "attrs": 1974
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 1965,
+    "content": 1976
+  },
+  [
+    1977
+  ],
+  {
+    "type": 120,
+    "attrs": 1978,
+    "content": 1979
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1980
+  ],
+  {
+    "text": 1981,
+    "type": 84,
+    "marks": 1982
+  },
+  "Needs discovery call",
+  [
+    1983
+  ],
+  {
+    "type": 157,
+    "attrs": 1984
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 1965,
+    "content": 1986
+  },
+  [
+    1987
+  ],
+  {
+    "type": 120,
+    "attrs": 1988,
+    "content": 1989
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1990
+  ],
+  {
+    "text": 1991,
+    "type": 84,
+    "marks": 1992
+  },
+  "Yard ROI assessment",
+  [
+    1993
+  ],
+  {
+    "type": 157,
+    "attrs": 1994
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 120,
+    "attrs": 1996,
+    "content": 1997
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    1998,
+    1999,
+    2000
+  ],
+  {
+    "type": 740
+  },
+  {
+    "type": 740
+  },
+  {
+    "text": 2001,
+    "type": 84,
+    "marks": 2002
+  },
+  "Trusted by those in the know.",
+  [
+    2003
+  ],
+  {
+    "type": 157,
+    "attrs": 2004
+  },
+  {
+    "color": 2005
+  },
+  "#7F7F7F",
+  {
+    "type": 120,
+    "attrs": 2007,
+    "content": 2008
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2009
+  ],
+  {
+    "type": 846,
+    "attrs": 2010
+  },
+  {
+    "id": 2011,
+    "alt": 17,
+    "src": 2012,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 2013
+  },
+  193881450914966,
+  "https://a.storyblok.com/f/337048/1130x140/8e14227e2e/logo-stripe.png",
+  {},
+  [
+    2015
+  ],
+  {
+    "id": 2016,
+    "_uid": 2017,
+    "title": 17,
+    "component": 2018
+  },
+  "start",
+  "d1cd5e70-5d63-48bb-8fac-074c0eeb6968",
+  "FormStep",
+  "dark",
+  [
+    2021,
+    2029,
+    2039,
+    2045,
+    2048,
+    2053
+  ],
+  {
+    "key": 2022,
+    "_uid": 2023,
+    "type": 84,
+    "label": 2024,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2026,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2028
+  },
+  "name",
+  "c8967cf5-cdd6-4cac-81a5-6de1fe05459c",
+  "Full Name",
+  "half",
+  [],
+  "FormField",
+  "John Doe",
+  {
+    "key": 2030,
+    "_uid": 2031,
+    "type": 84,
+    "label": 51,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2032,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2038
+  },
+  "role_or_position",
+  "64c41b4f-1d64-4427-8ced-042f1ecaadde",
+  [
+    2033
+  ],
+  {
+    "key": 2034,
+    "_uid": 2035,
+    "value": 2036,
+    "component": 2037
+  },
+  "get_key",
+  "6ad6d1df-c9ee-4973-9bc0-dabcc0f577b1",
+  "get_key_value",
+  "FormOption",
+  "Project manager",
+  {
+    "key": 61,
+    "_uid": 2040,
+    "type": 2041,
+    "label": 2042,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2043,
+    "required": 58,
+    "component": 2027,
+    "placeholder": 2044
+  },
+  "3aecf299-9095-40a6-a8c2-50540600e665",
+  "tel",
+  "Phone number",
+  [],
+  "(323) 555-0147",
+  {
+    "key": 72,
+    "_uid": 2046,
+    "type": 72,
+    "label": 69,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2047,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 71
+  },
+  "5ea92744-d729-45a7-a183-5131028a1d45",
+  [],
+  {
+    "key": 66,
+    "_uid": 2049,
+    "type": 84,
+    "label": 2050,
+    "stepId": 2016,
+    "options": 2051,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2052
+  },
+  "0764084e-fe33-488f-b417-b041b7cfe60d",
+  "Company name",
+  [],
+  "Acme",
+  {
+    "key": 2054,
+    "_uid": 2055,
+    "type": 2056,
+    "label": 2057,
+    "stepId": 2016,
+    "options": 2058,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2075
+  },
+  "00NHn00000ZTeTu",
+  "ea09b5a0-f531-4582-b10e-b6e3cc5d917e",
+  "select",
+  "How Can We Help?",
+  [
+    2059,
+    2062,
+    2066,
+    2069,
+    2072
+  ],
+  {
+    "key": 2060,
+    "_uid": 2061,
+    "value": 2060,
+    "component": 2037
+  },
+  "Schedule a 30-minute meeting with a yard expert",
+  "33bd2ff8-206f-4578-a422-68d1a390392b",
+  {
+    "key": 2063,
+    "_uid": 2064,
+    "value": 2065,
+    "component": 2037
+  },
+  "Schedule a YOS(TM) Demo",
+  "61f5d63d-e154-4492-8795-0062b5912d76",
+  "Schedule a YOS\u2122 Demo",
+  {
+    "key": 2067,
+    "_uid": 2068,
+    "type": 17,
+    "value": 2067,
+    "component": 2037
+  },
+  "Arrange ROI consultation",
+  "92d8b48c-3239-4615-a86b-7a7e188b9f95",
+  {
+    "key": 2070,
+    "_uid": 2071,
+    "value": 2070,
+    "component": 2037
+  },
+  "Set Up a 2-Day Proof of Value on site",
+  "2776eb1b-d7f9-4beb-badc-335a5283abed",
+  {
+    "key": 2073,
+    "_uid": 2074,
+    "value": 2073,
+    "component": 2037
+  },
+  "Something else",
+  "3c43d210-3fac-4190-8c11-e30acc3b3f30",
+  "Select options",
+  {
+    "type": 75,
+    "content": 2077
+  },
+  [
+    2078,
+    2086,
+    2093,
+    2095
+  ],
+  {
+    "type": 78,
+    "attrs": 2079,
+    "content": 2081
+  },
+  {
+    "level": 146,
+    "textAlign": 2080
+  },
+  "center",
+  [
+    2082
+  ],
+  {
+    "text": 2083,
+    "type": 84,
+    "marks": 2084
+  },
+  "Contact us and we will be in touch ",
+  [
+    2085
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 78,
+    "attrs": 2087,
+    "content": 2088
+  },
+  {
+    "level": 146,
+    "textAlign": 2080
+  },
+  [
+    2089
+  ],
+  {
+    "text": 2090,
+    "type": 84,
+    "marks": 2091
+  },
+  "same day, your way",
+  [
+    2092
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 2094
+  },
+  {
+    "textAlign": 2080
+  },
+  {
+    "type": 2096,
+    "content": 2097
+  },
+  "table",
+  [
+    2098
+  ],
+  {
+    "type": 2099,
+    "content": 2100
+  },
+  "tableRow",
+  [
+    2101,
+    2107
+  ],
+  {
+    "type": 2102,
+    "attrs": 2103,
+    "content": 2104
+  },
+  "tableCell",
+  {
+    "colspan": 80,
+    "rowspan": 80,
+    "colwidth": 147,
+    "backgroundColor": 147
+  },
+  [
+    2105
+  ],
+  {
+    "type": 120,
+    "attrs": 2106
+  },
+  {
+    "textAlign": 147
+  },
+  {
+    "type": 2102,
+    "attrs": 2108,
+    "content": 2109
+  },
+  {
+    "colspan": 80,
+    "rowspan": 80,
+    "colwidth": 147,
+    "backgroundColor": 147
+  },
+  [
+    2110
+  ],
+  {
+    "type": 120,
+    "attrs": 2111
+  },
+  {
+    "textAlign": 147
+  },
+  "FormBuilder",
+  {
+    "id": 147,
+    "alt": 147,
+    "name": 17,
+    "focus": 147,
+    "title": 147,
+    "source": 147,
+    "filename": 17,
+    "copyright": 147,
+    "fieldtype": 1335,
+    "meta_data": 2114
+  },
+  {},
+  "701cx00000g2LOl",
+  {
+    "type": 75,
+    "content": 2117
+  },
+  [
+    2118
+  ],
+  {
+    "type": 120,
+    "attrs": 2119
+  },
+  {
+    "textAlign": 147
+  },
+  "Thank you for getting in touch! We'll come back to you soon.",
+  "Something went wrong. Please try again.",
+  "contact-us",
+  "global/forms/contact-us",
+  100,
+  [],
+  117675529470358,
+  "d567ee30-9fb1-4c00-87be-d6d1b01e15b6",
+  "2025-11-29T12:57:31.050Z",
+  [],
+  "FormReference",
+  {
+    "_uid": 2132,
+    "tabs": 2133,
+    "content": 2473,
+    "component": 2485
+  },
+  "9d940805-a488-4487-92a4-4553c418df11",
+  [
+    2134,
+    2240,
+    2322,
+    2404
+  ],
+  {
+    "_uid": 2135,
+    "items": 2136,
+    "label": 2238,
+    "component": 2239
+  },
+  "7d66aa0f-d6f8-435d-ace1-7f7eccccdb6a",
+  [
+    2137,
+    2174,
+    2199,
+    2212,
+    2225
+  ],
+  {
+    "_uid": 2138,
+    "title": 2139,
+    "content": 2140,
+    "component": 2173
+  },
+  "fa5300bd-0122-4ae1-b05b-63bcc73ca68f",
+  "What does Terminal actually do?",
+  {
+    "type": 75,
+    "content": 2141
+  },
+  [
+    2142
+  ],
+  {
+    "type": 120,
+    "attrs": 2143,
+    "content": 2144
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2145,
+    2151,
+    2158,
+    2163,
+    2168
+  ],
+  {
+    "text": 2146,
+    "type": 84,
+    "marks": 2147
+  },
+  "Terminal is an AI-native Yard Operating System",
+  [
+    2148
+  ],
+  {
+    "type": 157,
+    "attrs": 2149
+  },
+  {
+    "color": 2150
+  },
+  "#1F1F1F",
+  {
+    "text": 2152,
+    "type": 84,
+    "marks": 2153
+  },
+  "TM",
+  [
+    2154,
+    2156
+  ],
+  {
+    "type": 157,
+    "attrs": 2155
+  },
+  {
+    "color": 2150
+  },
+  {
+    "type": 2157
+  },
+  "superscript",
+  {
+    "text": 2159,
+    "type": 84,
+    "marks": 2160
+  },
+  " (YOS",
+  [
+    2161
+  ],
+  {
+    "type": 157,
+    "attrs": 2162
+  },
+  {
+    "color": 2150
+  },
+  {
+    "text": 2152,
+    "type": 84,
+    "marks": 2164
+  },
+  [
+    2165,
+    2167
+  ],
+  {
+    "type": 157,
+    "attrs": 2166
+  },
+  {
+    "color": 2150
+  },
+  {
+    "type": 2157
+  },
+  {
+    "text": 2169,
+    "type": 84,
+    "marks": 2170
+  },
+  ") that uses computer vision to automate yard execution from gate to dock. It replaces manual logs with a system that proactively decides and executes the next best move in real-time.",
+  [
+    2171
+  ],
+  {
+    "type": 157,
+    "attrs": 2172
+  },
+  {
+    "color": 2150
+  },
+  "TabbedAccordionItem",
+  {
+    "_uid": 2175,
+    "title": 2176,
+    "content": 2177,
+    "component": 2173
+  },
+  "7a59feaa-09bb-43c1-ae93-457774136f53",
+  "How is this different from a traditional Yard Management System (YMS)?",
+  {
+    "type": 75,
+    "content": 2178
+  },
+  [
+    2179
+  ],
+  {
+    "type": 120,
+    "attrs": 2180,
+    "content": 2181
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2182,
+    2187,
+    2194
+  ],
+  {
+    "text": 2183,
+    "type": 84,
+    "marks": 2184
+  },
+  "Traditional YMS are \"digital clipboards\" that record what already happened; Terminal is an ",
+  [
+    2185
+  ],
+  {
+    "type": 157,
+    "attrs": 2186
+  },
+  {
+    "color": 2150
+  },
+  {
+    "text": 2188,
+    "type": 84,
+    "marks": 2189
+  },
+  "operating",
+  [
+    2190,
+    2192
+  ],
+  {
+    "type": 157,
+    "attrs": 2191
+  },
+  {
+    "color": 2150
+  },
+  {
+    "type": 2193
+  },
+  "italic",
+  {
+    "text": 2195,
+    "type": 84,
+    "marks": 2196
+  },
+  " system that sees what is happening now and orchestrates what needs to happen next in the yard.\u00a0",
+  [
+    2197
+  ],
+  {
+    "type": 157,
+    "attrs": 2198
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2200,
+    "title": 2201,
+    "content": 2202,
+    "component": 2173
+  },
+  "d768b9c1-a55c-4ec1-b3bb-bccc883702fe",
+  "What is \"Agentic AI\" in the context of the yard?",
+  {
+    "type": 75,
+    "content": 2203
+  },
+  [
+    2204
+  ],
+  {
+    "type": 120,
+    "attrs": 2205,
+    "content": 2206
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2207
+  ],
+  {
+    "text": 2208,
+    "type": 84,
+    "marks": 2209
+  },
+  "It acts as a 24/7 autonomous supervisor that handles exceptions and reprioritizes tasks based on real-time conditions, ensuring the most critical moves happen first (e.g. how to prepare and reallocate resources for a late appointment)",
+  [
+    2210
+  ],
+  {
+    "type": 157,
+    "attrs": 2211
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2213,
+    "title": 2214,
+    "content": 2215,
+    "component": 2173
+  },
+  "8c3a680e-0de1-4c15-bdba-5f54421dced0",
+  "How accurate is the data captured by your system?",
+  {
+    "type": 75,
+    "content": 2216
+  },
+  [
+    2217
+  ],
+  {
+    "type": 120,
+    "attrs": 2218,
+    "content": 2219
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2220
+  ],
+  {
+    "text": 2221,
+    "type": 84,
+    "marks": 2222
+  },
+  "Our proprietary computer vision stack delivers 50% or more improvement in data accuracy vs. manual operations, virtually eliminating the human error and \"lost assets\" common with manual entry.",
+  [
+    2223
+  ],
+  {
+    "type": 157,
+    "attrs": 2224
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2226,
+    "title": 2227,
+    "content": 2228,
+    "component": 2173
+  },
+  "025d6ee4-cbc7-4be7-87ee-bd12107573f3",
+  "Can we manage multiple sites from a single login?",
+  {
+    "type": 75,
+    "content": 2229
+  },
+  [
+    2230
+  ],
+  {
+    "type": 120,
+    "attrs": 2231,
+    "content": 2232
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2233
+  ],
+  {
+    "text": 2234,
+    "type": 84,
+    "marks": 2235
+  },
+  "Yes; Terminal provides a \"Global Control Tower\" view, allowing you to compare KPIs, dwell times, and performance across all facilities in your network in one place.",
+  [
+    2236
+  ],
+  {
+    "type": 157,
+    "attrs": 2237
+  },
+  {
+    "color": 2150
+  },
+  "Core Technology",
+  "TabbedAccordionTab",
+  {
+    "_uid": 2241,
+    "items": 2242,
+    "label": 2321,
+    "component": 2239
+  },
+  "dceb27e0-6179-4381-a4c7-17a0d4651ebe",
+  [
+    2243,
+    2256,
+    2269,
+    2282,
+    2295,
+    2308
+  ],
+  {
+    "_uid": 2244,
+    "title": 2245,
+    "content": 2246,
+    "component": 2173
+  },
+  "89f88d31-a35a-4aa7-8dca-19c26c47ff88",
+  "How is Terminal priced?",
+  {
+    "type": 75,
+    "content": 2247
+  },
+  [
+    2248
+  ],
+  {
+    "type": 120,
+    "attrs": 2249,
+    "content": 2250
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2251
+  ],
+  {
+    "text": 2252,
+    "type": 84,
+    "marks": 2253
+  },
+  "Terminal is priced as a competitive annual, all-inclusive as-a-service model for all hardware, support, and services. Deployments can vary and are charged as a separate up-front fee.",
+  [
+    2254
+  ],
+  {
+    "type": 157,
+    "attrs": 2255
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2257,
+    "title": 2258,
+    "content": 2259,
+    "component": 2173
+  },
+  "9e286feb-6db3-4f51-8291-512a571f1779",
+  "What kind of ROI can I expect?",
+  {
+    "type": 75,
+    "content": 2260
+  },
+  [
+    2261
+  ],
+  {
+    "type": 120,
+    "attrs": 2262,
+    "content": 2263
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2264
+  ],
+  {
+    "text": 2265,
+    "type": 84,
+    "marks": 2266
+  },
+  "Most customers see a 4x+ ROI within the first year and achieve a full payback in less than 5 months through labor savings and faster throughput.",
+  [
+    2267
+  ],
+  {
+    "type": 157,
+    "attrs": 2268
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2270,
+    "title": 2271,
+    "content": 2272,
+    "component": 2173
+  },
+  "5a7c581e-5744-4fcb-b29c-a1d012b8cc15",
+  "How does Terminal reduce carrier and facility costs?",
+  {
+    "type": 75,
+    "content": 2273
+  },
+  [
+    2274
+  ],
+  {
+    "type": 120,
+    "attrs": 2275,
+    "content": 2276
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2277
+  ],
+  {
+    "text": 2278,
+    "type": 84,
+    "marks": 2279
+  },
+  "We reduce labor costs by automating routine yard tasks, reduce driver detention fees by improving gate processing times, faster responsiveness at the dock, and maximum visibility to all asset inventory in the yard.\u00a0",
+  [
+    2280
+  ],
+  {
+    "type": 157,
+    "attrs": 2281
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2283,
+    "title": 2284,
+    "content": 2285,
+    "component": 2173
+  },
+  "2e58f1a1-3443-42ac-b90c-0507e9c5515e",
+  "Can Terminal help with regulatory compliance?",
+  {
+    "type": 75,
+    "content": 2286
+  },
+  [
+    2287
+  ],
+  {
+    "type": 120,
+    "attrs": 2288,
+    "content": 2289
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2290
+  ],
+  {
+    "text": 2291,
+    "type": 84,
+    "marks": 2292
+  },
+  "Yes; our Indirect Source Rule (ISR) feature automates compliance by generating audit-ready data for regulations like Rule 2305.",
+  [
+    2293
+  ],
+  {
+    "type": 157,
+    "attrs": 2294
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2296,
+    "title": 2297,
+    "content": 2298,
+    "component": 2173
+  },
+  "f6e2a6d8-062a-414d-bff5-90ea45e0b4ad",
+  "Who is Terminal best suited for?",
+  {
+    "type": 75,
+    "content": 2299
+  },
+  [
+    2300
+  ],
+  {
+    "type": 120,
+    "attrs": 2301,
+    "content": 2302
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2303
+  ],
+  {
+    "text": 2304,
+    "type": 84,
+    "marks": 2305
+  },
+  "Highly modular, Terminal is built for both mid-market and enterprise 3PLs, retailers, and manufacturers managing complex, medium- to high-volume multi-yard networks that want to scale without adding headcount.",
+  [
+    2306
+  ],
+  {
+    "type": 157,
+    "attrs": 2307
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2309,
+    "title": 2310,
+    "content": 2311,
+    "component": 2173
+  },
+  "7b4340cd-a099-4a03-bdf3-bf0535e4bca9",
+  "Is Terminal a stable long-term partner? ",
+  {
+    "type": 75,
+    "content": 2312
+  },
+  [
+    2313
+  ],
+  {
+    "type": 120,
+    "attrs": 2314,
+    "content": 2315
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2316
+  ],
+  {
+    "text": 2317,
+    "type": 84,
+    "marks": 2318
+  },
+  "Founded in 2023 and backed by 8VC and four of the top 10 U.S. logistics firms (including Prologis and Ryder), Terminal offers deep financial and strategic stability.",
+  [
+    2319
+  ],
+  {
+    "type": 157,
+    "attrs": 2320
+  },
+  {
+    "color": 2150
+  },
+  "Value",
+  {
+    "_uid": 2323,
+    "items": 2324,
+    "label": 2403,
+    "component": 2239
+  },
+  "b6b45d33-0378-4b49-ae6b-652e702734d3",
+  [
+    2325,
+    2338,
+    2351,
+    2364,
+    2377,
+    2390
+  ],
+  {
+    "_uid": 2326,
+    "title": 2327,
+    "content": 2328,
+    "component": 2173
+  },
+  "b27dfbd9-0b1e-4395-99c6-e2fad45bbf34",
+  "How fast can we go live?",
+  {
+    "type": 75,
+    "content": 2329
+  },
+  [
+    2330
+  ],
+  {
+    "type": 120,
+    "attrs": 2331,
+    "content": 2332
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2333
+  ],
+  {
+    "text": 2334,
+    "type": 84,
+    "marks": 2335
+  },
+  "Gate automation can be live in as little as 5 days, with full yard orchestration typically completed in 45 days.",
+  [
+    2336
+  ],
+  {
+    "type": 157,
+    "attrs": 2337
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2339,
+    "title": 2340,
+    "content": 2341,
+    "component": 2173
+  },
+  "6220d91b-0e20-4a7c-b208-10f841ff7673",
+  "Does Terminal integrate with my existing WMS/TMS?",
+  {
+    "type": 75,
+    "content": 2342
+  },
+  [
+    2343
+  ],
+  {
+    "type": 120,
+    "attrs": 2344,
+    "content": 2345
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2346
+  ],
+  {
+    "text": 2347,
+    "type": 84,
+    "marks": 2348
+  },
+  "Yes; we offer seamless, event-driven integration with major platforms like Manhattan, SAP, Blue Yonder, FourKites, and project44.",
+  [
+    2349
+  ],
+  {
+    "type": 157,
+    "attrs": 2350
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2352,
+    "title": 2353,
+    "content": 2354,
+    "component": 2173
+  },
+  "b3672b11-859f-45f8-a1aa-35418859fbe8",
+  "Do I need to buy expensive proprietary cameras?",
+  {
+    "type": 75,
+    "content": 2355
+  },
+  [
+    2356
+  ],
+  {
+    "type": 120,
+    "attrs": 2357,
+    "content": 2358
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2359
+  ],
+  {
+    "text": 2360,
+    "type": 84,
+    "marks": 2361
+  },
+  "No; Terminal is hardware-agnostic and can often leverage your existing IP cameras, or you can use our plug-and-play \"Terminal in a Camera\" bundles.",
+  [
+    2362
+  ],
+  {
+    "type": 157,
+    "attrs": 2363
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2365,
+    "title": 2366,
+    "content": 2367,
+    "component": 2173
+  },
+  "448ad380-c09c-4821-8c57-dc3025344522",
+  "Is the platform modular or \"all-or-nothing\"?",
+  {
+    "type": 75,
+    "content": 2368
+  },
+  [
+    2369
+  ],
+  {
+    "type": 120,
+    "attrs": 2370,
+    "content": 2371
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2372
+  ],
+  {
+    "text": 2373,
+    "type": 84,
+    "marks": 2374
+  },
+  "The system is highly configurable; you can start with a single use case, like Gate Acceleration, and expand into full yard orchestration over time.",
+  [
+    2375
+  ],
+  {
+    "type": 157,
+    "attrs": 2376
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2378,
+    "title": 2379,
+    "content": 2380,
+    "component": 2173
+  },
+  "eec49cc9-7d64-468f-98bb-310a3530e057",
+  "What happens if our site\u2019s internet goes down?",
+  {
+    "type": 75,
+    "content": 2381
+  },
+  [
+    2382
+  ],
+  {
+    "type": 120,
+    "attrs": 2383,
+    "content": 2384
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2385
+  ],
+  {
+    "text": 2386,
+    "type": 84,
+    "marks": 2387
+  },
+  "Terminal is designed with local resilience; mission-critical tasks continue to buffer locally and sync to the cloud once connectivity is restored.",
+  [
+    2388
+  ],
+  {
+    "type": 157,
+    "attrs": 2389
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2391,
+    "title": 2392,
+    "content": 2393,
+    "component": 2173
+  },
+  "7a1a3025-9fb6-48a8-8bca-2dcadb80b01a",
+  "How does Terminal protect my data?",
+  {
+    "type": 75,
+    "content": 2394
+  },
+  [
+    2395
+  ],
+  {
+    "type": 120,
+    "attrs": 2396,
+    "content": 2397
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2398
+  ],
+  {
+    "text": 2399,
+    "type": 84,
+    "marks": 2400
+  },
+  "We use a zero-trust security model with industry-standard encryption and are currently in the process of achieving SOC-2 compliance.",
+  [
+    2401
+  ],
+  {
+    "type": 157,
+    "attrs": 2402
+  },
+  {
+    "color": 2150
+  },
+  "Implementation",
+  {
+    "_uid": 2405,
+    "items": 2406,
+    "label": 2472,
+    "component": 2239
+  },
+  "48064379-150b-4b61-aadc-6987e47d7e5b",
+  [
+    2407,
+    2420,
+    2433,
+    2446,
+    2459
+  ],
+  {
+    "_uid": 2408,
+    "title": 2409,
+    "content": 2410,
+    "component": 2173
+  },
+  "b6a2868c-e819-4f9a-8911-e503e5faf38f",
+  "How do drivers and yard spotters interact with the system?",
+  {
+    "type": 75,
+    "content": 2411
+  },
+  [
+    2412
+  ],
+  {
+    "type": 120,
+    "attrs": 2413,
+    "content": 2414
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2415
+  ],
+  {
+    "text": 2416,
+    "type": 84,
+    "marks": 2417
+  },
+  "Terminal is browser-based (no app to download). Drivers can use their personal mobile devices, while spotters and dock workers can be outfitted with any browser-enabled mobile device approved by the operator.\u00a0",
+  [
+    2418
+  ],
+  {
+    "type": 157,
+    "attrs": 2419
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2421,
+    "title": 2422,
+    "content": 2423,
+    "component": 2173
+  },
+  "0f2e45fa-bc19-4989-b435-7444a08784a1",
+  "How does this change the role of my yard office staff?",
+  {
+    "type": 75,
+    "content": 2424
+  },
+  [
+    2425
+  ],
+  {
+    "type": 120,
+    "attrs": 2426,
+    "content": 2427
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2428
+  ],
+  {
+    "text": 2429,
+    "type": 84,
+    "marks": 2430
+  },
+  "Staff shift from manual data entry to \"exception management,\" only intervening when the AI flags a specific issue that requires human judgment.",
+  [
+    2431
+  ],
+  {
+    "type": 157,
+    "attrs": 2432
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2434,
+    "title": 2435,
+    "content": 2436,
+    "component": 2173
+  },
+  "7f0369fe-bedb-47d8-8666-e3b40cdd3ade",
+  "Will implementation disrupt my current operations?",
+  {
+    "type": 75,
+    "content": 2437
+  },
+  [
+    2438
+  ],
+  {
+    "type": 120,
+    "attrs": 2439,
+    "content": 2440
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2441
+  ],
+  {
+    "text": 2442,
+    "type": 84,
+    "marks": 2443
+  },
+  "No; our deployment model requires little operational downtime and carries a very low IT lift for your team.",
+  [
+    2444
+  ],
+  {
+    "type": 157,
+    "attrs": 2445
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2447,
+    "title": 2448,
+    "content": 2449,
+    "component": 2173
+  },
+  "0aa420a1-b704-4369-a536-a341f4d20d73",
+  "What kind of support and training do you provide?",
+  {
+    "type": 75,
+    "content": 2450
+  },
+  [
+    2451
+  ],
+  {
+    "type": 120,
+    "attrs": 2452,
+    "content": 2453
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2454
+  ],
+  {
+    "text": 2455,
+    "type": 84,
+    "marks": 2456
+  },
+  "We provide \"White-Glove\" on-site training for all shifts, 24/7 live technical support, and a dedicated hypercare period post-launch.",
+  [
+    2457
+  ],
+  {
+    "type": 157,
+    "attrs": 2458
+  },
+  {
+    "color": 2150
+  },
+  {
+    "_uid": 2460,
+    "title": 2461,
+    "content": 2462,
+    "component": 2173
+  },
+  "36e52178-4972-4ac1-b6a5-31d0e5f14c75",
+  "What is your system availability guarantee?",
+  {
+    "type": 75,
+    "content": 2463
+  },
+  [
+    2464
+  ],
+  {
+    "type": 120,
+    "attrs": 2465,
+    "content": 2466
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2467
+  ],
+  {
+    "text": 2468,
+    "type": 84,
+    "marks": 2469
+  },
+  "As long as yard internet is running, Terminal runs at a 99.9% uptime for all mission-critical workflows to ensure your yard operations never stop.",
+  [
+    2470
+  ],
+  {
+    "type": 157,
+    "attrs": 2471
+  },
+  {
+    "color": 2150
+  },
+  "Site Operations",
+  {
+    "type": 75,
+    "content": 2474
+  },
+  [
+    2475,
+    2480
+  ],
+  {
+    "type": 78,
+    "attrs": 2476,
+    "content": 2477
+  },
+  {
+    "level": 146,
+    "textAlign": 147
+  },
+  [
+    2478
+  ],
+  {
+    "text": 2479,
+    "type": 84
+  },
+  "FAQs",
+  {
+    "type": 120,
+    "attrs": 2481,
+    "content": 2482
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2483
+  ],
+  {
+    "text": 2484,
+    "type": 84
+  },
+  "Here are the most common questions teams have before getting started with Terminal.",
+  "TabbedAccordion",
+  "StoryblokPage",
+  {
+    "id": 1333,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1334,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 2488,
+    "is_external_url": 58
+  },
+  {},
+  "Terminal Yard Operating System | The New Industry Standard in Yard Operations",
+  "Max throughput. Easy-to-use. Rapid ROI. Terminal Yard Operating System is the only AI-native, fully-integrated platform for the yard of the future. ",
+  110,
+  [],
+  "65fa8950-3423-49ef-9c7a-372a106ee87f",
+  "2025-04-29T17:32:17.689Z",
+  [],
+  [
+    2497,
+    2501
+  ],
+  {
+    "name": 1719,
+    "created_at": 1720,
+    "published_at": 1721,
+    "updated_at": 1722,
+    "id": 1723,
+    "uuid": 1724,
+    "content": 2498,
+    "slug": 1741,
+    "full_slug": 1742,
+    "sort_by_date": 147,
+    "position": 1385,
+    "tag_list": 2499,
+    "is_startpage": 34,
+    "parent_id": 1744,
+    "meta_data": 147,
+    "group_id": 1745,
+    "first_published_at": 1746,
+    "release_id": 147,
+    "lang": 1389,
+    "path": 147,
+    "alternates": 2500,
+    "default_full_slug": 147,
+    "translated_slugs": 147
+  },
+  {
+    "_uid": 1726,
+    "label": 1727,
+    "title": 1728,
+    "component": 1719,
+    "cta_title": 1729,
+    "disclaimer": 17,
+    "campaign_id": 1730,
+    "cta_button_text": 1731,
+    "cta_description": 1732,
+    "field_label_wage": 1733,
+    "field_label_gates": 1734,
+    "field_label_shifts": 1735,
+    "cta_success_message": 1736,
+    "field_label_checkins": 1737,
+    "field_label_spotters": 1738,
+    "field_label_demurrage": 1739,
+    "field_label_operating_days": 1740
+  },
+  [],
+  [],
+  {
+    "name": 1943,
+    "created_at": 1944,
+    "published_at": 1945,
+    "updated_at": 1946,
+    "id": 1947,
+    "uuid": 1948,
+    "content": 2502,
+    "slug": 2122,
+    "full_slug": 2123,
+    "sort_by_date": 147,
+    "position": 2124,
+    "tag_list": 2613,
+    "is_startpage": 58,
+    "parent_id": 2126,
+    "meta_data": 147,
+    "group_id": 2127,
+    "first_published_at": 2128,
+    "release_id": 147,
+    "lang": 1389,
+    "path": 147,
+    "alternates": 2614,
+    "default_full_slug": 147,
+    "translated_slugs": 147
+  },
+  {
+    "_uid": 1950,
+    "info": 2503,
+    "step": 2556,
+    "theme": 2019,
+    "fields": 2558,
+    "headline": 2577,
+    "component": 2112,
+    "info_image": 2607,
+    "campaign_id": 2115,
+    "footer_info": 2609,
+    "success_message": 2120,
+    "notification_style": 1389,
+    "submit_button_text": 1731,
+    "default_error_message": 2121
+  },
+  {
+    "type": 75,
+    "content": 2504
+  },
+  [
+    2505,
+    2512,
+    2541,
+    2550
+  ],
+  {
+    "type": 120,
+    "attrs": 2506,
+    "content": 2507
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2508
+  ],
+  {
+    "text": 1957,
+    "type": 84,
+    "marks": 2509
+  },
+  [
+    2510
+  ],
+  {
+    "type": 157,
+    "attrs": 2511
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 1962,
+    "content": 2513
+  },
+  [
+    2514,
+    2523,
+    2532
+  ],
+  {
+    "type": 1965,
+    "content": 2515
+  },
+  [
+    2516
+  ],
+  {
+    "type": 120,
+    "attrs": 2517,
+    "content": 2518
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2519
+  ],
+  {
+    "text": 1971,
+    "type": 84,
+    "marks": 2520
+  },
+  [
+    2521
+  ],
+  {
+    "type": 157,
+    "attrs": 2522
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 1965,
+    "content": 2524
+  },
+  [
+    2525
+  ],
+  {
+    "type": 120,
+    "attrs": 2526,
+    "content": 2527
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2528
+  ],
+  {
+    "text": 1981,
+    "type": 84,
+    "marks": 2529
+  },
+  [
+    2530
+  ],
+  {
+    "type": 157,
+    "attrs": 2531
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 1965,
+    "content": 2533
+  },
+  [
+    2534
+  ],
+  {
+    "type": 120,
+    "attrs": 2535,
+    "content": 2536
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2537
+  ],
+  {
+    "text": 1991,
+    "type": 84,
+    "marks": 2538
+  },
+  [
+    2539
+  ],
+  {
+    "type": 157,
+    "attrs": 2540
+  },
+  {
+    "color": 17
+  },
+  {
+    "type": 120,
+    "attrs": 2542,
+    "content": 2543
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2544,
+    2545,
+    2546
+  ],
+  {
+    "type": 740
+  },
+  {
+    "type": 740
+  },
+  {
+    "text": 2001,
+    "type": 84,
+    "marks": 2547
+  },
+  [
+    2548
+  ],
+  {
+    "type": 157,
+    "attrs": 2549
+  },
+  {
+    "color": 2005
+  },
+  {
+    "type": 120,
+    "attrs": 2551,
+    "content": 2552
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2553
+  ],
+  {
+    "type": 846,
+    "attrs": 2554
+  },
+  {
+    "id": 2011,
+    "alt": 17,
+    "src": 2012,
+    "title": 17,
+    "source": 17,
+    "copyright": 17,
+    "meta_data": 2555
+  },
+  {},
+  [
+    2557
+  ],
+  {
+    "id": 2016,
+    "_uid": 2017,
+    "title": 17,
+    "component": 2018
+  },
+  [
+    2559,
+    2561,
+    2564,
+    2566,
+    2568,
+    2570
+  ],
+  {
+    "key": 2022,
+    "_uid": 2023,
+    "type": 84,
+    "label": 2024,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2560,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2028
+  },
+  [],
+  {
+    "key": 2030,
+    "_uid": 2031,
+    "type": 84,
+    "label": 51,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2562,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2038
+  },
+  [
+    2563
+  ],
+  {
+    "key": 2034,
+    "_uid": 2035,
+    "value": 2036,
+    "component": 2037
+  },
+  {
+    "key": 61,
+    "_uid": 2040,
+    "type": 2041,
+    "label": 2042,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2565,
+    "required": 58,
+    "component": 2027,
+    "placeholder": 2044
+  },
+  [],
+  {
+    "key": 72,
+    "_uid": 2046,
+    "type": 72,
+    "label": 69,
+    "width": 2025,
+    "stepId": 2016,
+    "options": 2567,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 71
+  },
+  [],
+  {
+    "key": 66,
+    "_uid": 2049,
+    "type": 84,
+    "label": 2050,
+    "stepId": 2016,
+    "options": 2569,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2052
+  },
+  [],
+  {
+    "key": 2054,
+    "_uid": 2055,
+    "type": 2056,
+    "label": 2057,
+    "stepId": 2016,
+    "options": 2571,
+    "required": 34,
+    "component": 2027,
+    "placeholder": 2075
+  },
+  [
+    2572,
+    2573,
+    2574,
+    2575,
+    2576
+  ],
+  {
+    "key": 2060,
+    "_uid": 2061,
+    "value": 2060,
+    "component": 2037
+  },
+  {
+    "key": 2063,
+    "_uid": 2064,
+    "value": 2065,
+    "component": 2037
+  },
+  {
+    "key": 2067,
+    "_uid": 2068,
+    "type": 17,
+    "value": 2067,
+    "component": 2037
+  },
+  {
+    "key": 2070,
+    "_uid": 2071,
+    "value": 2070,
+    "component": 2037
+  },
+  {
+    "key": 2073,
+    "_uid": 2074,
+    "value": 2073,
+    "component": 2037
+  },
+  {
+    "type": 75,
+    "content": 2578
+  },
+  [
+    2579,
+    2585,
+    2591,
+    2593
+  ],
+  {
+    "type": 78,
+    "attrs": 2580,
+    "content": 2581
+  },
+  {
+    "level": 146,
+    "textAlign": 2080
+  },
+  [
+    2582
+  ],
+  {
+    "text": 2083,
+    "type": 84,
+    "marks": 2583
+  },
+  [
+    2584
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 78,
+    "attrs": 2586,
+    "content": 2587
+  },
+  {
+    "level": 146,
+    "textAlign": 2080
+  },
+  [
+    2588
+  ],
+  {
+    "text": 2090,
+    "type": 84,
+    "marks": 2589
+  },
+  [
+    2590
+  ],
+  {
+    "type": 832
+  },
+  {
+    "type": 120,
+    "attrs": 2592
+  },
+  {
+    "textAlign": 2080
+  },
+  {
+    "type": 2096,
+    "content": 2594
+  },
+  [
+    2595
+  ],
+  {
+    "type": 2099,
+    "content": 2596
+  },
+  [
+    2597,
+    2602
+  ],
+  {
+    "type": 2102,
+    "attrs": 2598,
+    "content": 2599
+  },
+  {
+    "colspan": 80,
+    "rowspan": 80,
+    "colwidth": 147,
+    "backgroundColor": 147
+  },
+  [
+    2600
+  ],
+  {
+    "type": 120,
+    "attrs": 2601
+  },
+  {
+    "textAlign": 147
+  },
+  {
+    "type": 2102,
+    "attrs": 2603,
+    "content": 2604
+  },
+  {
+    "colspan": 80,
+    "rowspan": 80,
+    "colwidth": 147,
+    "backgroundColor": 147
+  },
+  [
+    2605
+  ],
+  {
+    "type": 120,
+    "attrs": 2606
+  },
+  {
+    "textAlign": 147
+  },
+  {
+    "id": 147,
+    "alt": 147,
+    "name": 17,
+    "focus": 147,
+    "title": 147,
+    "source": 147,
+    "filename": 17,
+    "copyright": 147,
+    "fieldtype": 1335,
+    "meta_data": 2608
+  },
+  {},
+  {
+    "type": 75,
+    "content": 2610
+  },
+  [
+    2611
+  ],
+  {
+    "type": 120,
+    "attrs": 2612
+  },
+  {
+    "textAlign": 147
+  },
+  [],
+  [],
+  [],
+  {
+    "age": 2617,
+    "cache-control": 2618,
+    "cf-cache-status": 2619,
+    "cf-ray": 2620,
+    "connection": 2621,
+    "content-type": 2622,
+    "date": 2623,
+    "etag": 2624,
+    "referrer-policy": 2625,
+    "sb-be-version": 2626,
+    "server": 2627,
+    "strict-transport-security": 2628,
+    "transfer-encoding": 2629,
+    "vary": 2630,
+    "via": 2631,
+    "x-amz-cf-id": 2632,
+    "x-amz-cf-pop": 2633,
+    "x-cache": 2634,
+    "x-content-type-options": 2635,
+    "x-frame-options": 2636,
+    "x-permitted-cross-domain-policies": 1713,
+    "x-request-id": 2637,
+    "x-runtime": 2638,
+    "x-xss-protection": 2639
+  },
+  "44168",
+  "max-age=0, public, s-maxage=604800, stale-if-error=3600",
+  "DYNAMIC",
+  "a60f010acac8b034-SIN",
+  "close",
+  "application/json; charset=utf-8",
+  "Fri, 27 Nov 2026 06:16:26 GMT",
+  "W/\"60244479068bca8d29bea31f00497ea9\"",
+  "strict-origin-when-cross-origin",
+  "5.1011.0",
+  "cloudflare",
+  "max-age=31536000",
+  "chunked",
+  "Origin,Accept-Encoding",
+  "1.1 37141df361655af766631b5a37106772.cloudfront.net (CloudFront)",
+  "Upagn0k2n6pB7_sI6n1LVBPR8Va8Nsu2SZQ10zph0ytQ6Y7fwYRn-A==",
+  "SIN3-P4",
+  "Hit from cloudfront",
+  "nosniff",
+  "SAMEORIGIN",
+  "09307117-3a35-4152-b353-0a52827ea02a",
+  "0.042722",
+  "0",
+  [
+    2641,
+    2667,
+    2692,
+    2729
+  ],
+  {
+    "tab_label": 2642,
+    "title": 2643,
+    "description": 2650,
+    "background_image": 2660,
+    "background_color": 2662,
+    "button": 2664
+  },
+  "AT THE GATE",
+  {
+    "type": 75,
+    "content": 2644
+  },
+  [
+    2645
+  ],
+  {
+    "type": 120,
+    "attrs": 2646,
+    "content": 2647
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2648
+  ],
+  {
+    "text": 2649,
+    "type": 84
+  },
+  "Automate and Expedite Gate Operations",
+  {
+    "type": 75,
+    "content": 2651
+  },
+  [
+    2652
+  ],
+  {
+    "type": 120,
+    "attrs": 2653,
+    "content": 2654
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2655
+  ],
+  {
+    "text": 2656,
+    "type": 84,
+    "marks": 2657
+  },
+  "Our system automates and streamlines the entire check-in and check-out process. The AI Computer Vision system accelerates gate flow, improves data accuracy,  reduces manual labor, and by integrating with your TMS, manages arrivals and enables digital compliance forms, replacing paper-based inspections.",
+  [
+    2658
+  ],
+  {
+    "type": 157,
+    "attrs": 2659
+  },
+  {
+    "color": 830
+  },
+  {
+    "id": 1631,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1632,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 2661,
+    "is_external_url": 58
+  },
+  {},
+  {
+    "value": 2663
+  },
+  "#ABFF02",
+  {
+    "label": 2665,
+    "link": 2666
+  },
+  "More",
+  {
+    "url": 17,
+    "cached_url": 194
+  },
+  {
+    "tab_label": 2668,
+    "title": 2669,
+    "description": 2676,
+    "background_image": 2686,
+    "background_color": 2688,
+    "button": 2690
+  },
+  "IN THE YARD",
+  {
+    "type": 75,
+    "content": 2670
+  },
+  [
+    2671
+  ],
+  {
+    "type": 120,
+    "attrs": 2672,
+    "content": 2673
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2674
+  ],
+  {
+    "text": 2675,
+    "type": 84
+  },
+  "Real-Time Visibility and Workflow Automation",
+  {
+    "type": 75,
+    "content": 2677
+  },
+  [
+    2678
+  ],
+  {
+    "type": 120,
+    "attrs": 2679,
+    "content": 2680
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2681
+  ],
+  {
+    "text": 2682,
+    "type": 84,
+    "marks": 2683
+  },
+  "Our solution provides real-time visibility of all assets and goods from arrival to departure. It automates critical workflows, manages spotter vehicles, and helps plan shipments and appointments.",
+  [
+    2684
+  ],
+  {
+    "type": 157,
+    "attrs": 2685
+  },
+  {
+    "color": 830
+  },
+  {
+    "id": 1652,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1653,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 2687,
+    "is_external_url": 58
+  },
+  {},
+  {
+    "value": 2689
+  },
+  "#c2c2c2",
+  {
+    "label": 2665,
+    "link": 2691
+  },
+  {
+    "url": 17,
+    "cached_url": 202
+  },
+  {
+    "tab_label": 2693,
+    "title": 2694,
+    "description": 2701,
+    "background_image": 2721,
+    "background_color": 2725,
+    "button": 2727
+  },
+  "AT THE DOCK",
+  {
+    "type": 75,
+    "content": 2695
+  },
+  [
+    2696
+  ],
+  {
+    "type": 120,
+    "attrs": 2697,
+    "content": 2698
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2699
+  ],
+  {
+    "text": 2700,
+    "type": 84
+  },
+  "Optimize Loading and Improve Dock Efficiency",
+  {
+    "type": 75,
+    "content": 2702
+  },
+  [
+    2703
+  ],
+  {
+    "type": 120,
+    "attrs": 2704,
+    "content": 2705
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2706,
+    2711,
+    2716
+  ],
+  {
+    "text": 2707,
+    "type": 84,
+    "marks": 2708
+  },
+  "YOS",
+  [
+    2709
+  ],
+  {
+    "type": 157,
+    "attrs": 2710
+  },
+  {
+    "color": 830
+  },
+  {
+    "text": 2152,
+    "type": 84,
+    "marks": 2712
+  },
+  [
+    2713,
+    2715
+  ],
+  {
+    "type": 157,
+    "attrs": 2714
+  },
+  {
+    "color": 830
+  },
+  {
+    "type": 2157
+  },
+  {
+    "text": 2717,
+    "type": 84,
+    "marks": 2718
+  },
+  "\u00a0 streamlines loading and monitoring by integrating with your Warehouse Management System (WMS) to synchronize dock schedules with real-time yard activity. It offers a clear view of all incoming and outgoing shipments, helps manage dock door availability, and allows for pre-planning to reduce wait times.",
+  [
+    2719
+  ],
+  {
+    "type": 157,
+    "attrs": 2720
+  },
+  {
+    "color": 830
+  },
+  {
+    "id": 2722,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 2723,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 2724,
+    "is_external_url": 58
+  },
+  113821374604331,
+  "https://a.storyblok.com/f/337048/565x336/e5f3b11568/dock-doors.png",
+  {},
+  {
+    "value": 2726
+  },
+  "#052424",
+  {
+    "label": 2665,
+    "link": 2728
+  },
+  {
+    "url": 17,
+    "cached_url": 211
+  },
+  {
+    "tab_label": 2730,
+    "title": 2731,
+    "description": 2738,
+    "background_image": 2748,
+    "background_color": 2750,
+    "button": 2751
+  },
+  "ACROSS OPERATIONS",
+  {
+    "type": 75,
+    "content": 2732
+  },
+  [
+    2733
+  ],
+  {
+    "type": 120,
+    "attrs": 2734,
+    "content": 2735
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2736
+  ],
+  {
+    "text": 2737,
+    "type": 84
+  },
+  "A Unified, Connected Data-Driven System",
+  {
+    "type": 75,
+    "content": 2739
+  },
+  [
+    2740
+  ],
+  {
+    "type": 120,
+    "attrs": 2741,
+    "content": 2742
+  },
+  {
+    "textAlign": 147
+  },
+  [
+    2743
+  ],
+  {
+    "text": 2744,
+    "type": 84,
+    "marks": 2745
+  },
+  "From gate to dock and beyond, our system offers a cohesive platform that optimizes workflows and provides maximum visibility across all your yards. It delivers real-time insights and analytics through custom dashboards and alerts, helping you make data-driven decisions.",
+  [
+    2746
+  ],
+  {
+    "type": 157,
+    "attrs": 2747
+  },
+  {
+    "color": 830
+  },
+  {
+    "id": 1673,
+    "alt": 17,
+    "name": 17,
+    "focus": 17,
+    "title": 17,
+    "source": 17,
+    "filename": 1674,
+    "copyright": 17,
+    "fieldtype": 1335,
+    "meta_data": 2749,
+    "is_external_url": 58
+  },
+  {},
+  {
+    "value": 2663
+  },
+  {
+    "label": 2665,
+    "link": 2752
+  },
+  {
+    "url": 17,
+    "cached_url": 219
+  },
+  [
+    "Reactive",
+    2754
+  ],
+  {
+    "$spage-header-visibility": 1389,
+    "$s{\"version\":\"published\",\"resolve_relations\":[\"FormReference.form\",\"LinksList.sections\",\"CaseStudyReference.case_study\",\"ROICalculatorReference.calculator\",\"GraderReference.grader\"]}home-state": 1451,
+    "$ssite-config": 2755
+  },
+  {
+    "_priority": 2756,
+    "env": 2759,
+    "name": 2760,
+    "url": 2761
+  },
+  {
+    "name": 2757,
+    "env": 2758,
+    "url": 2757
+  },
+  -3,
+  -15,
+  "production",
+  "Terminal Industries",
+  "https://terminal-industries.com/",
+  [
+    "Set"
+  ],
+  [
+    "ShallowReactive",
+    2764
+  ],
+  {
+    "config:storyblok": 147,
+    "{\"version\":\"published\",\"resolve_relations\":[\"FormReference.form\",\"LinksList.sections\",\"CaseStudyReference.case_study\",\"ROICalculatorReference.calculator\",\"GraderReference.grader\"]}home": 147,
+    "features-carousel-expandable-items:49b45e2c-17fb-4619-82fe-1fbdebed21f0,fe9b1e18-bb07-461e-bfea-2d551efa8d26,94f2bebb-17bd-4ab3-b680-143d666b7ec0,b82a5139-4326-4f29-a6be-2bd62e7c85a4": 147
+  },
+  {
+    "loader": 2766
+  },
+  {
+    "loaded": 2767,
+    "animate": 2769
+  },
+  [
+    "EmptyRef",
+    2768
+  ],
+  "false",
+  [
+    "EmptyRef",
+    2768
+  ]
+]
