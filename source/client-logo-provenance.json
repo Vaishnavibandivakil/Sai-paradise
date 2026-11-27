@@ -1,18 +1,122 @@
 [
   {
+    "name": "Amara Raja",
     "url": "https://www.saiparadise.com/images/blog/c16.jpg",
     "local": "/sai-assets/clients/c16.jpg"
   },
   {
+    "name": "HBL",
     "url": "https://www.saiparadise.com/images/blog/c15.jpg",
     "local": "/sai-assets/clients/c15.jpg"
   },
   {
+    "name": "Godrej",
     "url": "https://www.saiparadise.com/images/blog/c23.jpg",
     "local": "/sai-assets/clients/c23.jpg"
   },
   {
+    "name": "Gulf",
     "url": "https://www.saiparadise.com/images/blog/c22.jpg",
     "local": "/sai-assets/clients/c22.jpg"
+  },
+  {
+    "name": "Molex",
+    "url": "https://www.saiparadise.com/images/blog/c21.jpg",
+    "local": "/sai-assets/clients/c21.jpg"
+  },
+  {
+    "name": "Yazaki",
+    "url": "https://www.saiparadise.com/images/blog/c24.jpg",
+    "local": "/sai-assets/clients/c24.jpg"
+  },
+  {
+    "name": "Tata",
+    "url": "https://www.saiparadise.com/images/blog/c37.jpg",
+    "local": "/sai-assets/clients/c37.jpg"
+  },
+  {
+    "name": "Bosch",
+    "url": "https://www.saiparadise.com/images/blog/c41.jpg",
+    "local": "/sai-assets/clients/c41.jpg"
+  },
+  {
+    "name": "Exide",
+    "url": "https://www.saiparadise.com/images/blog/C30.jpg",
+    "local": "/sai-assets/clients/C30.jpg"
+  },
+  {
+    "name": "Alstom",
+    "url": "https://www.saiparadise.com/images/blog/c20.jpg",
+    "local": "/sai-assets/clients/c20.jpg"
+  },
+  {
+    "name": "Western",
+    "url": "https://www.saiparadise.com/images/blog/c25.jpg",
+    "local": "/sai-assets/clients/c25.jpg"
+  },
+  {
+    "name": "Amphenol",
+    "url": "https://www.saiparadise.com/images/blog/c26.jpg",
+    "local": "/sai-assets/clients/c26.jpg"
+  },
+  {
+    "name": "Delfingen",
+    "url": "https://www.saiparadise.com/images/blog/c27.jpg",
+    "local": "/sai-assets/clients/c27.jpg"
+  },
+  {
+    "name": "WABCO",
+    "url": "https://www.saiparadise.com/images/blog/c28.jpg",
+    "local": "/sai-assets/clients/c28.jpg"
+  },
+  {
+    "name": "LS Cable & System",
+    "url": "https://www.saiparadise.com/images/blog/c29.jpg",
+    "local": "/sai-assets/clients/c29.jpg"
+  },
+  {
+    "name": "Federal-Mogul",
+    "url": "https://www.saiparadise.com/images/blog/c32.jpg",
+    "local": "/sai-assets/clients/c32.jpg"
+  },
+  {
+    "name": "Elcom",
+    "url": "https://www.saiparadise.com/images/blog/c33.jpg",
+    "local": "/sai-assets/clients/c33.jpg"
+  },
+  {
+    "name": "L&T Switchgear",
+    "url": "https://www.saiparadise.com/images/blog/c34.jpg",
+    "local": "/sai-assets/clients/c34.jpg"
+  },
+  {
+    "name": "Medha",
+    "url": "https://www.saiparadise.com/images/blog/c35.jpg",
+    "local": "/sai-assets/clients/c35.jpg"
+  },
+  {
+    "name": "Polycab",
+    "url": "https://www.saiparadise.com/images/blog/c36.jpg",
+    "local": "/sai-assets/clients/c36.jpg"
+  },
+  {
+    "name": "Toshiba",
+    "url": "https://www.saiparadise.com/images/blog/c38.jpg",
+    "local": "/sai-assets/clients/c38.jpg"
+  },
+  {
+    "name": "TVS",
+    "url": "https://www.saiparadise.com/images/blog/c39.jpg",
+    "local": "/sai-assets/clients/c39.jpg"
+  },
+  {
+    "name": "Delphi",
+    "url": "https://www.saiparadise.com/images/blog/c43.jpg",
+    "local": "/sai-assets/clients/c43.jpg"
+  },
+  {
+    "name": "TDK EPCOS",
+    "url": "https://www.saiparadise.com/images/blog/c44.jpg",
+    "local": "/sai-assets/clients/c44.jpg"
   }
 ]
