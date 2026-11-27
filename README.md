@@ -1,13 +1,9 @@
 # Sai Paradise Machine Tools
 
-Terminal Industries inspired visual direction with a full width industrial hero, responsive typography, a sticky scroll machine showcase, process tabs, machine carousel, hover effects and enquiry dialog. Uses Sai Paradise imagery and the requested red/slate palette.
+Terminal Industries reference adaptation: compact fixed navigation, pinned cinematic scroll sequence, centered sentence-case headings, rounded process cards, machine video feature, modular machine carousel, FAQs, and enquiry dialog. Red/slate brand palette.
 
-## Local preview
+Run `python3 -m http.server 4173 --directory dist` and visit http://localhost:4173/promo/.
 
-Run `python3 -m http.server 4173 --directory dist` and open http://localhost:4173/promo/. Use a normal browser window for the full desktop layout; a narrow side panel uses the mobile layout.
+Edit `source/terminal.html`, `dist/terminal.css`, and `dist/terminal.js`. Run `python3 build_terminal.py` to update both HTML entrypoints. Previous designs remain in source and scripts as references.
 
-## Editing
-
-`build_visual.py` generates both entrypoints from the page template and `source/process.html`. Run `python3 build_visual.py` after template changes. Styles: `dist/visual.css`; interactions: `dist/visual.js` and `dist/sai-promo.js`. `retarget_promo.py` is the archived earlier Farm markup adaptation.
-
-The enquiry form prepares an email in the visitor’s mail app. No submission backend is configured. The original reference files remain in source for reference.
+The opening uses Sai Paradise machine media and a wire-path illustration in place of Terminal’s proprietary truck animation. The enquiry form prepares an email in the visitor’s mail app.
