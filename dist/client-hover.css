@@ -3,10 +3,10 @@
 .client-grid>.client-cell{position:relative;isolation:isolate;background:var(--paper);outline:none;transition:background .4s}
 .client-grid>.client-cell:before{content:none}
 .client-grid>.client-cell:after{content:'';position:absolute;inset:-1px;z-index:3;pointer-events:none;border:1px solid #c7706044;opacity:0;transition:opacity .3s ease}
-.client-grid>.client-cell:hover,.client-grid>.client-cell:focus-visible{background:var(--paper);z-index:2}
-.client-cell .client-glow{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:0;transform:translateY(8px);background:radial-gradient(ellipse 75% 85% at 50% 100%,#ff14001a 0%,#ff14000b 42%,transparent 82%);transition:opacity .55s cubic-bezier(.2,.7,.2,1),transform .55s cubic-bezier(.2,.7,.2,1)}
-.client-grid>.client-cell img,.client-grid>.client-cell:hover img,.client-grid>.client-cell:focus-visible img{position:relative;z-index:1;filter:grayscale(1);opacity:.9;transform:none;transition:opacity .3s ease}
-.client-grid>.client-cell:hover img,.client-grid>.client-cell:focus-visible img{opacity:1}
+.client-grid>.client-cell:hover,.client-grid>.client-cell:focus-visible{z-index:2}
+.client-cell .client-glow{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transform:translateY(22%);background:radial-gradient(ellipse 72% 95% at 18% 105%,rgba(190,66,55,.32),transparent 78%),radial-gradient(ellipse 70% 80% at 88% 8%,rgba(33,68,96,.2),transparent 78%),linear-gradient(135deg,#fff7f4,#f1f4f7);transition:opacity .65s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.client-grid>.client-cell img{position:relative;z-index:1;filter:grayscale(1);opacity:.88;transform:none;transition:filter .45s ease,opacity .45s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.client-grid>.client-cell:hover img,.client-grid>.client-cell:focus-visible img{filter:grayscale(0);opacity:1;transform:translateY(-3px) scale(1.02)}
 .client-cell .client-corners{position:absolute;inset:-1px;z-index:4;pointer-events:none;color:#96999d}
 .client-corners>i{position:absolute;display:block;width:9px;height:9px;transition:color .3s ease}
 .client-corners>i:before,.client-corners>i:after{content:'';position:absolute;background:currentColor}
@@ -17,10 +17,10 @@
 .client-corners>i:nth-child(3){right:-4px;bottom:-4px}
 .client-corners>i:nth-child(4){left:-4px;bottom:-4px}
 .client-grid>.client-cell:hover:after,.client-grid>.client-cell:focus-visible:after,.client-cell:hover .client-glow,.client-cell:focus-visible .client-glow{opacity:1}
-.client-cell:hover .client-glow,.client-cell:focus-visible .client-glow{transform:none}
+.client-cell:hover .client-glow,.client-cell:focus-visible .client-glow{transform:translateY(0)}
 .client-cell:hover .client-corners>i,.client-cell:focus-visible .client-corners>i{color:#b76e60;animation:client-corner-light .5s ease both}
 .client-cell:hover .client-corners>i:nth-child(2),.client-cell:focus-visible .client-corners>i:nth-child(2){animation-delay:35ms}
 .client-cell:hover .client-corners>i:nth-child(3),.client-cell:focus-visible .client-corners>i:nth-child(3){animation-delay:70ms}
 .client-cell:hover .client-corners>i:nth-child(4),.client-cell:focus-visible .client-corners>i:nth-child(4){animation-delay:105ms}
 @keyframes client-corner-light{0%,26%{opacity:.35}14%,45%,100%{opacity:1}36%{opacity:.5}}
-@media(prefers-reduced-motion:reduce){.client-cell .client-glow{transform:none;transition:none}.client-cell .client-corners>i{animation:none!important;transition:none}}
+@media(prefers-reduced-motion:reduce){.client-cell .client-glow,.client-grid>.client-cell img{transform:none!important;transition:none}.client-cell .client-corners>i{animation:none!important;transition:none}}
