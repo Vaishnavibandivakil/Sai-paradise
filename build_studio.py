@@ -34,7 +34,7 @@ def render_inner_page(slug, title, description, content):
         page = page.replace(f'<!-- {marker} -->', value)
     return page
 
-def render_expanded_detail(name, family, family_slug, details, source_url, related_html, next_name, next_path):
+def render_expanded_detail(name, family, family_slug, details, related_html, next_name, next_path):
     gallery = details['gallery']
     highlights = ''.join(
         f'<div><strong>{escape(value)}</strong><span>{escape(label)}</span></div>'
@@ -85,7 +85,9 @@ def render_expanded_detail(name, family, family_slug, details, source_url, relat
         '<div class="expanded-section-intro"><span class="page-kicker">04 / TECHNICAL DETAILS</span><h2 id="expanded-technical-title">The numbers behind the cut.</h2>'
         '<p>Specifications below follow the manufacturer listing. Confirm material-specific performance and options with Sai Paradise.</p></div>'
         f'<div class="expanded-spec-table"><table><tbody>{specs}</tbody></table></div>'
-        f'<a class="expanded-source-link" href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">View the original Sai Paradise listing</a>'
+        '<a class="expanded-source-link" href="/brochures/sai-paradise-sl-100.pdf" '
+        'download="Sai-Paradise-SL-100-Brochure.pdf" type="application/pdf" '
+        'aria-label="Download SL-100 brochure (PDF)">Download brochure</a>'
         '</section>'
         '<section class="expanded-cta"><span class="page-kicker">READY TO SPECIFY YOUR MACHINE?</span>'
         '<h2>Start with your material.<br>We’ll talk through the cut.</h2>'
@@ -230,7 +232,7 @@ for position, (name, image, family, family_slug, details, path) in enumerate(mod
     next_name, _, _, _, _, next_path = model_pages[(position + 1) % len(model_pages)]
     if details.get('overview'):
         detail_body = render_expanded_detail(
-            name, family, family_slug, details, source_url, related_html, next_name, next_path
+            name, family, family_slug, details, related_html, next_name, next_path
         )
         output = Path('dist') / path.lstrip('/') / 'index.html'
         output.parent.mkdir(parents=True, exist_ok=True)
