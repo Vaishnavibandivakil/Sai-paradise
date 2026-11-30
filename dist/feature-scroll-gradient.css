@@ -1,0 +1,22 @@
+/* The large engineering story copy takes on colour only during active scrolling. */
+.feature-story h2,
+.feature-story .feature-statement,
+.feature-story .feature-statement em {
+  color: #25272b;
+  background-image: linear-gradient(105deg, #1357a8 0%, #5a56ac 46%, #d3423b 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  transition: color .5s ease;
+}
+
+.feature-section.is-scrolling .feature-story h2,
+.feature-section.is-scrolling .feature-story .feature-statement,
+.feature-section.is-scrolling .feature-story .feature-statement em {
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-story h2,
+  .feature-story .feature-statement,
+  .feature-story .feature-statement em { transition: none; }
+}
