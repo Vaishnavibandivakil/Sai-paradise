@@ -99,12 +99,10 @@ def render_expanded_detail(name, family, family_slug, details, related_html, nex
     )
 product_count = sum(len(group['families']) for group in product_groups)
 models_by_slug = {section['slug']: section for section in product_sections}
-sitemap_family_html = []
 family_nav_html = []
 additional_family_html = []
 family_number = 0
 for group in product_groups:
-    sitemap_rows = []
     for slug, name in group['families']:
         family_number += 1
         label = escape(name)
@@ -120,12 +118,6 @@ for group in product_groups:
                 f'<a class="catalogue-more-family" id="{target}" href="/contact/?product={quote(name)}">'
                 f'<span>{family_number:02d} / PRODUCT FAMILY</span><strong>{label}</strong></a>'
             )
-        sitemap_rows.append(
-            f'<a href="/products/#{target}">{label}</a>'
-        )
-    sitemap_family_html.append(
-        f'<div class="sitemap-family-group"><h3>{escape(group["title"])}</h3>{"".join(sitemap_rows)}</div>'
-    )
 catalogue_sections = []
 model_count = 0
 model_pages = []
@@ -184,12 +176,10 @@ for slug, title, description in [
     ('about', 'About', 'The Sai Paradise story, engineering approach and manufacturing legacy.'),
     ('infrastructure', 'Infrastructure', 'Explore the Sai Paradise manufacturing and design facility in Hyderabad.'),
     ('products', 'Products', 'Wire harness machines and equipment from Sai Paradise.'),
-    ('sitemap', 'Sitemap', 'Explore the pages and product categories of Sai Paradise Machine Tools.'),
     ('contact', 'Contact', 'Get in touch with Sai Paradise Machine Tools in Hyderabad.'),
 ]:
     content = Path(f'source/pages/{slug}.html').read_text()
     content = content.replace('<!-- PRODUCT_CATALOGUE -->', product_catalogue)
-    content = content.replace('<!-- PRODUCT_FAMILY_LINKS -->', ''.join(sitemap_family_html))
     page = render_inner_page(slug, title, description, content)
     output = Path('dist') / slug / 'index.html'
     output.parent.mkdir(exist_ok=True)
@@ -271,4 +261,4 @@ for position, (name, image, family, family_slug, details, path) in enumerate(mod
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(render_inner_page('product-detail', name, f'{name}: Sai Paradise machine overview and technical information.', detail_body))
 
-print(f'Sai Paradise homepage, client gallery, five main pages and {len(model_pages)} product detail pages built.')
+print(f'Sai Paradise homepage, client gallery, four main pages and {len(model_pages)} product detail pages built.')
