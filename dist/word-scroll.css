@@ -1,0 +1,12 @@
+/* Every other word responds gently to scrolling without changing its colour. */
+.scroll-text-run { display:inline; }
+.scroll-word {
+  display:inline-block;
+  color:inherit;
+  transform:translate3d(0,0,0);
+  transition:transform .45s cubic-bezier(.2,.7,.2,1);
+}
+body.site-word-scrolling .scroll-word { transform:translate3d(0,-2px,0); }
+@media(prefers-reduced-motion:reduce) {
+  .scroll-word { transform:none!important; transition:none; }
+}

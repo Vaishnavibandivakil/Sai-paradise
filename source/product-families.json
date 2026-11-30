@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Wire preparation & connection",
+    "families": [
+      ["cut-series", "Cut Series"],
+      ["stripping-series", "Stripping Series"],
+      ["twisting", "Twisting"],
+      ["cut-stripping-series", "Cut & Stripping Series"],
+      ["coaxial-cable-stripping", "Coaxial Cable Stripping"],
+      ["cut-strip-twist-tin-series", "Cut, Strip, Twist & Tin Series"],
+      ["crimping-series", "Crimping Series"],
+      ["cut-strip-crimp-series", "Cut, Strip & Crimp Series"],
+      ["cut-strip-crimp-insertion", "Cut, Strip, Crimp & Insertion Machines"],
+      ["cut-strip-bending", "Cut, Strip And Bending"],
+      ["applicators", "Applicators"]
+    ]
+  },
+  {
+    "title": "Assembly, handling & verification",
+    "families": [
+      ["push-pull-series", "Push Pull Series"],
+      ["harness-taping", "Harness Taping"],
+      ["testing-equipment", "Testing Equipment"],
+      ["wind-tying-series", "Wind & Tying Series"],
+      ["unwinding-cutting-coiling", "Unwinding, Cutting & Coiling"],
+      ["de-coilers", "De Coilers"],
+      ["conveyers", "Conveyers"],
+      ["braid-unwinder", "Braid Unwinder"],
+      ["hose-cutting-crimping", "Hose Cutting & Crimping Machines"],
+      ["vertical-injection-moulding", "Vertical Injection Moulding"]
+    ]
+  },
+  {
+    "title": "Specialist equipment",
+    "families": [
+      ["soldering-machines", "Soldering Machines"],
+      ["shrink-ovens", "Shrink Ovens"],
+      ["nichrome-winding-machines", "Nichrome Winding Machines"],
+      ["usb-cable-testers", "USB Cable Testers"]
+    ]
+  }
+]

@@ -25,15 +25,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   slides.forEach((el,i)=>{el.classList.toggle('active',i===step);el.setAttribute('aria-hidden',String(i!==step));el.inert=i!==step});
  }
  const engineering=$('.engineering-section');if(engineering){const observer=new IntersectionObserver(entries=>entries.forEach(e=>engineering.classList.toggle('in-view',e.isIntersecting)),{threshold:.15});observer.observe(engineering)}
- const feature=$('.feature-section'),stories=$$('.feature-story'),footage=$('.process-footage video'),mediaLabel=$('.feature-media-label');let mediaTarget=0,featureScrollStop;
- function updateFeatureScrollColour(){
-  if(!feature||reduce)return;
-  const r=feature.getBoundingClientRect();
-  clearTimeout(featureScrollStop);
-  if(r.bottom<=0||r.top>=innerHeight){feature.classList.remove('is-scrolling');return}
-  feature.classList.add('is-scrolling');
-  featureScrollStop=setTimeout(()=>feature.classList.remove('is-scrolling'),240);
- }
+ const feature=$('.feature-section'),stories=$$('.feature-story'),footage=$('.process-footage video'),mediaLabel=$('.feature-media-label');let mediaTarget=0;
  function seekFootage(){if(!footage||reduce||!Number.isFinite(footage.duration)||footage.seeking)return;const time=mediaTarget*Math.max(0,footage.duration-.1);if(Math.abs(footage.currentTime-time)>.12){footage.pause();footage.currentTime=time}}
  if(footage){footage.addEventListener('loadedmetadata',seekFootage);footage.addEventListener('seeked',seekFootage)}
  const capabilityRows=$$('.capability-row');
@@ -62,5 +54,5 @@ document.addEventListener('DOMContentLoaded',()=>{
  function tick(){raf=0;displayed+= (target-displayed)*.22;if(Math.abs(target-displayed)<.0005)displayed=target;render();if(displayed!==target)raf=requestAnimationFrame(tick)}
  function update(){$('.navigation').classList.toggle('scrolled',scrollY>innerHeight*.3);$('.navigation').classList.toggle('on-light',$$('.light-section').some(el=>{const r=el.getBoundingClientRect();return r.top<70&&r.bottom>70}));updateJourney();updateSections();const r=hero.getBoundingClientRect();target=Math.max(0,Math.min(1,-r.top/Math.max(1,hero.offsetHeight-innerHeight)));if(reduce)target=0;if(!raf)raf=requestAnimationFrame(tick)}
  fetch('/sai-assets/original-motion.json').then(r=>r.ok?r.json():null).then(m=>{if(m){config=m;motion=mobile?m.mobile:m.desktop;requestFrame(0);render()}}).catch(()=>{});
- addEventListener('scroll',()=>{update();updateFeatureScrollColour()},{passive:true});addEventListener('resize',()=>{resize();update()});resize();update();
+ addEventListener('scroll',update,{passive:true});addEventListener('resize',()=>{resize();update()});resize();update();
 });
