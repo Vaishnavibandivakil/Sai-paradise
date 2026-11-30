@@ -4,6 +4,8 @@ from pathlib import Path
 from html import escape
 from urllib.parse import quote
 import json
+import re
+import shutil
 
 sections = Path('source/sections.html').read_text().replace(
     '<!-- FEATURE_SECTION -->', Path('source/feature-section.html').read_text()
@@ -21,6 +23,16 @@ logos = json.loads(Path('source/client-logo-provenance.json').read_text())
 product_groups = json.loads(Path('source/product-families.json').read_text())
 product_sections = json.loads(Path('source/product-models.json').read_text())
 product_details = json.loads(Path('source/product-details.json').read_text())
+
+def model_slug(name):
+    return re.sub(r'[^a-z0-9]+', '-', name.lower().replace('+', ' plus ')).strip('-')
+
+def render_inner_page(slug, title, description, content):
+    page = Path('source/inner-page-shell.html').read_text()
+    for marker, value in {'PAGE_SLUG': slug, 'PAGE_TITLE': title, 'PAGE_DESCRIPTION': description,
+                          'SITE_NAV': nav, 'PAGE_BODY': content, 'SITE_FOOTER': footer}.items():
+        page = page.replace(f'<!-- {marker} -->', value)
+    return page
 product_count = sum(len(group['families']) for group in product_groups)
 models_by_slug = {section['slug']: section for section in product_sections}
 sitemap_family_html = []
@@ -51,6 +63,7 @@ for group in product_groups:
     )
 catalogue_sections = []
 model_count = 0
+model_pages = []
 for index, section in enumerate(product_sections, 1):
     cards = []
     for name, image in section['models']:
@@ -58,24 +71,15 @@ for index, section in enumerate(product_sections, 1):
         details = product_details.get(f'{image}#{name}', product_details.get(image))
         if not details:
             raise ValueError(f'Missing product details for {name}')
-        specifications = ''.join(
-            f'<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>'
-            for label, value in details['specs'][:2]
-        )
-        specification_html = f'<dl class="catalogue-model-specs">{specifications}</dl>' if specifications else ''
-        detail_url = f'https://www.saiparadise.com/{quote(details["url"])}'
+        model_path = f'/product-details/{model_slug(name)}/'
+        model_pages.append((name, image, section['title'], section['slug'], details, model_path))
         cards.append(
             f'<article class="catalogue-model">'
-            f'<a class="catalogue-model-image" href="{escape(detail_url, quote=True)}" '
-            f'target="_blank" rel="noopener noreferrer" aria-label="Full details for {escape(name, quote=True)}">'
-            f'<img src="/sai-assets/products/{escape(image, quote=True)}" '
-            f'alt="{escape(name, quote=True)}" loading="{"eager" if index == 1 else "lazy"}"></a>'
-            f'<div class="catalogue-model-content"><h3>{escape(name)}</h3>'
-            f'<p class="catalogue-model-feature">{escape(details["feature"])}</p>'
-            f'{specification_html}</div>'
-            f'<div class="catalogue-model-actions"><a href="{escape(detail_url, quote=True)}" '
-            f'target="_blank" rel="noopener noreferrer">Full details <span aria-hidden="true">↗</span></a>'
-            f'<a href="/contact/?product={quote(name)}">Enquire <span aria-hidden="true">↗</span></a></div></article>'
+            f'<span class="catalogue-model-index">MODEL {model_count:02d}</span>'
+            f'<h3>{escape(name)}</h3>'
+            f'<a class="catalogue-model-link" href="{model_path}" '
+            f'aria-label="View details for {escape(name, quote=True)}">View details <span aria-hidden="true">↗</span></a>'
+            f'</article>'
         )
     catalogue_sections.append(
         f'<section class="catalogue-section" id="family-{escape(section["slug"], quote=True)}" '
@@ -121,11 +125,76 @@ for slug, title, description in [
     content = Path(f'source/pages/{slug}.html').read_text()
     content = content.replace('<!-- PRODUCT_CATALOGUE -->', product_catalogue)
     content = content.replace('<!-- PRODUCT_FAMILY_LINKS -->', ''.join(sitemap_family_html))
-    page = Path('source/inner-page-shell.html').read_text()
-    for marker, value in {'PAGE_SLUG': slug, 'PAGE_TITLE': title, 'PAGE_DESCRIPTION': description,
-                          'SITE_NAV': nav, 'PAGE_BODY': content, 'SITE_FOOTER': footer}.items():
-        page = page.replace(f'<!-- {marker} -->', value)
+    page = render_inner_page(slug, title, description, content)
     output = Path('dist') / slug / 'index.html'
     output.parent.mkdir(exist_ok=True)
     output.write_text(page)
-print(f'Sai Paradise homepage, client gallery and five main pages built ({len(logos)} gallery marks).')
+
+detail_root = Path('dist/product-details')
+if detail_root.exists():
+    shutil.rmtree(detail_root)
+detail_root.mkdir(exist_ok=True)
+if len({entry[5] for entry in model_pages}) != len(model_pages):
+    raise ValueError('Product detail page paths must be unique')
+detail_index = (
+    '<section class="detail-directory-hero"><span class="page-kicker">PRODUCT DETAILS / SAI PARADISE</span>'
+    '<h1>Explore every machine.</h1><p>Select a model for its image, overview and available technical information.</p>'
+    '<a href="/products/">← Back to product families</a></section>'
+    '<div class="detail-directory-grid">'
+    + ''.join(f'<a href="{path}"><span>{escape(family)}</span><strong>{escape(name)}</strong><i aria-hidden="true">↗</i></a>'
+              for name, image, family, family_slug, details, path in model_pages)
+    + '</div>'
+)
+(detail_root / 'index.html').write_text(render_inner_page(
+    'product-details', 'Product details', 'Browse Sai Paradise machines and their available details.', detail_index))
+
+for position, (name, image, family, family_slug, details, path) in enumerate(model_pages):
+    source_url = f'https://www.saiparadise.com/{quote(details["url"])}'
+    specifications = ''.join(
+        f'<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>'
+        for label, value in details['specs']
+    )
+    specification_html = (
+        f'<dl class="detail-spec-list">{specifications}</dl>' if specifications else
+        '<p class="detail-spec-empty">Technical specifications for this model are available from Sai Paradise. '
+        'Share your application to confirm the right configuration.</p>'
+    )
+    related = [entry for entry in model_pages if entry[3] == family_slug and entry[0] != name]
+    related_html = ''.join(
+        f'<a href="{item[5]}"><span>{escape(item[0])}</span><i aria-hidden="true">↗</i></a>'
+        for item in related[:3]
+    )
+    next_name, _, _, _, _, next_path = model_pages[(position + 1) % len(model_pages)]
+    detail_body = (
+        '<div class="detail-page">'
+        f'<nav class="detail-breadcrumb" aria-label="Breadcrumb"><a href="/products/">Products</a><span>/</span>'
+        f'<a href="/products/#family-{escape(family_slug, quote=True)}">{escape(family)}</a><span>/</span>'
+        f'<span aria-current="page">{escape(name)}</span></nav>'
+        f'<section class="detail-hero"><div class="detail-hero-copy"><span class="page-kicker">{escape(family.upper())} / MODEL {position + 1:02d}</span>'
+        f'<h1>{escape(name)}</h1><p>{escape(details["feature"])}</p>'
+        f'<div class="detail-hero-actions"><a class="detail-primary-button" href="/contact/?product={quote(name)}">Enquire about this machine <span aria-hidden="true">↗</span></a>'
+        f'<a class="detail-secondary-link" href="/products/#family-{escape(family_slug, quote=True)}">Back to {escape(family)} <span aria-hidden="true">↗</span></a></div></div>'
+        f'<figure class="detail-hero-media"><img src="/sai-assets/products/{escape(image, quote=True)}" alt="{escape(name, quote=True)}" loading="eager"><figcaption>SAI PARADISE / {escape(family.upper())}</figcaption></figure>'
+        '</section>'
+        '<section class="detail-info" aria-labelledby="detail-info-title">'
+        '<div class="detail-info-heading"><span class="page-kicker">MACHINE PROFILE</span><h2 id="detail-info-title">The details.</h2>'
+        '<p>Review the available machine information, then contact Sai Paradise for a configuration matched to your line.</p></div>'
+        '<div class="detail-info-main"><div class="detail-data-block"><span class="detail-block-label">01 / OVERVIEW</span>'
+        f'<p>{escape(details["feature"])}</p></div>'
+        '<div class="detail-data-block"><span class="detail-block-label">02 / TECHNICAL INFORMATION</span>'
+        f'{specification_html}</div>'
+        '<div class="detail-source"><span class="detail-block-label">MANUFACTURER REFERENCE</span>'
+        '<p>For the complete current specification and any configuration options, consult the original Sai Paradise listing.</p>'
+        f'<a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">View original product listing <span aria-hidden="true">↗</span></a></div></div>'
+        '</section>'
+        f'<section class="detail-related" aria-labelledby="detail-related-title"><div><span class="page-kicker">MORE IN THIS FAMILY</span><h2 id="detail-related-title">{escape(family)}</h2></div>'
+        f'<div class="detail-related-links">{related_html}</div></section>'
+        '<section class="detail-next"><span class="page-kicker">NEXT MACHINE</span>'
+        f'<a href="{next_path}">{escape(next_name)} <span aria-hidden="true">↗</span></a></section>'
+        '</div>'
+    )
+    output = Path('dist') / path.lstrip('/') / 'index.html'
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(render_inner_page('product-detail', name, f'{name}: Sai Paradise machine overview and technical information.', detail_body))
+
+print(f'Sai Paradise homepage, client gallery, five main pages and {len(model_pages)} product detail pages built.')
