@@ -363,3 +363,24 @@
 .detail-page .detail-info-main,.detail-page .detail-related-links,.expanded-detail .expanded-spec-table { border-top:0; }
 .detail-page .detail-data-block:last-child,.detail-page .detail-related-links a:last-child,.expanded-detail .expanded-spec-table tr:last-child { border-bottom:0; }
 .client-page .clients-gallery-heading,.client-page .clients-gallery-bottom { border-top:0; }
+
+/* Regional contacts on the Contact page. */
+.page-contact .branches-section { padding:110px 6% 125px; background:#fff; }
+.page-contact .branches-intro { display:flex; justify-content:space-between; align-items:end; gap:40px; margin:34px 0 55px; }
+.page-contact .branches-intro .page-heading { margin:0; }
+.page-contact .branches-intro p { max-width:330px; margin:0; color:#697178; font-size:16px; line-height:1.55; }
+.page-contact .branches-grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:16px; }
+.page-contact .branch-card { grid-column:span 2; display:flex; flex-direction:column; min-width:0; min-height:440px; padding:32px; background:#f2f4f4; }
+.page-contact .branch-card:nth-child(n+4) { grid-column:span 3; }
+.page-contact .branch-index { font:10px/1.5 monospace; letter-spacing:.12em; color:#77828a; }
+.page-contact .branch-card h3 { margin:20px 0 22px; font-size:clamp(36px,3.2vw,52px); font-weight:400; line-height:1.05; letter-spacing:-.05em; }
+.page-contact .branch-person { margin:0 0 13px; font-size:16px; color:#263541; }
+.page-contact .branch-person span { display:block; margin-top:4px; font-size:12px; color:#7c858b; }
+.page-contact .branch-card address { margin:0 0 30px; font-style:normal; font-size:14px; line-height:1.55; color:#616b71; }
+.page-contact .branch-contact { display:grid; grid-template-columns:52px minmax(0,1fr); gap:12px; margin-top:15px; }
+.page-contact .branch-card address + .branch-contact { margin-top:auto; }
+.page-contact .branch-contact>span { padding-top:3px; font:9px/1.4 monospace; letter-spacing:.1em; color:#899197; }
+.page-contact .branch-contact a { display:block; width:max-content; max-width:100%; overflow-wrap:anywhere; color:#263541; font-size:13px; line-height:1.65; text-decoration:none; }
+.page-contact .branch-contact a:hover,.page-contact .branch-contact a:focus-visible { text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:1050px) { .page-contact .branches-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .page-contact .branch-card,.page-contact .branch-card:nth-child(n+4) { grid-column:auto; } .page-contact .branch-card:last-child { grid-column:1/-1; } }
+@media(max-width:650px) { .page-contact .branches-section { padding:75px 6% 90px; } .page-contact .branches-intro { display:block; margin:30px 0 35px; } .page-contact .branches-intro p { margin-top:20px; font-size:14px; } .page-contact .branches-grid { grid-template-columns:1fr; gap:12px; } .page-contact .branch-card,.page-contact .branch-card:nth-child(n+4),.page-contact .branch-card:last-child { grid-column:1; min-height:0; padding:26px; } .page-contact .branch-card h3 { font-size:39px; } }
