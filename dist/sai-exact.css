@@ -3,4 +3,4 @@
 
 .gartner-section{display:none!important}.footer .terminal-logo{display:none!important}.footer .logo-section:before{content:'Sai Paradise';display:block;color:#ff1400;font-size:32px;line-height:1.2;letter-spacing:-1px}.footer .logo-section:after{content:'Machine Tools · Established 1991';display:block;color:#c2c8d1;font-size:14px;line-height:1.5;margin-top:12px}@media(min-width:1024px){.site-header .inner{max-width:1000px!important}.logo-link{width:125px!important}.logo-link svg{width:125px!important}.logo-link:after{font-size:22px}}
 
-.video-carousel .sequence-background-wrapper{background:#1a202e url('/sai-assets/images/runway-hero-start.png') center/cover no-repeat}.video-carousel .video-sequence-background{background:#1a202e}@media(max-width:1023px){.video-carousel .sequence-background-wrapper{background-size:100% auto}}
+.video-carousel .sequence-background-wrapper{background:#1a202e}.video-carousel .video-sequence-background{background:#1a202e}@media(max-width:1023px){.video-carousel .sequence-background-wrapper{background-size:100% auto}}
