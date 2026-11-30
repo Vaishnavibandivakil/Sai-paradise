@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  enquiry.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const form=e.target;if(!form.reportValidity())return;const d=new FormData(form),body=`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nMachine/process: ${d.get('product')}\n\n${d.get('message')}`;location.href='mailto:info@saiparadise.com?subject='+encodeURIComponent('Machine enquiry: '+d.get('product'))+'&body='+encodeURIComponent(body);form.querySelector('.form-status').textContent='Your email application will open with your enquiry ready to send.'});
  const track=$('.machine-track');$$('[data-carousel]').forEach(b=>b.addEventListener('click',()=>track.scrollBy({left:Number(b.dataset.carousel)*(track.querySelector('.machine-card').offsetWidth+22),behavior:reduce?'instant':'smooth'})));
  $$('.process-list details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('.process-list details').forEach(other=>{if(other!==d)other.open=false})}));
- const journey=$('.journey-section'),slides=$$('.journey-slide'),stepButtons=$$('[data-step]');let activeStep=-1;
+ const journey=$('.journey-section'),slides=$$('.journey-slide');let activeStep=-1;
  const journeyPath=$('.journey-path');let journeyBars=[];
  if(journeyPath){const field=document.createElement('div');field.className='journey-line-field';journeyBars=Array.from({length:37},(_,i)=>{const bar=document.createElement('span');const point=i/36,peak=Math.exp(-Math.pow((point-.49)/.27,2)),variation=.055*Math.sin(i*1.71)+.035*Math.cos(i*.79);bar.dataset.base=String(Math.max(.055,Math.min(.84,.08+.68*peak+variation)));bar.style.setProperty('--bar-opacity',String(Math.min(.92,.17+.43*peak+(i%6===0?.18:0))));return bar});field.replaceChildren(...journeyBars);journeyPath.replaceChildren(field)}
  function updateJourney(){
@@ -23,9 +23,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const step=Math.min(slides.length-1,Math.floor(progress*slides.length));
   if(step===activeStep)return;activeStep=step;
   slides.forEach((el,i)=>{el.classList.toggle('active',i===step);el.setAttribute('aria-hidden',String(i!==step));el.inert=i!==step});
-  stepButtons.forEach((el,i)=>{el.classList.toggle('active',i===step);if(i===step)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current')});
  }
- stepButtons.forEach(b=>b.addEventListener('click',()=>{const top=journey.getBoundingClientRect().top+scrollY,travel=journey.offsetHeight-innerHeight;scrollTo({top:top+travel*(Number(b.dataset.step)+.25)/slides.length,behavior:'instant'})}));
  const engineering=$('.engineering-section');if(engineering){const observer=new IntersectionObserver(entries=>entries.forEach(e=>engineering.classList.toggle('in-view',e.isIntersecting)),{threshold:.15});observer.observe(engineering)}
  const feature=$('.feature-section'),stories=$$('.feature-story'),footage=$('.process-footage video'),mediaLabel=$('.feature-media-label');let mediaTarget=0;
  function seekFootage(){if(!footage||reduce||!Number.isFinite(footage.duration)||footage.seeking)return;const time=mediaTarget*Math.max(0,footage.duration-.1);if(Math.abs(footage.currentTime-time)>.12){footage.pause();footage.currentTime=time}}
