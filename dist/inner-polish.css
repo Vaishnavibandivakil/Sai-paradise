@@ -348,3 +348,18 @@
 @media(max-width:900px) { .detail-hero { grid-template-columns:1fr; } .detail-hero-copy { padding:45px 6% 60px; } .detail-hero-media { min-height:360px; } .detail-info { grid-template-columns:1fr; gap:50px; } .detail-related,.detail-next { grid-template-columns:1fr; gap:35px; } .detail-directory-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:650px) { .detail-page { padding-top:105px; } .detail-breadcrumb { font-size:10px; } .detail-hero h1 { font-size:clamp(45px,12vw,65px); } .detail-hero-copy>p { font-size:14px; } .detail-hero-media { min-height:290px; padding:45px 10%; } .detail-hero-media img { max-height:240px; } .detail-info { padding:70px 6% 80px; } .detail-info-heading h2 { font-size:60px; } .detail-data-block { grid-template-columns:1fr; gap:18px; padding:25px 0 30px; } .detail-data-block>p { font-size:19px; } .detail-source { padding:24px; } .detail-related { padding:70px 6% 80px; } .detail-related-links a { font-size:15px; } .detail-next { padding:35px 6% 45px; } .detail-directory-hero { padding:145px 6% 65px; } .detail-directory-hero h1 { font-size:65px; } .detail-directory-grid { grid-template-columns:1fr; padding:45px 6% 70px; } .detail-directory-grid a { min-height:145px; } }
 @media(max-width:650px) { .detail-hero-actions { width:min(100%,330px); } .detail-hero-actions .detail-primary-button { width:100%; } }
+
+/* Leave grouped content open at its top and bottom; keep dividers between entries. */
+.page-about .metric-grid { border-top:0; }
+.page-about .metric-grid>div { border-bottom:0; }
+.page-about .values-grid { border-top:0; }
+.page-about .value-card:last-child { border-bottom:0; }
+.page-products .family-groups,.page-products .family-rows,.page-products .catalogue-family-grid { border-top:0; }
+.page-products .family-row:last-child,.page-products .catalogue-family-link { border-bottom:0; }
+.page-sitemap .sitemap-links,.page-sitemap .sitemap-product-links { border-top:0; }
+.page-sitemap .sitemap-links a:last-child,.page-sitemap .sitemap-product-links a:last-child { border-bottom:0; }
+.page-contact .contact-methods { border-top:0; }
+.page-contact .contact-methods a:last-child { border-bottom:0; }
+.detail-page .detail-info-main,.detail-page .detail-related-links,.expanded-detail .expanded-spec-table { border-top:0; }
+.detail-page .detail-data-block:last-child,.detail-page .detail-related-links a:last-child,.expanded-detail .expanded-spec-table tr:last-child { border-bottom:0; }
+.client-page .clients-gallery-heading,.client-page .clients-gallery-bottom { border-top:0; }
