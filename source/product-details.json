@@ -1,5 +1,40 @@
 {
-  "s1.jpg":{"url":"sleeve-cutting-machine-SL-100.php","feature":"Adjustable guides and touchscreen control for continuous cutting.","specs":[["Material width","100 mm"],["Tube diameter","40 mm"]]},
+  "s1.jpg":{
+    "url":"sleeve-cutting-machine-SL-100.php",
+    "feature":"Automatic measuring and cutting for a wide range of flat and round materials.",
+    "overview":"The SL-100 combines PLC controls, an HMI touchscreen and hybrid stepper motors for repeatable measuring and cutting. Its guides adjust to different materials, while the roller feed and cutting mechanism are built for continuous operation.",
+    "features":[
+      "Adjustable guides for different material sizes and multiple feeds",
+      "Touchscreen programming with PLC control",
+      "Hybrid stepper motors and a durable roller feed",
+      "Electric operation with low power consumption",
+      "Inch mode for fine setup corrections",
+      "Designed for accurate cuts and reduced waste"
+    ],
+    "applications":"Processes flat and round stock, including wires, cables, tubes, sleeves, tapes, labels and screens.",
+    "materials":["PVC","Heat-shrink","Rubber","PTFE (Teflon)","Fibreglass","Ribbon cable","Nylon"],
+    "highlights":[["100 mm","max material width"],["1 m/s","max feed rate"],["0.1 mm","length increment"],["~7,000","pieces per hour* (approx.)"]],
+    "gallery":["sl-100-main.jpg","sl-100-feed.jpg","sl-100-roller.jpg"],
+    "specs":[
+      ["Control interface","HMI touchscreen"],
+      ["Maximum material width","100 mm"],
+      ["Maximum tube outer diameter","40 mm"],
+      ["Maximum cable outer diameter","6 mm"],
+      ["Maximum tube thickness","2 mm"],
+      ["Maximum feed rate","1 m/s"],
+      ["Pulling force","35 N"],
+      ["Cut length","1–9,999 mm"],
+      ["Length increment","0.1 mm"],
+      ["Length accuracy","±0.5 mm (L × 0.02%); depends on material"],
+      ["Program memory","Up to 100 programs with processing parameters"],
+      ["Noise level","< 70 dB"],
+      ["Power","170 W"],
+      ["Power supply","230–240 V, 50/60 Hz (110 V optional)"],
+      ["Dimensions (L × W × H)","300 × 300 × 450 mm"],
+      ["Net weight","25 kg"],
+      ["Approximate output","7,000 pieces/hour at 100 mm length, single-line feed; material dependent"]
+    ]
+  },
   "s2.jpg":{"url":"sleeve-cutting-100Hdetails.php","feature":"Touchscreen setup with guides for multiple material feeds.","specs":[["Material width","80 mm"],["Pulling force","100 N"]]},
   "s5.jpg":{"url":"sleeve-cutting-machine-SL-300.php","feature":"Heavy duty cutting with touchscreen operation.","specs":[["Material width","280 mm"],["Tube diameter","200 mm"]]},
   "s3.jpg":{"url":"sleeve-cutting-machine-SL-100plus.php","feature":"Touchscreen controlled cutting for varied materials.","specs":[["Material width","100 mm"],["Tube diameter","40 mm"]]},

@@ -33,6 +33,69 @@ def render_inner_page(slug, title, description, content):
                           'SITE_NAV': nav, 'PAGE_BODY': content, 'SITE_FOOTER': footer}.items():
         page = page.replace(f'<!-- {marker} -->', value)
     return page
+
+def render_expanded_detail(name, family, family_slug, details, source_url, related_html, next_name, next_path):
+    gallery = details['gallery']
+    highlights = ''.join(
+        f'<div><strong>{escape(value)}</strong><span>{escape(label)}</span></div>'
+        for value, label in details['highlights']
+    )
+    features = ''.join(
+        f'<li><span>{index:02d}</span><p>{escape(feature)}</p></li>'
+        for index, feature in enumerate(details['features'], 1)
+    )
+    materials = ''.join(f'<li>{escape(material)}</li>' for material in details['materials'])
+    specs = ''.join(
+        f'<tr><th scope="row">{escape(label)}</th><td>{escape(value)}</td></tr>'
+        for label, value in details['specs']
+    )
+    return (
+        '<div class="detail-page expanded-detail">'
+        f'<nav class="detail-breadcrumb" aria-label="Breadcrumb"><a href="/products/">Products</a><span>/</span>'
+        f'<a href="/products/#family-{escape(family_slug, quote=True)}">{escape(family)}</a><span>/</span>'
+        f'<span aria-current="page">{escape(name)}</span></nav>'
+        '<section class="expanded-hero" aria-labelledby="expanded-title">'
+        '<div class="expanded-hero-copy"><span class="page-kicker">CUT SERIES / SL-100</span>'
+        '<h1 id="expanded-title">Sleeve Cutting<br>Machine <em>SL-100</em></h1>'
+        f'<p>{escape(details["feature"])}</p>'
+        '<div class="expanded-hero-actions">'
+        f'<a class="detail-primary-button" href="/contact/?product={quote(name)}">Discuss this machine <span aria-hidden="true">↗</span></a>'
+        '<a class="detail-secondary-link" href="#technical-details">See technical details <span aria-hidden="true">↓</span></a>'
+        '</div><div class="expanded-hero-foot">AUTOMATIC MEASURING &amp; CUTTING <span>01 / 46</span></div></div>'
+        f'<figure class="expanded-hero-image"><img src="/sai-assets/products/{escape(gallery[0], quote=True)}" alt="SL-100 sleeve cutting machine" loading="eager">'
+        '<figcaption>SL-100 / SAI PARADISE MACHINE TOOLS</figcaption></figure></section>'
+        f'<section class="expanded-metrics" aria-label="SL-100 at a glance">{highlights}</section>'
+        '<p class="expanded-metrics-note">*Approximate output at 100 mm cut length with single-line feed. Actual output depends on the material.</p>'
+        '<section class="expanded-overview" aria-labelledby="expanded-overview-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">01 / OVERVIEW</span><h2 id="expanded-overview-title">Built for repeatable cuts.</h2></div>'
+        f'<div class="expanded-overview-copy"><p>{escape(details["overview"])}</p>'
+        '<div class="expanded-image-pair">'
+        f'<figure><img src="/sai-assets/products/{escape(gallery[1], quote=True)}" alt="SL-100 adjustable material guides and roller feed" loading="lazy"><figcaption>ADJUSTABLE GUIDE &amp; FEED</figcaption></figure>'
+        f'<figure><img src="/sai-assets/products/{escape(gallery[2], quote=True)}" alt="Close-up of the SL-100 cutting feed mechanism" loading="lazy"><figcaption>ROLLER FEED DETAIL</figcaption></figure>'
+        '</div></div></section>'
+        '<section class="expanded-features" aria-labelledby="expanded-features-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">02 / FEATURES</span><h2 id="expanded-features-title">Designed around the line.</h2>'
+        '<p>Easy setup, steady feeding and accurate cutting are the focus of this machine.</p></div>'
+        f'<ol>{features}</ol></section>'
+        '<section class="expanded-applications" aria-labelledby="expanded-applications-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">03 / APPLICATIONS</span><h2 id="expanded-applications-title">One cutter. Many materials.</h2>'
+        f'<p>{escape(details["applications"])}</p></div>'
+        f'<ul aria-label="Supported material examples">{materials}</ul></section>'
+        '<section class="expanded-technical" id="technical-details" aria-labelledby="expanded-technical-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">04 / TECHNICAL DETAILS</span><h2 id="expanded-technical-title">The numbers behind the cut.</h2>'
+        '<p>Specifications below follow the manufacturer listing. Confirm material-specific performance and options with Sai Paradise.</p></div>'
+        f'<div class="expanded-spec-table"><table><tbody>{specs}</tbody></table></div>'
+        f'<a class="expanded-source-link" href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">View the original Sai Paradise listing <span aria-hidden="true">↗</span></a>'
+        '</section>'
+        '<section class="expanded-cta"><span class="page-kicker">READY TO SPECIFY YOUR MACHINE?</span>'
+        '<h2>Start with your material.<br>We’ll talk through the cut.</h2>'
+        f'<a class="detail-primary-button" href="/contact/?product={quote(name)}">Enquire about SL-100 <span aria-hidden="true">↗</span></a></section>'
+        f'<section class="detail-related" aria-labelledby="detail-related-title"><div><span class="page-kicker">MORE IN THIS FAMILY</span><h2 id="detail-related-title">{escape(family)}</h2></div>'
+        f'<div class="detail-related-links">{related_html}</div></section>'
+        '<section class="detail-next"><span class="page-kicker">NEXT MACHINE</span>'
+        f'<a href="{next_path}">{escape(next_name)} <span aria-hidden="true">↗</span></a></section>'
+        '</div>'
+    )
 product_count = sum(len(group['families']) for group in product_groups)
 models_by_slug = {section['slug']: section for section in product_sections}
 sitemap_family_html = []
@@ -165,6 +228,16 @@ for position, (name, image, family, family_slug, details, path) in enumerate(mod
         for item in related[:3]
     )
     next_name, _, _, _, _, next_path = model_pages[(position + 1) % len(model_pages)]
+    if details.get('overview'):
+        detail_body = render_expanded_detail(
+            name, family, family_slug, details, source_url, related_html, next_name, next_path
+        )
+        output = Path('dist') / path.lstrip('/') / 'index.html'
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_text(render_inner_page(
+            'product-detail', name, f'{name}: features, applications and technical specifications.', detail_body
+        ))
+        continue
     detail_body = (
         '<div class="detail-page">'
         f'<nav class="detail-breadcrumb" aria-label="Breadcrumb"><a href="/products/">Products</a><span>/</span>'
