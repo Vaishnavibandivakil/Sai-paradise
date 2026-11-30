@@ -15,6 +15,12 @@
 .feature-media-progress{opacity:.6}
 .client-glow{display:none!important}
 .client-cell:hover,.client-cell:focus-visible{box-shadow:inset 0 0 0 2px rgba(173,54,45,.55)!important}
+.journey-steps{position:absolute;z-index:4;left:14%;right:14%;bottom:6%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.journey-steps button{min-width:0;padding:13px 2px 0;border:0;border-top:2px solid rgba(255,255,255,.32);background:transparent;color:#b8aaab;text-align:left;cursor:pointer;transition:border-color .25s,color .25s}
+.journey-steps button:hover,.journey-steps button.active{border-top-color:#e9e4e3;color:#fff}
+.journey-steps button span{display:block;font:20px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em}
+.journey-steps button small{display:block;margin-top:10px;font-size:12px;line-height:1.25;letter-spacing:0}
+.journey-steps button:focus-visible{outline:2px solid #e9e4e3;outline-offset:5px}
 @media(max-width:650px){
  .hero{min-height:100svh!important}
  .hero-stage{height:100svh!important;min-height:680px!important}
@@ -26,5 +32,9 @@
  .hero-content p{font-size:16px;max-width:390px;margin-bottom:25px}
  .hero-action{min-height:50px;font-size:15px}
  .hero-bottom{bottom:20px}
+ .journey-steps{left:6%;right:6%;bottom:5%;gap:6px}
+ .journey-steps button{padding-top:9px;text-align:center}
+ .journey-steps button span{font-size:15px}
+ .journey-steps button small{display:none}
 }
-@media(prefers-reduced-motion:reduce){.hero-action{transition:none}}
+@media(prefers-reduced-motion:reduce){.hero-action{transition:none}.journey-steps{display:none}}
