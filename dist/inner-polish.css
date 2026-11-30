@@ -134,13 +134,24 @@
 .catalogue-grid:has(>.catalogue-model:nth-child(2):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .catalogue-grid:has(>.catalogue-model:nth-child(3):last-child) { grid-template-columns:repeat(3,minmax(0,1fr)); }
 .catalogue-model { display:flex; min-width:0; flex-direction:column; overflow:hidden; border:1px solid #dce1e4; border-radius:13px; background:#fff; color:#242b31; transition:transform .3s,border-color .3s,box-shadow .3s; }
-.catalogue-model:hover,.catalogue-model:focus-visible { transform:translateY(-4px); border-color:#ca8b82; box-shadow:0 14px 30px #24314014; }
-.catalogue-model-image { display:grid; place-items:center; height:230px; padding:25px; background:#eef1f2; }
+.catalogue-model:hover,.catalogue-model:focus-within { transform:translateY(-4px); border-color:#ca8b82; box-shadow:0 14px 30px #24314014; }
+.catalogue-model-image { display:grid; place-items:center; height:215px; padding:25px; background:#eef1f2; }
 .catalogue-model-image img { max-width:100%; max-height:100%; object-fit:contain; mix-blend-mode:multiply; transition:transform .4s; }
 .catalogue-model:hover img { transform:scale(1.055); }
-.catalogue-model-caption { display:grid; grid-template-columns:1fr auto; gap:16px; align-items:start; min-height:92px; padding:21px; }
-.catalogue-model-caption strong { max-width:270px; font-size:17px; line-height:1.27; font-weight:400; letter-spacing:-.025em; }
-.catalogue-model-caption i { font-size:22px; line-height:1; font-style:normal; color:#b65c51; }
+.catalogue-model-content { display:flex; flex:1; flex-direction:column; padding:21px 21px 15px; }
+.catalogue-model-content h3 { min-height:44px; margin:0 0 12px; font-size:18px; line-height:1.2; font-weight:400; letter-spacing:-.025em; }
+.catalogue-model-feature { min-height:51px; margin:0 0 17px; color:#647079; font-size:12px; line-height:1.45; }
+.catalogue-model-specs { margin:auto 0 0; border-top:1px solid #dce1e4; }
+.catalogue-model-specs>div { display:flex; justify-content:space-between; gap:10px; padding:9px 0; border-bottom:1px solid #dce1e4; font-size:11px; line-height:1.3; }
+.catalogue-model-specs dt { max-width:53%; color:#69747c; }
+.catalogue-model-specs dd { max-width:47%; margin:0; color:#263039; font-weight:500; text-align:right; }
+.catalogue-model-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:0 21px 20px; margin-top:12px; }
+.catalogue-model-actions a { display:flex; align-items:center; justify-content:space-between; gap:8px; min-height:37px; padding:8px 10px; border:1px solid #cbd2d7; border-radius:6px; color:#35424b; font-size:10px; transition:background .2s,border-color .2s,color .2s; }
+.catalogue-model-actions a:first-child:hover { background:#e9edef; border-color:#aab5bc; }
+.catalogue-model-actions a:last-child { background:#253643; border-color:#253643; color:#fff; }
+.catalogue-model-actions a:last-child:hover { background:#344a58; border-color:#344a58; }
+.catalogue-model-actions span { color:#c9695e; font-size:16px; line-height:1; }
+.catalogue-model-actions a:last-child span { color:#f28c81; }
 .catalogue-navigator { scroll-margin-top:110px; padding:85px 6% 95px; color:#f7f8f8; background:#202d38; }
 .catalogue-nav-intro { display:grid; grid-template-columns:200px minmax(0,1fr) minmax(230px,.45fr); gap:30px; align-items:end; margin-bottom:40px; }
 .catalogue-nav-intro>span,.catalogue-more-intro>span { align-self:start; padding-top:8px; color:#dd8e84; font:10px/1.4 monospace; letter-spacing:.12em; }
@@ -279,4 +290,14 @@
 }
 @media(prefers-reduced-motion:reduce) {
   .editorial-image img,.page-contact .location-layout img { transition:none; }
+}
+@media(max-width:650px) {
+  .catalogue-grid,.catalogue-grid:has(>.catalogue-model:nth-child(2):last-child),.catalogue-grid:has(>.catalogue-model:nth-child(3):last-child) { grid-template-columns:1fr; }
+  .catalogue-model-image { height:200px; padding:22px; }
+  .catalogue-model-content { padding:18px 18px 12px; }
+  .catalogue-model-content h3 { min-height:0; font-size:20px; }
+  .catalogue-model-feature { min-height:0; font-size:12px; }
+  .catalogue-model-specs>div { font-size:12px; }
+  .catalogue-model-actions { padding:0 18px 18px; }
+  .catalogue-model-actions a { font-size:11px; }
 }

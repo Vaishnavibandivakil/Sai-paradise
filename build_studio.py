@@ -20,6 +20,7 @@ Path('dist/promo/index.html').write_text('<!doctype html><meta http-equiv="refre
 logos = json.loads(Path('source/client-logo-provenance.json').read_text())
 product_groups = json.loads(Path('source/product-families.json').read_text())
 product_sections = json.loads(Path('source/product-models.json').read_text())
+product_details = json.loads(Path('source/product-details.json').read_text())
 product_count = sum(len(group['families']) for group in product_groups)
 models_by_slug = {section['slug']: section for section in product_sections}
 sitemap_family_html = []
@@ -54,13 +55,27 @@ for index, section in enumerate(product_sections, 1):
     cards = []
     for name, image in section['models']:
         model_count += 1
+        details = product_details.get(f'{image}#{name}', product_details.get(image))
+        if not details:
+            raise ValueError(f'Missing product details for {name}')
+        specifications = ''.join(
+            f'<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>'
+            for label, value in details['specs'][:2]
+        )
+        specification_html = f'<dl class="catalogue-model-specs">{specifications}</dl>' if specifications else ''
+        detail_url = f'https://www.saiparadise.com/{quote(details["url"])}'
         cards.append(
-            f'<a class="catalogue-model" href="/contact/?product={quote(name)}" '
-            f'aria-label="Enquire about {escape(name, quote=True)}">'
-            f'<span class="catalogue-model-image"><img src="/sai-assets/products/{escape(image, quote=True)}" '
-            f'alt="{escape(name, quote=True)}" loading="{"eager" if index == 1 else "lazy"}"></span>'
-            f'<span class="catalogue-model-caption"><strong>{escape(name)}</strong>'
-            f'<i aria-hidden="true">↗</i></span></a>'
+            f'<article class="catalogue-model">'
+            f'<a class="catalogue-model-image" href="{escape(detail_url, quote=True)}" '
+            f'target="_blank" rel="noopener noreferrer" aria-label="Full details for {escape(name, quote=True)}">'
+            f'<img src="/sai-assets/products/{escape(image, quote=True)}" '
+            f'alt="{escape(name, quote=True)}" loading="{"eager" if index == 1 else "lazy"}"></a>'
+            f'<div class="catalogue-model-content"><h3>{escape(name)}</h3>'
+            f'<p class="catalogue-model-feature">{escape(details["feature"])}</p>'
+            f'{specification_html}</div>'
+            f'<div class="catalogue-model-actions"><a href="{escape(detail_url, quote=True)}" '
+            f'target="_blank" rel="noopener noreferrer">Full details <span aria-hidden="true">↗</span></a>'
+            f'<a href="/contact/?product={quote(name)}">Enquire <span aria-hidden="true">↗</span></a></div></article>'
         )
     catalogue_sections.append(
         f'<section class="catalogue-section" id="family-{escape(section["slug"], quote=True)}" '
