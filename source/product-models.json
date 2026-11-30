@@ -1,0 +1,14 @@
+[
+  {"slug":"cut-series","title":"Cut Series","models":[["Sleeve Cutting Machine (SL-100)","s1.jpg"],["Sleeve Cutting Machine (SL-100H)","s2.jpg"],["Sleeve Cutting Machine (SL-300)","s5.jpg"],["Sleeve Cutting Machine (SL-100PLUS)","s3.jpg"]]},
+  {"slug":"twisting","title":"Twisting","models":[["Cable Twister (TM-10)","tm-10.jpg"],["Copper Twister (CT-10)","t1.jpg"]]},
+  {"slug":"cut-stripping-series","title":"Cut & Stripping Series","models":[["Cutting & Stripping (Cutstrip-999)","cs1.jpg"],["Cutting, Stripping & Twisting (Cut Strip-999Plus)","cs2.jpg"],["Cutting & Stripping (Cutstrip-999 4wire)","cs3.jpg"],["Cutting & Stripping (Unistrip-999)","cs4.jpg"]]},
+  {"slug":"coaxial-cable-stripping","title":"Coaxial Cable Stripping","models":[["Coaxial Stripper (COAX-648)","ss11.jpg"],["Coaxial Stripper (COAX-1890)","ss12.jpg"],["Electric Stripper (SM-1000)","ss1.jpg"],["Pneumatic Strip & Twist (PSM-1000Plus)","ss4.jpg"]]},
+  {"slug":"crimping-series","title":"Crimping Series","models":[["Semi Automatic Crimping (RC-2000)","css1.jpg"],["Semi Automatic Crimping (HF-2000)","css2.jpg"],["Semi Automatic Crimping (HF-2000+)","css3.jpg"],["Semi Automatic Crimping (HF-5000)","css4.jpg"]]},
+  {"slug":"cut-strip-crimp-series","title":"Cut, Strip & Crimp Series","models":[["Crimp Center-1","csc1.jpg"],["Crimp Center-2","csc2.jpg"],["Crimp Center-1s","crimp-center-1s.jpg"],["Crimp Center-2s","csc7.jpg"]]},
+  {"slug":"applicators","title":"Applicators","models":[["Crimping Applicator (Regular)","a1.jpg"],["Crimping Applicator (Unique)","a2.jpg"],["Crimping Applicator (Piller Sets)","a3.jpg"],["Hex Crimping Tool","hct.jpg"]]},
+  {"slug":"push-pull-series","title":"Push Pull Series","models":[["Crimp Load Tester (PPT-50)","pp1.jpg"],["Crimp Load Tester (PPT-100)","pp2.jpg"],["Crimp Load Tester (PPT-100Plus)","pp3.jpg"],["Crimp Load Tester (PPT-300Plus)","pp7.jpg"]]},
+  {"slug":"harness-taping","title":"Harness Taping","models":[["Harness Taping Machine (HT-10)","tm1.jpg"],["Taping Machine (HT-10+)","hp2.jpg"],["Taping Machine (HT-20)","hp3.jpg"],["Taping Machine (HT-20+)","hp4.jpg"]]},
+  {"slug":"testing-equipment","title":"Testing Equipment","models":[["Crimp Force Analyser (SP-3)","te1.jpg"],["Crimp Force Analyser (SP-3+)","te2.jpg"],["Power Card Testing Machine (PCT-999)","te5.jpg"],["Crimp Cross Section Lab (CSL-256)","te6.jpg"]]},
+  {"slug":"vertical-injection-moulding","title":"Vertical Injection Moulding","models":[["15 Ton (VIM 15)","ksu-150.jpg"],["20 Ton (VIM 20)","ksu-150.jpg"],["35 Ton (VIM 35)","ksu-35ton.jpg"],["45 Ton (VIM 45)","ksu-45ton.jpg"]]},
+  {"slug":"soldering-machines","title":"Soldering Machines","models":[["USB Soldering Machine","sms.jpg"],["Type C Connector Soldering Machine","sms1.jpg"],["Micro Connector Soldering Machine","sms2.jpg"],["Apple Connector Soldering Machine","sms3.jpg"]]}
+]

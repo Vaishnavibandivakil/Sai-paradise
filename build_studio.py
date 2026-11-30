@@ -19,40 +19,73 @@ Path('dist/index.html').write_text(html)
 Path('dist/promo/index.html').write_text('<!doctype html><meta http-equiv="refresh" content="0;url=/"><title>Sai Paradise</title><a href="/">Open Sai Paradise</a>')
 logos = json.loads(Path('source/client-logo-provenance.json').read_text())
 product_groups = json.loads(Path('source/product-families.json').read_text())
+product_sections = json.loads(Path('source/product-models.json').read_text())
 product_count = sum(len(group['families']) for group in product_groups)
-family_number = 0
-family_group_html = []
+models_by_slug = {section['slug']: section for section in product_sections}
 sitemap_family_html = []
-for group_index, group in enumerate(product_groups, 1):
-    rows = []
+family_nav_html = []
+additional_family_html = []
+family_number = 0
+for group in product_groups:
     sitemap_rows = []
     for slug, name in group['families']:
         family_number += 1
-        number = f'{family_number:02d}'
         label = escape(name)
-        rows.append(
-            f'<a class="family-row" id="family-{escape(slug, quote=True)}" '
-            f'href="/contact/?product={quote(name)}"><span>{number}</span>'
-            f'<strong>{label}</strong><i aria-hidden="true">↗</i></a>'
+        target = f'family-{escape(slug, quote=True)}'
+        model_count = len(models_by_slug[slug]['models']) if slug in models_by_slug else 0
+        family_nav_html.append(
+            f'<a href="#{target}" class="catalogue-family-link"><span>{family_number:02d}</span>'
+            f'<strong>{label}</strong><i aria-hidden="true">{model_count or "↗"}</i></a>'
         )
+        if not model_count:
+            additional_family_html.append(
+                f'<a class="catalogue-more-family" id="{target}" href="/contact/?product={quote(name)}">'
+                f'<span>{family_number:02d} / PRODUCT FAMILY</span><strong>{label}</strong><i aria-hidden="true">↗</i></a>'
+            )
         sitemap_rows.append(
-            f'<a href="/products/#family-{escape(slug, quote=True)}">{label} <span aria-hidden="true">↗</span></a>'
+            f'<a href="/products/#{target}">{label} <span aria-hidden="true">↗</span></a>'
         )
-    family_group_html.append(
-        f'<div class="family-group"><div class="family-group-head"><span>{group_index:02d} / '
-        f'{len(group["families"]):02d} FAMILIES</span><h3>{escape(group["title"])}</h3></div>'
-        f'<div class="family-rows">{"".join(rows)}</div></div>'
-    )
     sitemap_family_html.append(
         f'<div class="sitemap-family-group"><h3>{escape(group["title"])}</h3>{"".join(sitemap_rows)}</div>'
     )
-product_directory = (
-    '<section class="family-directory dark-section" id="all-families" aria-labelledby="families-heading">'
-    f'<div class="section-kicker"><span>THE COMPLETE PRODUCT INDEX</span><span>{product_count:02d} PRODUCT FAMILIES</span></div>'
-    '<div class="family-directory-heading"><h2 class="page-heading reveal-page" id="families-heading">'
-    'Every part of the<br><em>production process.</em></h2>'
-    '<p>Explore the full Sai Paradise range. Select a family to start an enquiry about the machines and models available for your line.</p></div>'
-    f'<div class="family-groups">{"".join(family_group_html)}</div></section>'
+catalogue_sections = []
+model_count = 0
+for index, section in enumerate(product_sections, 1):
+    cards = []
+    for name, image in section['models']:
+        model_count += 1
+        cards.append(
+            f'<a class="catalogue-model" href="/contact/?product={quote(name)}" '
+            f'aria-label="Enquire about {escape(name, quote=True)}">'
+            f'<span class="catalogue-model-image"><img src="/sai-assets/products/{escape(image, quote=True)}" '
+            f'alt="{escape(name, quote=True)}" loading="{"eager" if index == 1 else "lazy"}"></span>'
+            f'<span class="catalogue-model-caption"><strong>{escape(name)}</strong>'
+            f'<i aria-hidden="true">↗</i></span></a>'
+        )
+    catalogue_sections.append(
+        f'<section class="catalogue-section" id="family-{escape(section["slug"], quote=True)}" '
+        f'aria-labelledby="heading-{escape(section["slug"], quote=True)}">'
+        f'<div class="catalogue-section-heading"><span>{index:02d} / {len(cards):02d} MACHINES</span>'
+        f'<h2 id="heading-{escape(section["slug"], quote=True)}">{escape(section["title"])}</h2>'
+        f'<a href="/contact/?product={quote(section["title"])}">Ask about this family <i aria-hidden="true">↗</i></a></div>'
+        f'<div class="catalogue-grid">{"".join(cards)}</div></section>'
+    )
+family_navigator = (
+    '<section class="catalogue-navigator" id="all-families" aria-labelledby="catalogue-nav-heading">'
+    f'<div class="catalogue-nav-intro"><span>EXPLORE THE RANGE</span><h2 id="catalogue-nav-heading">{product_count} product families.</h2>'
+    '<p>Choose a family to see the machines or enquire about a specialist range.</p></div>'
+    f'<div class="catalogue-family-grid">{"".join(family_nav_html)}</div></section>'
+)
+more_families = (
+    '<section class="catalogue-more" aria-labelledby="more-families-heading">'
+    '<div class="catalogue-more-intro"><span>THE EXTENDED RANGE</span><h2 id="more-families-heading">More ways to make the connection.</h2>'
+    '<p>Tell us what your line needs, and we’ll help identify the right model in these specialist families.</p></div>'
+    f'<div class="catalogue-more-grid">{"".join(additional_family_html)}</div></section>'
+)
+product_catalogue = (
+    '<div class="catalogue-main"><div class="catalogue-lead-label"><span>FEATURED MACHINES</span>'
+    f'<span>{model_count} MACHINES SHOWN / {product_count} PRODUCT FAMILIES</span></div>'
+    + catalogue_sections[0] + family_navigator + ''.join(catalogue_sections[1:]) + more_families + '</div>'
 )
 logo_cells = '\n'.join(
     '<div class="client-cell" tabindex="0"><span class="client-glow" aria-hidden="true"></span>'
@@ -71,7 +104,7 @@ for slug, title, description in [
     ('contact', 'Contact', 'Get in touch with Sai Paradise Machine Tools in Hyderabad.'),
 ]:
     content = Path(f'source/pages/{slug}.html').read_text()
-    content = content.replace('<!-- PRODUCT_FAMILY_CATALOGUE -->', product_directory)
+    content = content.replace('<!-- PRODUCT_CATALOGUE -->', product_catalogue)
     content = content.replace('<!-- PRODUCT_FAMILY_LINKS -->', ''.join(sitemap_family_html))
     page = Path('source/inner-page-shell.html').read_text()
     for marker, value in {'PAGE_SLUG': slug, 'PAGE_TITLE': title, 'PAGE_DESCRIPTION': description,
