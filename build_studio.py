@@ -95,7 +95,7 @@ def render_expanded_detail(name, family, family_slug, details, related_html, nex
         f'<section class="detail-related" aria-labelledby="detail-related-title"><div><span class="page-kicker">MORE IN THIS FAMILY</span><h2 id="detail-related-title">{escape(family)}</h2></div>'
         f'<div class="detail-related-links">{related_html}</div></section>'
         '<section class="detail-next"><span class="page-kicker">NEXT MACHINE</span>'
-        f'<a href="{next_path}">{escape(next_name)} <span aria-hidden="true">↗</span></a></section>'
+        f'<a href="{next_path}">{escape(next_name)}</a></section>'
         '</div>'
     )
 product_count = sum(len(group['families']) for group in product_groups)
@@ -111,17 +111,18 @@ for group in product_groups:
         label = escape(name)
         target = f'family-{escape(slug, quote=True)}'
         model_count = len(models_by_slug[slug]['models']) if slug in models_by_slug else 0
+        count_markup = f'<i aria-hidden="true">{model_count}</i>' if model_count else ''
         family_nav_html.append(
             f'<a href="#{target}" class="catalogue-family-link"><span>{family_number:02d}</span>'
-            f'<strong>{label}</strong><i aria-hidden="true">{model_count or "↗"}</i></a>'
+            f'<strong>{label}</strong>{count_markup}</a>'
         )
         if not model_count:
             additional_family_html.append(
                 f'<a class="catalogue-more-family" id="{target}" href="/contact/?product={quote(name)}">'
-                f'<span>{family_number:02d} / PRODUCT FAMILY</span><strong>{label}</strong><i aria-hidden="true">↗</i></a>'
+                f'<span>{family_number:02d} / PRODUCT FAMILY</span><strong>{label}</strong></a>'
             )
         sitemap_rows.append(
-            f'<a href="/products/#{target}">{label} <span aria-hidden="true">↗</span></a>'
+            f'<a href="/products/#{target}">{label}</a>'
         )
     sitemap_family_html.append(
         f'<div class="sitemap-family-group"><h3>{escape(group["title"])}</h3>{"".join(sitemap_rows)}</div>'
@@ -143,7 +144,7 @@ for index, section in enumerate(product_sections, 1):
             f'<span class="catalogue-model-index">MODEL {model_count:02d}</span>'
             f'<h3>{escape(name)}</h3>'
             f'<a class="catalogue-model-link" href="{model_path}" '
-            f'aria-label="View details for {escape(name, quote=True)}">View details <span aria-hidden="true">↗</span></a>'
+            f'aria-label="View details for {escape(name, quote=True)}">View details</a>'
             f'</article>'
         )
     catalogue_sections.append(
@@ -151,7 +152,7 @@ for index, section in enumerate(product_sections, 1):
         f'aria-labelledby="heading-{escape(section["slug"], quote=True)}">'
         f'<div class="catalogue-section-heading"><span>{index:02d} / {len(cards):02d} MACHINES</span>'
         f'<h2 id="heading-{escape(section["slug"], quote=True)}">{escape(section["title"])}</h2>'
-        f'<a href="/contact/?product={quote(section["title"])}">Ask about this family <i aria-hidden="true">↗</i></a></div>'
+        f'<a href="/contact/?product={quote(section["title"])}">Ask about this family</a></div>'
         f'<div class="catalogue-grid">{"".join(cards)}</div></section>'
     )
 family_navigator = (
@@ -206,7 +207,7 @@ detail_index = (
     '<h1>Explore every machine.</h1><p>Select a model for its image, overview and available technical information.</p>'
     '<a href="/products/">Back to product families</a></section>'
     '<div class="detail-directory-grid">'
-    + ''.join(f'<a href="{path}"><span>{escape(family)}</span><strong>{escape(name)}</strong><i aria-hidden="true">↗</i></a>'
+    + ''.join(f'<a href="{path}"><span>{escape(family)}</span><strong>{escape(name)}</strong></a>'
               for name, image, family, family_slug, details, path in model_pages)
     + '</div>'
 )
@@ -226,7 +227,7 @@ for position, (name, image, family, family_slug, details, path) in enumerate(mod
     )
     related = [entry for entry in model_pages if entry[3] == family_slug and entry[0] != name]
     related_html = ''.join(
-        f'<a href="{item[5]}"><span>{escape(item[0])}</span><i aria-hidden="true">↗</i></a>'
+        f'<a href="{item[5]}"><span>{escape(item[0])}</span></a>'
         for item in related[:3]
     )
     next_name, _, _, _, _, next_path = model_pages[(position + 1) % len(model_pages)]
@@ -264,7 +265,7 @@ for position, (name, image, family, family_slug, details, path) in enumerate(mod
         f'<section class="detail-related" aria-labelledby="detail-related-title"><div><span class="page-kicker">MORE IN THIS FAMILY</span><h2 id="detail-related-title">{escape(family)}</h2></div>'
         f'<div class="detail-related-links">{related_html}</div></section>'
         '<section class="detail-next"><span class="page-kicker">NEXT MACHINE</span>'
-        f'<a href="{next_path}">{escape(next_name)} <span aria-hidden="true">↗</span></a></section>'
+        f'<a href="{next_path}">{escape(next_name)}</a></section>'
         '</div>'
     )
     output = Path('dist') / path.lstrip('/') / 'index.html'
