@@ -299,8 +299,8 @@
 .detail-hero-copy>p { max-width:510px; margin:0; color:#5a666d; font-size:17px; line-height:1.5; }
 .detail-hero-actions { display:flex; flex-wrap:wrap; align-items:center; gap:18px 27px; margin-top:40px; }
 .detail-primary-button { display:inline-flex; align-items:center; justify-content:space-between; gap:28px; min-height:53px; padding:0 21px; border-radius:8px; background:#253643; color:#fff; font-size:12px; transition:background .2s; }
-.detail-primary-button:hover { background:#ad5147; }
-.detail-primary-button span { color:#e79b91; font-size:20px; }
+.detail-primary-button:hover { background:#354b59; }
+.detail-primary-button > span[aria-hidden="true"] { color:#fff; font-size:20px; }
 .detail-secondary-link { padding-bottom:5px; border-bottom:1px solid #aeb6ba; color:#424d55; font-size:12px; }
 .detail-secondary-link span { color:#ad5147; padding-left:9px; }
 .detail-hero-media { display:flex; position:relative; align-items:center; justify-content:center; min-width:0; margin:0; padding:65px 9%; background:#e8ecee; }

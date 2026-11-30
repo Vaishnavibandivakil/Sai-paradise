@@ -15,12 +15,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const fragment = document.createDocumentFragment();
     const [, leading, content, trailing] = node.textContent.match(/^(\s*)([\s\S]*?)(\s*)$/u);
     if (leading) fragment.append(document.createTextNode(leading));
-    const run = document.createElement('span');
+    const run = document.createElement('scroll-run');
     run.className = 'scroll-text-run';
     for (const part of content.match(/\s+|\S+/gu) || []) {
       if (/[\p{L}\p{N}]/u.test(part)) {
         if (wordIndex++ % 2 === 0) {
-          const word = document.createElement('span');
+          const word = document.createElement('scroll-word');
           word.className = 'scroll-word';
           word.textContent = part;
           run.append(word);
