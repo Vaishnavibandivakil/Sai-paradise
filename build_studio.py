@@ -204,7 +204,6 @@ detail_index = (
     'product-details', 'Product details', 'Browse Sai Paradise machines and their available details.', detail_index))
 
 for position, (name, image, family, family_slug, details, path) in enumerate(model_pages):
-    source_url = f'https://www.saiparadise.com/{quote(details["url"])}'
     specifications = ''.join(
         f'<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>'
         for label, value in details['specs']
@@ -246,10 +245,7 @@ for position, (name, image, family, family_slug, details, path) in enumerate(mod
         '<div class="detail-info-main"><div class="detail-data-block"><span class="detail-block-label">01 / OVERVIEW</span>'
         f'<p>{escape(details["feature"])}</p></div>'
         '<div class="detail-data-block"><span class="detail-block-label">02 / TECHNICAL INFORMATION</span>'
-        f'{specification_html}</div>'
-        '<div class="detail-source"><span class="detail-block-label">MANUFACTURER REFERENCE</span>'
-        '<p>For the complete current specification and any configuration options, consult the original Sai Paradise listing.</p>'
-        f'<a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">View original product listing</a></div></div>'
+        f'{specification_html}</div></div>'
         '</section>'
         f'<section class="detail-related" aria-labelledby="detail-related-title"><div><span class="page-kicker">MORE IN THIS FAMILY</span><h2 id="detail-related-title">{escape(family)}</h2></div>'
         f'<div class="detail-related-links">{related_html}</div></section>'
