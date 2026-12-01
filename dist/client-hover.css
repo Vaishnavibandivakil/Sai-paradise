@@ -4,8 +4,8 @@
 .client-grid>.client-cell:before{content:none}
 .client-grid>.client-cell:after{content:'';position:absolute;inset:-1px;z-index:3;pointer-events:none;border:1px solid #c7706044;opacity:0;transition:opacity .3s ease}
 .client-grid>.client-cell:hover,.client-grid>.client-cell:focus-visible{z-index:2}
-.client-cell .client-glow{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;background:linear-gradient(90deg,rgba(190,66,55,.2),rgba(190,66,55,.07) 15%,transparent 34%),linear-gradient(270deg,rgba(190,66,55,.2),rgba(190,66,55,.07) 15%,transparent 34%),linear-gradient(180deg,rgba(190,66,55,.16),rgba(190,66,55,.05) 14%,transparent 32%),linear-gradient(0deg,rgba(190,66,55,.16),rgba(190,66,55,.05) 14%,transparent 32%);transition:opacity .55s ease}
-.client-grid>.client-cell img{position:relative;z-index:1;filter:grayscale(1);opacity:.88;transform:none;transition:none}
+.client-cell .client-glow{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;background:linear-gradient(90deg,rgba(190,66,55,.2),rgba(190,66,55,.07) 8%,transparent 18%),linear-gradient(270deg,rgba(190,66,55,.2),rgba(190,66,55,.07) 8%,transparent 18%),linear-gradient(180deg,rgba(190,66,55,.16),rgba(190,66,55,.05) 8%,transparent 18%),linear-gradient(0deg,rgba(190,66,55,.16),rgba(190,66,55,.05) 8%,transparent 18%);transition:opacity .55s ease}
+.client-grid>.client-cell img{position:relative;z-index:1;mix-blend-mode:darken;filter:grayscale(1);opacity:.88;transform:none;transition:none}
 .client-grid>.client-cell:hover img,.client-grid>.client-cell:focus-visible img{filter:grayscale(1);opacity:.88;transform:none}
 .client-cell .client-corners{position:absolute;inset:-1px;z-index:4;pointer-events:none;color:#96999d}
 .client-corners>i{position:absolute;display:block;width:9px;height:9px;transition:color .3s ease}
@@ -19,3 +19,4 @@
 .client-grid>.client-cell:hover:after,.client-grid>.client-cell:focus-visible:after,.client-cell:hover .client-glow,.client-cell:focus-visible .client-glow{opacity:1}
 .client-cell:hover .client-corners>i,.client-cell:focus-visible .client-corners>i{color:#b76e60}
 @media(prefers-reduced-motion:reduce){.client-cell .client-glow,.client-cell .client-corners>i{transition:none}}
+@media(max-width:650px){.client-cell .client-glow{background:linear-gradient(90deg,rgba(190,66,55,.2),transparent 8%),linear-gradient(270deg,rgba(190,66,55,.2),transparent 8%),linear-gradient(180deg,rgba(190,66,55,.16),transparent 8%),linear-gradient(0deg,rgba(190,66,55,.16),transparent 8%)}}
