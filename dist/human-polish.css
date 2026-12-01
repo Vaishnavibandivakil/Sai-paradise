@@ -1,26 +1,19 @@
-/* Keep the site grounded in its actual workshop, machines and clients. */
-.hero{height:auto!important;min-height:100svh;background:#182025}
-.hero-stage{position:relative!important;top:auto!important;height:100svh!important;min-height:680px!important;overflow:hidden}
-.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.88) contrast(1.05)}
-.hero-wash{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,16,20,.84) 0%,rgba(8,16,20,.56) 30%,rgba(8,16,20,.08) 62%,transparent 100%),linear-gradient(0deg,rgba(8,16,20,.35),transparent 35%)}
-.hero-content{position:absolute;z-index:2;left:max(6%,calc((100% - 1550px)/2));top:50%;transform:translateY(-43%);max-width:720px;padding-right:24px}
-.hero-eyebrow{font:12px/1.4 monospace;letter-spacing:.16em;color:#d1dadc}
-.hero h1{color:#fff;font-size:clamp(58px,6.3vw,112px);line-height:1.01;letter-spacing:-.055em;font-weight:400;margin:28px 0 26px;text-wrap:balance}
-.hero-content p{max-width:510px;color:#e0e7e8;font-size:clamp(17px,1.35vw,22px);line-height:1.45;margin:0 0 32px}
-.hero-action{display:inline-flex;align-items:center;justify-content:center;min-height:55px;padding:14px 25px;border-radius:10px;background:#f3f5f4;color:#17232a;font-size:16px;line-height:1.2;transition:background .2s,transform .2s}
-.hero-action:hover{background:#fff;transform:translateY(-2px)}
-.hero-bottom{color:#e6e9e8;bottom:26px}
-.hero-bottom .scroll-note{color:#e6e9e8}
-.technical-grid,.feature-scan,.machine-blueprint,.contact-paths,.editorial-cross{display:none!important}
-@media(max-width:650px){
- .hero{min-height:100svh!important}
- .hero-stage{height:100svh!important;min-height:680px!important}
- .hero-video{object-position:center}
- .hero-wash{background:linear-gradient(0deg,rgba(8,16,20,.9) 0%,rgba(8,16,20,.62) 35%,rgba(8,16,20,.1) 72%,transparent 100%)}
- .hero-content{left:6%;right:6%;top:auto;bottom:94px;transform:none;max-width:none;padding:0}
- .hero-eyebrow{font-size:10px}
- .hero h1{font-size:clamp(54px,13vw,80px);margin:20px 0}
- .hero-content p{font-size:16px;max-width:390px;margin-bottom:25px}
- .hero-action{min-height:50px;font-size:15px}
- .hero-bottom{bottom:20px}
+/* The original machinery sequence stays fixed while scrolling advances its frames. */
+.hero { height:300svh!important; min-height:0; background:#111213; }
+.hero-stage { position:sticky!important; top:0!important; height:100svh!important; min-height:680px!important; overflow:hidden; }
+.hero-canvas { display:block; width:100%; height:100%!important; background:#111213 url('/sai-assets/images/runway-hero-start.png') center/cover no-repeat; filter:none; }
+.original-hero-shade { position:absolute; inset:0; z-index:1; background:linear-gradient(0deg,#0b0d0e50,transparent 38%); pointer-events:none; }
+.hero-scroll-copy { display:block!important; position:absolute; inset:0; z-index:3; pointer-events:none; }
+.hero-scroll-copy p { position:absolute; bottom:120px; left:50%; width:75%; max-width:1050px; margin:0; color:#fff; font-size:clamp(44px,5.2vw,80px); font-weight:400; line-height:1.04; letter-spacing:-.045em; text-align:center; text-shadow:0 2px 25px #0007; opacity:0; transform:translate(-50%,24px); }
+.hero-bottom { z-index:4; color:#e6e9e8; }
+.hero-bottom .scroll-note { color:#e6e9e8; }
+.technical-grid,.feature-scan,.machine-blueprint,.contact-paths,.editorial-cross { display:none!important; }
+@media(max-width:650px) {
+ .hero { height:280svh!important; }
+ .hero-stage { min-height:100svh!important; }
+ .hero-scroll-copy p { bottom:105px; width:87%; font-size:37px; line-height:1.06; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .hero { height:100svh!important; }
+ .hero-scroll-copy { display:none!important; }
 }
