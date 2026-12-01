@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded',()=>{
  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const heroVideo=$('.hero-video');if(reduce&&heroVideo){heroVideo.removeAttribute('autoplay');heroVideo.pause()}
  const menu=$('.menu-toggle');menu.addEventListener('click',()=>{const open=$('.navigation nav').classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.setAttribute('aria-label',open?'Close menu':'Open menu')});$$('.navigation nav a').forEach(a=>a.addEventListener('click',()=>{$('.navigation nav').classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu')}));
  const enquiry=$('.enquiry-dialog'),machineDialog=$('.machine-dialog');let selectedMachine='';
  function openEnquiry(product=''){if(machineDialog.open)machineDialog.close();enquiry.querySelector('[name=product]').value=product;enquiry.showModal()}
