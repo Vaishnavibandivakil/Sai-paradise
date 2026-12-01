@@ -130,14 +130,19 @@ for index, section in enumerate(product_sections, 1):
         details = product_details.get(f'{image}#{name}', product_details.get(image))
         if not details:
             raise ValueError(f'Missing product details for {name}')
+        card_image = details.get('gallery', [image])[0]
+        if not (Path('dist/sai-assets/products') / card_image).is_file():
+            raise ValueError(f'Missing product photo for {name}: {card_image}')
         model_path = f'/product-details/{model_slug(name)}/'
         model_pages.append((name, image, section['title'], section['slug'], details, model_path))
         cards.append(
             f'<a class="catalogue-model" href="{model_path}" '
             f'aria-label="View details for {escape(name, quote=True)}">'
-            f'<span class="catalogue-model-index">MODEL {model_count:02d}</span>'
+            f'<span class="catalogue-model-visual"><img src="/sai-assets/products/{escape(card_image, quote=True)}" '
+            f'alt="{escape(name, quote=True)}" loading="lazy" decoding="async"></span>'
+            f'<div class="catalogue-model-info"><span class="catalogue-model-index">MODEL {model_count:02d}</span>'
             f'<h3>{escape(name)}</h3>'
-            f'<span class="catalogue-model-action">View machine</span></a>'
+            f'<span class="catalogue-model-action">View machine</span></div></a>'
         )
     catalogue_sections.append(
         f'<section class="catalogue-section" id="family-{escape(section["slug"], quote=True)}" '
