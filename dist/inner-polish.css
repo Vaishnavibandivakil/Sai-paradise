@@ -364,21 +364,32 @@
 .detail-page .detail-data-block:last-child,.detail-page .detail-related-links a:last-child,.expanded-detail .expanded-spec-table tr:last-child { border-bottom:0; }
 .client-page .clients-gallery-heading,.client-page .clients-gallery-bottom { border-top:0; }
 
-/* Products: a compact directory followed by straightforward machine listings. */
-.page-products .catalogue-hero { display:block; min-height:0; padding:155px 6% 30px; background:#202b34; }
+/* Products: a concise introduction and a directory organised by process. */
+.page-products .catalogue-hero { display:block; min-height:0; padding:160px 6% 65px; background:#202b34; }
 .page-products .catalogue-hero::before { display:none; }
-.page-products .catalogue-hero h1 { max-width:980px; margin:25px 0 18px; font-size:clamp(56px,5.3vw,88px); }
-.page-products .catalogue-hero p { max-width:590px; }
-.page-products .catalogue-navigator { padding:32px 6% 72px; background:#202b34; }
-.page-products .catalogue-nav-intro { grid-template-columns:200px minmax(0,1fr) minmax(230px,.55fr); align-items:end; gap:26px; margin-bottom:36px; }
-.page-products .catalogue-nav-intro h2 { font-size:clamp(43px,4vw,64px); }
-.page-products .catalogue-family-grid { border:0; }
-.page-products .catalogue-family-link { min-height:94px; grid-template-columns:28px minmax(0,1fr); grid-template-rows:auto auto; align-content:center; column-gap:11px; row-gap:5px; padding:15px 16px; border:0; border-right:1px solid #ffffff32; }
-.page-products .catalogue-family-link:nth-child(5n),.page-products .catalogue-family-link:last-child { border-right:0; }
-.page-products .catalogue-family-link span { grid-column:1; grid-row:1/3; align-self:start; margin-top:3px; }
-.page-products .catalogue-family-link strong { grid-column:2; grid-row:1; align-self:end; font-size:16px; overflow-wrap:anywhere; }
-.page-products .catalogue-family-link small { grid-column:2; grid-row:2; color:#9eacb5; font:10px/1.25 monospace; }
-.page-products .catalogue-family-link:hover small,.page-products .catalogue-family-link:focus-visible small { color:#d5dfe4; }
+.page-products .catalogue-hero h1 { max-width:900px; margin:24px 0 18px; font-size:clamp(55px,5.2vw,76px); line-height:.99; }
+.page-products .catalogue-hero h1 em { color:#e4e9ec; }
+.page-products .catalogue-hero p { max-width:560px; }
+.page-products .catalogue-navigator { padding:75px 6% 100px; color:#26323a; background:#f7f8f8; }
+.page-products .catalogue-nav-intro { grid-template-columns:190px minmax(0,1fr) minmax(210px,.55fr); align-items:end; gap:26px; margin-bottom:55px; }
+.page-products .catalogue-nav-intro>span { color:#a65248; }
+.page-products .catalogue-nav-intro h2 { font-size:clamp(38px,3.1vw,52px); }
+.page-products .catalogue-nav-intro p { color:#68757d; }
+.page-products .catalogue-family-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:65px 8%; border:0; }
+.page-products .catalogue-family-group:last-child { grid-column:1/-1; }
+.page-products .catalogue-family-group-heading { display:flex; align-items:baseline; gap:22px; min-height:54px; margin-bottom:5px; }
+.page-products .catalogue-family-group-heading span { flex:none; color:#a65248; font:10px/1.4 monospace; letter-spacing:.11em; }
+.page-products .catalogue-family-group-heading h3 { margin:0; color:#26323a; font-size:clamp(22px,2vw,30px); font-weight:400; line-height:1.2; letter-spacing:-.035em; }
+.page-products .catalogue-family-list { display:grid; grid-template-columns:1fr; }
+.page-products .catalogue-family-group:last-child .catalogue-family-list { grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 22px; }
+.page-products .catalogue-family-link { min-height:57px; display:grid; grid-template-columns:28px minmax(0,1fr) auto; grid-template-rows:auto; align-items:center; gap:10px; padding:10px 0; border:0; border-bottom:1px solid #d9dfe2; background:transparent; }
+.page-products .catalogue-family-link:last-child { border-bottom:0; }
+.page-products .catalogue-family-group:last-child .catalogue-family-link { border-bottom:1px solid #d9dfe2; }
+.page-products .catalogue-family-link:hover,.page-products .catalogue-family-link:focus-visible { background:#e9eef0; }
+.page-products .catalogue-family-link span { grid-column:1; grid-row:1; align-self:center; margin:0; color:#a65248; }
+.page-products .catalogue-family-link strong { grid-column:2; grid-row:1; align-self:center; color:#26323a; font-size:15px; overflow-wrap:anywhere; }
+.page-products .catalogue-family-link small { grid-column:3; grid-row:1; color:#7d8990; font:10px/1.25 monospace; white-space:nowrap; }
+.page-products .catalogue-family-link:hover small,.page-products .catalogue-family-link:focus-visible small { color:#455a65; }
 .page-products .catalogue-lead-label { border-top:0; padding-top:28px; }
 .page-products .catalogue-section { padding:62px 6% 70px; }
 .page-products .catalogue-section:first-of-type { padding-top:38px; }
@@ -393,19 +404,25 @@
 @media(max-width:1100px) {
   .page-products .catalogue-nav-intro { grid-template-columns:140px minmax(0,1fr); }
   .page-products .catalogue-nav-intro p { grid-column:2; }
-  .page-products .catalogue-family-link:nth-child(5n) { border-right:1px solid #ffffff32; }
-  .page-products .catalogue-family-link:nth-child(4n),.page-products .catalogue-family-link:last-child { border-right:0; }
+  .page-products .catalogue-family-grid { gap:50px 5%; }
+  .page-products .catalogue-family-group:last-child .catalogue-family-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .page-products .catalogue-family-link { grid-template-columns:24px minmax(0,1fr); }
+  .page-products .catalogue-family-link small { grid-column:2; grid-row:2; }
 }
 @media(max-width:650px) {
-  .page-products .catalogue-hero { padding:117px 6% 27px; }
-  .page-products .catalogue-hero h1 { margin:18px 0 16px; font-size:clamp(48px,11vw,66px); }
-  .page-products .catalogue-navigator { padding:22px 6% 50px; }
-  .page-products .catalogue-nav-intro { grid-template-columns:1fr; gap:15px; margin-bottom:25px; }
+  .page-products .catalogue-hero { padding:118px 6% 55px; }
+  .page-products .catalogue-hero h1 { margin:18px 0 16px; font-size:clamp(46px,10.5vw,60px); }
+  .page-products .catalogue-navigator { padding:55px 6% 70px; }
+  .page-products .catalogue-nav-intro { grid-template-columns:1fr; gap:13px; margin-bottom:36px; }
   .page-products .catalogue-nav-intro p { grid-column:1; }
-  .page-products .catalogue-nav-intro h2 { font-size:44px; }
-  .page-products .catalogue-family-grid { grid-template-columns:1fr; }
-  .page-products .catalogue-family-link,.page-products .catalogue-family-link:nth-child(5n),.page-products .catalogue-family-link:nth-child(4n) { min-height:67px; border-right:0; border-bottom:1px solid #ffffff23; padding:12px 0; }
-  .page-products .catalogue-family-link:last-child { border-bottom:0; }
+  .page-products .catalogue-nav-intro h2 { font-size:39px; }
+  .page-products .catalogue-family-grid { grid-template-columns:1fr; gap:46px; }
+  .page-products .catalogue-family-group:last-child { grid-column:1; }
+  .page-products .catalogue-family-group:last-child .catalogue-family-list { grid-template-columns:1fr; }
+  .page-products .catalogue-family-group-heading { display:block; min-height:0; margin-bottom:18px; }
+  .page-products .catalogue-family-group-heading h3 { margin-top:8px; }
+  .page-products .catalogue-family-link { min-height:61px; padding:9px 0; }
+  .page-products .catalogue-family-group:last-child .catalogue-family-link:last-child { border-bottom:0; }
   .page-products .catalogue-family-link strong { font-size:15px; }
   .page-products .catalogue-section,.page-products .catalogue-section:first-of-type { padding:43px 6% 55px; }
   .page-products .catalogue-section-heading { grid-template-columns:1fr; gap:11px; margin-bottom:22px; }

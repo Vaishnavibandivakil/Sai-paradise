@@ -99,9 +99,10 @@ def render_expanded_detail(name, family, family_slug, details, related_html, nex
     )
 product_count = sum(len(group['families']) for group in product_groups)
 models_by_slug = {section['slug']: section for section in product_sections}
-family_nav_html = []
+family_group_html = []
 family_number = 0
-for group in product_groups:
+for group_index, group in enumerate(product_groups, 1):
+    family_nav_html = []
     for slug, name in group['families']:
         family_number += 1
         label = escape(name)
@@ -113,6 +114,12 @@ for group in product_groups:
             f'<a href="{family_href}" class="catalogue-family-link"><span>{family_number:02d}</span>'
             f'<strong>{label}</strong><small>{count_markup}</small></a>'
         )
+    family_group_html.append(
+        f'<div class="catalogue-family-group"><div class="catalogue-family-group-heading">'
+        f'<span>{group_index:02d} / {len(group["families"]):02d} FAMILIES</span>'
+        f'<h3>{escape(group["title"])}</h3></div>'
+        f'<div class="catalogue-family-list">{"".join(family_nav_html)}</div></div>'
+    )
 catalogue_sections = []
 model_count = 0
 model_pages = []
@@ -141,9 +148,10 @@ for index, section in enumerate(product_sections, 1):
     )
 family_navigator = (
     '<section class="catalogue-navigator" id="all-families" aria-labelledby="catalogue-nav-heading">'
-    f'<div class="catalogue-nav-intro"><span>{product_count} PRODUCT FAMILIES</span><h2 id="catalogue-nav-heading">Find a machine.</h2>'
-    f'<p>{model_count} machines are listed below. Choose a family to view its models or ask us about another range.</p></div>'
-    f'<div class="catalogue-family-grid">{"".join(family_nav_html)}</div></section>'
+    f'<div class="catalogue-nav-intro"><span>{product_count} PRODUCT FAMILIES / {model_count} MACHINES</span>'
+    f'<h2 id="catalogue-nav-heading">Browse by process.</h2>'
+    f'<p>Select a family to view its models or enquire about the range.</p></div>'
+    f'<div class="catalogue-family-grid">{"".join(family_group_html)}</div></section>'
 )
 product_catalogue = (
     family_navigator + '<div class="catalogue-main"><div class="catalogue-lead-label"><span>MACHINE LISTINGS</span>'
