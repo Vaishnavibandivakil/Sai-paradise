@@ -12,7 +12,7 @@
 .expanded-hero-image{display:flex;position:relative;align-items:center;justify-content:center;min-width:0;margin:0;padding:50px 8%;border-left:1px solid #dce1e4;background:#e8eced}
 .expanded-hero-image img{display:block;width:min(100%,600px);max-height:580px;object-fit:contain;mix-blend-mode:multiply}
 .expanded-hero-image figcaption{position:absolute;bottom:28px;left:8%;color:#7a858c;font:10px/1.3 monospace;letter-spacing:.09em}
-.expanded-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:36px 6%;background:#24323d;color:#f5f6f6}
+.expanded-metrics{display:grid;grid-template-columns:repeat(var(--metric-count,4),minmax(0,1fr));padding:36px 6%;background:#24323d;color:#f5f6f6}
 .expanded-metrics>div{display:flex;flex-direction:column;gap:11px;padding:8px 24px;border-left:1px solid #ffffff40}
 .expanded-metrics>div:first-child{padding-left:0;border-left:0}
 .expanded-metrics strong{font-size:clamp(37px,3.4vw,57px);line-height:1;font-weight:400;letter-spacing:-.06em}
@@ -26,6 +26,11 @@
 .expanded-image-pair figure{min-width:0;margin:0;background:#e9eded}
 .expanded-image-pair img{display:block;width:100%;aspect-ratio:1.3;object-fit:cover}
 .expanded-image-pair figcaption{padding:12px 15px 15px;color:#657179;font:10px/1.3 monospace;letter-spacing:.08em}
+.expanded-image-pair figure:only-child{grid-column:1/-1}
+.expanded-image-pair figure:only-child img{aspect-ratio:1.8;object-fit:contain}
+.product-profile .expanded-hero h1{font-size:clamp(48px,4.5vw,76px);overflow-wrap:break-word}
+.product-profile .expanded-metrics strong{font-size:clamp(28px,2.6vw,46px);overflow-wrap:anywhere}
+.expanded-spec-unavailable{max-width:590px;margin:0;padding:32px 0;color:#59666e;font-size:19px;line-height:1.55}
 .expanded-features{padding-top:100px;background:#f3f5f5}
 .expanded-features ol{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:0;padding:0;list-style:none}
 .expanded-features li{display:flex;flex-direction:column;justify-content:space-between;min-height:170px;padding:22px;border:1px solid #d9e0e3;border-radius:11px;background:#fff}
@@ -52,3 +57,4 @@
 @media(max-width:950px){.expanded-hero{grid-template-columns:1fr}.expanded-hero-copy{min-height:560px;padding:75px 6% 100px}.expanded-hero-foot{left:6%;right:6%}.expanded-hero-image{min-height:450px;border-left:0;border-top:1px solid #dce1e4}.expanded-hero-image img{max-height:400px}.expanded-overview,.expanded-features,.expanded-applications,.expanded-technical{grid-template-columns:1fr;gap:45px}.expanded-technical .expanded-section-intro,.expanded-spec-table,.expanded-source-link{grid-column:1;grid-row:auto}.expanded-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 0}.expanded-metrics>div:nth-child(3){padding-left:0;border-left:0}}
 @media(max-width:650px){.expanded-hero-copy{min-height:510px;padding:52px 6% 90px}.expanded-hero h1{margin:26px 0 20px;font-size:clamp(45px,11.3vw,64px)}.expanded-hero-copy>p{font-size:15px}.expanded-hero-actions{align-items:flex-start;flex-direction:column;gap:20px;margin-top:30px}.expanded-hero-foot{bottom:19px;font-size:8px}.expanded-hero-image{min-height:325px;padding:35px 8% 55px}.expanded-hero-image img{max-height:290px}.expanded-hero-image figcaption{bottom:15px;font-size:8px}.expanded-metrics{padding:25px 6%}.expanded-metrics>div{padding:8px 12px}.expanded-metrics strong{font-size:39px}.expanded-metrics span{font-size:8px}.expanded-metrics-note{font-size:10px}.expanded-section-intro h2{font-size:clamp(48px,10.5vw,65px)}.expanded-section-intro>p{font-size:14px}.expanded-overview,.expanded-features,.expanded-applications,.expanded-technical{padding:75px 6% 85px;gap:34px}.expanded-overview-copy>p{margin:0 0 28px;font-size:21px}.expanded-image-pair{gap:8px}.expanded-image-pair figcaption{padding:9px;font-size:7px}.expanded-features ol{gap:8px}.expanded-features li{min-height:170px;padding:15px}.expanded-features li p{font-size:14px}.expanded-applications li{padding:10px 12px;font-size:11px}.expanded-spec-table th,.expanded-spec-table td{padding:13px 5px 13px 0;font-size:12px}.expanded-cta{padding:80px 6% 90px}.expanded-cta h2{font-size:clamp(44px,10vw,58px)}}
 @media(max-width:650px){.expanded-hero-actions{align-items:stretch;gap:10px;width:min(100%,330px)}.expanded-hero-actions .detail-primary-button,.expanded-hero-actions .detail-secondary-link{width:100%}}
+@media(max-width:650px){.product-profile .expanded-hero h1{font-size:clamp(40px,9.5vw,54px)}.product-profile .expanded-metrics strong{font-size:clamp(25px,7vw,34px)}.expanded-spec-unavailable{font-size:15px}}

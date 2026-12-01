@@ -1,9 +1,9 @@
 {
-  "s1.jpg":{
-    "url":"sleeve-cutting-machine-SL-100.php",
-    "feature":"Automatic measuring and cutting for a wide range of flat and round materials.",
-    "overview":"The SL-100 combines PLC controls, an HMI touchscreen and hybrid stepper motors for repeatable measuring and cutting. Its guides adjust to different materials, while the roller feed and cutting mechanism are built for continuous operation.",
-    "features":[
+  "s1.jpg": {
+    "url": "sleeve-cutting-machine-SL-100.php",
+    "feature": "Automatic measuring and cutting for a wide range of flat and round materials.",
+    "overview": "The SL-100 combines PLC controls, an HMI touchscreen and hybrid stepper motors for repeatable measuring and cutting. Its guides adjust to different materials, while the roller feed and cutting mechanism are built for continuous operation.",
+    "features": [
       "Adjustable guides for different material sizes and multiple feeds",
       "Touchscreen programming with PLC control",
       "Hybrid stepper motors and a durable roller feed",
@@ -11,73 +11,4264 @@
       "Inch mode for fine setup corrections",
       "Designed for accurate cuts and reduced waste"
     ],
-    "applications":"Processes flat and round stock, including wires, cables, tubes, sleeves, tapes, labels and screens.",
-    "materials":["PVC","Heat-shrink","Rubber","PTFE (Teflon)","Fibreglass","Ribbon cable","Nylon"],
-    "highlights":[["100 mm","max material width"],["1 m/s","max feed rate"],["0.1 mm","length increment"],["~7,000","pieces per hour* (approx.)"]],
-    "gallery":["sl-100-main.jpg","sl-100-feed.jpg","sl-100-roller.jpg"],
-    "specs":[
-      ["Control interface","HMI touchscreen"],
-      ["Maximum material width","100 mm"],
-      ["Maximum tube outer diameter","40 mm"],
-      ["Maximum cable outer diameter","6 mm"],
-      ["Maximum tube thickness","2 mm"],
-      ["Maximum feed rate","1 m/s"],
-      ["Pulling force","35 N"],
-      ["Cut length","1–9,999 mm"],
-      ["Length increment","0.1 mm"],
-      ["Length accuracy","±0.5 mm (L × 0.02%); depends on material"],
-      ["Program memory","Up to 100 programs with processing parameters"],
-      ["Noise level","< 70 dB"],
-      ["Power","170 W"],
-      ["Power supply","230–240 V, 50/60 Hz (110 V optional)"],
-      ["Dimensions (L × W × H)","300 × 300 × 450 mm"],
-      ["Net weight","25 kg"],
-      ["Approximate output","7,000 pieces/hour at 100 mm length, single-line feed; material dependent"]
+    "applications": "Processes flat and round stock, including wires, cables, tubes, sleeves, tapes, labels and screens.",
+    "materials": [
+      "PVC",
+      "Heat-shrink",
+      "Rubber",
+      "PTFE (Teflon)",
+      "Fibreglass",
+      "Ribbon cable",
+      "Nylon"
+    ],
+    "highlights": [
+      [
+        "100 mm",
+        "max material width"
+      ],
+      [
+        "1 m/s",
+        "max feed rate"
+      ],
+      [
+        "0.1 mm",
+        "length increment"
+      ],
+      [
+        "~7,000",
+        "pieces per hour* (approx.)"
+      ]
+    ],
+    "gallery": [
+      "sl-100-main.jpg",
+      "sl-100-feed.jpg",
+      "sl-100-roller.jpg"
+    ],
+    "specs": [
+      [
+        "Control interface",
+        "HMI touchscreen"
+      ],
+      [
+        "Maximum material width",
+        "100 mm"
+      ],
+      [
+        "Maximum tube outer diameter",
+        "40 mm"
+      ],
+      [
+        "Maximum cable outer diameter",
+        "6 mm"
+      ],
+      [
+        "Maximum tube thickness",
+        "2 mm"
+      ],
+      [
+        "Maximum feed rate",
+        "1 m/s"
+      ],
+      [
+        "Pulling force",
+        "35 N"
+      ],
+      [
+        "Cut length",
+        "1–9,999 mm"
+      ],
+      [
+        "Length increment",
+        "0.1 mm"
+      ],
+      [
+        "Length accuracy",
+        "±0.5 mm (L × 0.02%); depends on material"
+      ],
+      [
+        "Program memory",
+        "Up to 100 programs with processing parameters"
+      ],
+      [
+        "Noise level",
+        "< 70 dB"
+      ],
+      [
+        "Power",
+        "170 W"
+      ],
+      [
+        "Power supply",
+        "230–240 V, 50/60 Hz (110 V optional)"
+      ],
+      [
+        "Dimensions (L × W × H)",
+        "300 × 300 × 450 mm"
+      ],
+      [
+        "Net weight",
+        "25 kg"
+      ],
+      [
+        "Approximate output",
+        "7,000 pieces/hour at 100 mm length, single-line feed; material dependent"
+      ]
     ]
   },
-  "s2.jpg":{"url":"sleeve-cutting-100Hdetails.php","feature":"Touchscreen setup with guides for multiple material feeds.","specs":[["Material width","80 mm"],["Pulling force","100 N"]]},
-  "s5.jpg":{"url":"sleeve-cutting-machine-SL-300.php","feature":"Heavy duty cutting with touchscreen operation.","specs":[["Material width","280 mm"],["Tube diameter","200 mm"]]},
-  "s3.jpg":{"url":"sleeve-cutting-machine-SL-100plus.php","feature":"Touchscreen controlled cutting for varied materials.","specs":[["Material width","100 mm"],["Tube diameter","40 mm"]]},
-  "ss11.jpg":{"url":"coaxial-stripping-coax-648.php","feature":"Processes flexible coaxial and medical cables without damaging the conductor.","specs":[["Wire type","Coaxial cable"],["Min. outer diameter","0.5 mm"]]},
-  "ss12.jpg":{"url":"coaxial-stripper-coax-1890.php","feature":"Smooth stripping for flexible coaxial cable.","specs":[["Wire type","Coaxial cable"],["Min. outer diameter","0.5 mm"]]},
-  "ss1.jpg":{"url":"electric-stripper-sm-1000.php","feature":"Electric stripping with a cycle time of approximately 1.5 seconds.","specs":[["Cable diameter","0.5–6 mm"],["Max. cable size","4 sq mm"]]},
-  "ss4.jpg":{"url":"pneumatic-strip-twist-psm-1000plus.php","feature":"Foot pedal controlled stripping and twisting.","specs":[["Twisting range","0.2–2.5 sq mm"],["Max. strip length","15 mm"]]},
-  "cs1.jpg":{"url":"cut-stripping-cutstrip-999.php","feature":"Quick change guide tubes and blades simplify setup.","specs":[["Control","HMI touchscreen"],["Min. cable size","0.20 sq mm"]]},
-  "cs2.jpg":{"url":"cutting-stripping-twisting-cut-strip-999plus.php","feature":"Cuts, strips and twists two wires at the same time.","specs":[["Control","HMI touchscreen"],["Min. cable size","0.20 sq mm"]]},
-  "cs3.jpg":{"url":"cutting-stripping-cutstrip-999-4wire.php","feature":"Quick change guides and blades for four wire processing.","specs":[["Control","HMI touchscreen"],["Min. cable size","0.20 sq mm"]]},
-  "cs4.jpg":{"url":"cutting-stripping-unistrip-999.php","feature":"Quick change guides and blades for cable preparation.","specs":[["Control","HMI touchscreen"],["Min. cable size","0.50 sq mm"]]},
-  "tm-10.jpg":{"url":"cable-twister-tm-10.php","feature":"Precision bench machine for cable twisting.","specs":[["Twisting range","0.1–4.0 sq mm"],["Max. cable diameter","4 mm"]]},
-  "t1.jpg":{"url":"copper-twister-ct-10.php","feature":"Forward and reverse twisting modes.","specs":[["Twisting range","0.25–2.5 sq mm"],["Power","220 V single phase"]]},
-  "css1.jpg":{"url":"semi-automatic-crimping-rc-2000.php","feature":"Quick change lock supports side and rear feed terminals.","specs":[["Wire range","Up to 4 sq mm"],["Counter","Digital"]]},
-  "css2.jpg":{"url":"semi-automatic-crimping-hf-2000.php","feature":"Precision bench top crimping.","specs":[["Control","Membrane keypad"],["Counter","Digital"]]},
-  "css3.jpg":{"url":"semi-automatic-crimping-hf-2000plus.php","feature":"Precision crimping with touchscreen controls.","specs":[["Control","PLC and HMI"],["Counter","Digital"]]},
-  "css4.jpg":{"url":"semi-automatic-crimping-hf-5000.php","feature":"Bench top crimping for heavier terminals.","specs":[["Control","Membrane keypad"],["Max. terminal thickness","1.2 mm"]]},
-  "csc1.jpg":{"url":"cutting-stripping-crimping-crimp-center-1.php","feature":"Integrated crimp force analysis during automated processing.","specs":[["Wire range","0.30–2.0 sq mm"],["Cut length","60–9,999 mm"]]},
-  "csc2.jpg":{"url":"cutting-stripping-crimping-crimp-center-2.php","feature":"Integrated crimp force analysis during automated processing.","specs":[["Wire range","0.2–2.5 sq mm"],["Cut length","70–9,999 mm"]]},
-  "crimp-center-1s.jpg":{"url":"cutting-stripping-crimping-crimp-center-1s.php","feature":"Combines cutting, stripping, twisting and terminal crimping.","specs":[["Control","HMI touchscreen"],["Min. cable size","20 AWG"]]},
-  "csc7.jpg":{"url":"cutting-stripping-crimping-crimp-center-2s.php","feature":"Automated crimping with force analysis.","specs":[["Control","HMI touchscreen"],["Wire range","0.30–2.0 sq mm"]]},
-  "a1.jpg":{"url":"crimping-applicators-regular.php","feature":"Crimping blades can be changed quickly.","specs":[["Max. wire section","10 sq mm"],["Feed","Mechanical or pneumatic"]]},
-  "a2.jpg":{"url":"crimping-applicators-unique.php","feature":"Quick change crimping blades.","specs":[["Material thickness","Up to 0.8 mm"],["Feed","Mechanical or pneumatic"]]},
-  "a3.jpg":{"url":"crimping-applicators-piller-sets.php","feature":"Manual applicator with quick change blades.","specs":[["Terminal thickness","Up to 3 mm"],["Feed","Manual"]]},
-  "hct.jpg":{"url":"crimping-applicator-hex-crimping-tool.php","feature":"Hex crimping across a broad closed terminal range.","specs":[["Wire range","10–120 sq mm"],["Stroke","40 mm"]]},
-  "te1.jpg":{"url":"crimp-force-analyser-sp-3.php","feature":"In line sensor checks each crimp produced.","specs":[["Sensor","Piezoceramic"],["Repeatability","0.10%"]]},
-  "te2.jpg":{"url":"crimp-force-analyser-sp-3plus.php","feature":"In line sensor checks each crimp produced.","specs":[["Sensor","Piezoceramic"],["Repeatability","0.1%"]]},
-  "te5.jpg":{"url":"power-card-testing-machine-pct-999.php","feature":"PLC controlled testing with automatic result counting.","specs":[["Control","PLC controller"],["Counting","Automatic"]]},
-  "te6.jpg":{"url":"crimp-cross-section-lab-csl-256.php","feature":"Fast analysis of terminal crimp cross sections.","specs":[["Measure range","1–4 sq mm"],["Cut speed","0–3,000 rpm"]]},
-  "pp1.jpg":{"url":"crimping-load-testers-ppt-500plus.php","feature":"Crimp load testing equipment.","specs":[]},
-  "pp2.jpg":{"url":"crimping-load-testers-ppt-100.php","feature":"Automatic peak value recording during pull tests.","specs":[["Pull speed","25–100 mm/min"],["Drive","Electric"]]},
-  "pp3.jpg":{"url":"crimping-load-testers-ppt-100plus.php","feature":"Touchscreen pull testing with peak value recording.","specs":[["Pull speed","10–100 mm/min"],["Drive","Electric"]]},
-  "pp7.jpg":{"url":"crimping-load-testers-ppt-300plus.php","feature":"Crimp load testing equipment.","specs":[]},
-  "tm1.jpg":{"url":"taping-machine-ht-10.php","feature":"Efficient harness taping with push button operation.","specs":[["Control","Push button"],["Wire diameter","5–10 mm"]]},
-  "hp2.jpg":{"url":"taping-machine-ht-10plus.php","feature":"Touchscreen controlled taping for quick operation.","specs":[["Capacity","2,500 pcs/hour"],["Tape length","55–100 mm"]]},
-  "hp3.jpg":{"url":"taping-machine-ht-20.php","feature":"Harness taping with membrane keyboard control.","specs":[["Tape width","5–30 mm"],["Control","Membrane keyboard"]]},
-  "hp4.jpg":{"url":"taping-machine-ht-20plus.php","feature":"Harness taping machine.","specs":[]},
-  "ksu-150.jpg":{"url":"vim-15ton.php","feature":"Low pressure mould closing protects the mould and operator.","specs":[]},
-  "ksu-150.jpg#20 Ton (VIM 20)":{"url":"vim-20ton.php","feature":"Low pressure mould closing protects the mould and operator.","specs":[]},
-  "ksu-35ton.jpg":{"url":"vim-35ton.php","feature":"Low pressure mould closing protects the mould and operator.","specs":[]},
-  "ksu-45ton.jpg":{"url":"vim-45ton.php","feature":"Low pressure mould closing protects the mould and operator.","specs":[]},
-  "sms.jpg":{"url":"usb-soldering-machine.php","feature":"Automatic connector feeding and soldering.","specs":[["Capacity","600–800 pcs/hour"],["Grade","Automatic"]]},
-  "sms1.jpg":{"url":"type-c-connector-soldering.php","feature":"Automatic connector feeding and soldering.","specs":[["Capacity","600–800 pcs/hour"],["Grade","Automatic"]]},
-  "sms2.jpg":{"url":"micro-connector-soldering.php","feature":"Automatic connector feeding and soldering.","specs":[["Capacity","600–800 pcs/hour"],["Grade","Automatic"]]},
-  "sms3.jpg":{"url":"apple-connector-soldering.php","feature":"Automatic connector feeding and soldering.","specs":[["Capacity","600–800 pcs/hour"],["Grade","Automatic"]]}
+  "s2.jpg": {
+    "url": "sleeve-cutting-100Hdetails.php",
+    "feature": "Touchscreen setup with guides for multiple material feeds.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI ( Touch Screen)"
+      ],
+      [
+        "Maximum material width",
+        "80.0 mm"
+      ],
+      [
+        "Maximum Tube Outer Dia",
+        "40.0 mm"
+      ],
+      [
+        "Maximum Tube Thickness",
+        "2.0mm"
+      ],
+      [
+        "Maximum Feed Rate",
+        "1.0 meter per second"
+      ],
+      [
+        "Pulling force",
+        "100N"
+      ],
+      [
+        "Maximum length",
+        "1mm to 9999 mm"
+      ],
+      [
+        "Length Increment",
+        "0.1 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.5MM ( L x 0.02%) Depends on the materials"
+      ],
+      [
+        "Programme memory capacity",
+        "Upto 100 no’s with all processing parameters"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Maximum cutter temperature",
+        "400 °C"
+      ],
+      [
+        "Power",
+        "500 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "300 x 300 x 450 mm"
+      ],
+      [
+        "Net Weight",
+        "25 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "3000 nos per hour at 100 mm length and single line feed (depending on materials)"
+      ]
+    ],
+    "overview": "The set up and operation of SL-100H is managed through the use of electronic counters, the PLC based controls and touch screen (HMI) with servo motors. Material guides are easily adjusted for different applications requirements",
+    "applications": "The SL-100H is an automatic cutting and measuring machine. It will process flat and round material specially designed for hot cutting applications like nylon materials, shielded and mesh type materials, woven belt cutting and label cutting, belt cutting, fabric glass sleeve cutting, ribbon cutting, hook and loop cutting to name a few",
+    "features": [
+      "Durable and robust design for longer life",
+      "Multiple material guides for more productivity",
+      "Easy programme settings and operations",
+      "Fast and hassle-free transport system",
+      "All electric operations",
+      "Low power consumption",
+      "Less wastage",
+      "High accuracy"
+    ],
+    "application_tags": [],
+    "highlights": [
+      [
+        "80.0 mm",
+        "Maximum material width"
+      ],
+      [
+        "500 watts",
+        "Power"
+      ],
+      [
+        "25 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/sleeve-cutting-machine-sl-100h-1.jpg",
+      "detail/sleeve-cutting-machine-sl-100h-2.jpg",
+      "detail/sleeve-cutting-machine-sl-100h-3.jpg"
+    ],
+    "brochure": "/brochures/sleeve-cutting-machine-sl-100h.pdf"
+  },
+  "s5.jpg": {
+    "url": "sleeve-cutting-machine-SL-300.php",
+    "feature": "Heavy duty cutting with touchscreen operation.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Maximum material width",
+        "280.0 mm"
+      ],
+      [
+        "Maximum Tube Outer Dia",
+        "200.0 mm"
+      ],
+      [
+        "Maximum Cable Outer Dia",
+        "10.0mm"
+      ],
+      [
+        "Maximum Tube Thickness",
+        "6.0mm"
+      ],
+      [
+        "Maximum Feed Rate",
+        "1.0 meter per second"
+      ],
+      [
+        "Pulling force",
+        "300N"
+      ],
+      [
+        "Maximum length",
+        "1mm to 9999 mm"
+      ],
+      [
+        "Length Increment",
+        "0.1 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.5MM ( L x 0.02%) Depends on the materials"
+      ],
+      [
+        "Programme memory capacity",
+        "Upto 100 no’s with all processing parameters"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Power",
+        "500 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "450 x 450 x 600 mm"
+      ],
+      [
+        "Net Weight",
+        "50 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "3000 nos per hour at 100 mm length and single line feed (depending on materials)"
+      ]
+    ],
+    "overview": "The set up and operation of SL-300 is managed through the use of electronic counters, the PLC based controls and touch screen (HMI) with servo motors. Material guides are easily adjusted for different applications requirements",
+    "applications": "SL-300 is an automatic measuring and cutting machine. It will process flat and round materials including of wires, cables, tubes, sleeves, tapes, labels and screens and so on in PVC, heat – shrink, rubber, Teflon , fiber glass, flat ribbon cables, nylon materials to name a few",
+    "features": [
+      "Durable and robust design for longer life",
+      "Multiple material guides for more productivity",
+      "Easy programme settings and operations",
+      "Fast and hassle-free transport system",
+      "All electric operations",
+      "Low power consumption",
+      "Less wastage",
+      "High accuracy"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "280.0 mm",
+        "Maximum material width"
+      ],
+      [
+        "10.0mm",
+        "Maximum Cable Outer Dia"
+      ],
+      [
+        "500 watts",
+        "Power"
+      ],
+      [
+        "50 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/sleeve-cutting-machine-sl-300-1.jpg",
+      "detail/sleeve-cutting-machine-sl-300-2.jpg",
+      "detail/sleeve-cutting-machine-sl-300-3.jpg"
+    ],
+    "brochure": "/brochures/sleeve-cutting-machine-sl-300.pdf"
+  },
+  "s3.jpg": {
+    "url": "sleeve-cutting-machine-SL-100plus.php",
+    "feature": "Touchscreen controlled cutting for varied materials.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Maximum material width",
+        "100.0 mm"
+      ],
+      [
+        "Maximum Tube Outer Dia",
+        "40.0 mm"
+      ],
+      [
+        "Maximum Tube Thickness",
+        "2.0mm"
+      ],
+      [
+        "Maximum Feed Rate",
+        "2.0 meter per second"
+      ],
+      [
+        "Pulling force",
+        "100N"
+      ],
+      [
+        "Maximum length",
+        "1mm to 9999 mm"
+      ],
+      [
+        "Length Increment",
+        "0.1 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.5MM ( L x 0.02%) Depends on the materials"
+      ],
+      [
+        "Program memory capacity",
+        "Upto 100 no’s with all processing parameters"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Power",
+        "500 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "300 x 300 x 450 mm"
+      ],
+      [
+        "Net Weight",
+        "26 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "10000 nos per hour at 100 mm length and single line feed (depending on materials)"
+      ]
+    ],
+    "overview": "The set up and operation of SL-100 plus Servo is managed through the use of electronic counters, the PLC based controls and touch screen (HMI) with servo motors. Material guides are easily adjusted for different applications requirements",
+    "applications": "SL-100 plus Servo is an automatic measuring and cutting machine. It will process flat and round materials including of wires, cables, tubes, sleeves, tapes, labels and screens and so on in PVC, heat – shrink, rubber, Teflon , fiber glass, flat ribbon cables, nylon materials to name a few",
+    "features": [
+      "Durable and robust design for longer life",
+      "Multiple material guides for more productivity",
+      "Easy programme settings and operations",
+      "Fast and hassle-free transport system",
+      "All electric operations",
+      "Low power consumption",
+      "Less wastage",
+      "High accuracy"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "100.0 mm",
+        "Maximum material width"
+      ],
+      [
+        "500 watts",
+        "Power"
+      ],
+      [
+        "26 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/sleeve-cutting-machine-sl-100plus-1.jpg",
+      "detail/sleeve-cutting-machine-sl-100plus-2.jpg",
+      "detail/sleeve-cutting-machine-sl-100plus-3.jpg"
+    ],
+    "brochure": "/brochures/sleeve-cutting-machine-sl-100plus.pdf"
+  },
+  "ss11.jpg": {
+    "url": "coaxial-stripping-coax-648.php",
+    "feature": "Processes flexible coaxial and medical cables without damaging the conductor.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Wire Type",
+        "Coaxial Cable"
+      ],
+      [
+        "Minimum cable outer dia",
+        "0.5 mm"
+      ],
+      [
+        "Maximum cable outer dia",
+        "6.0 mm"
+      ],
+      [
+        "Stripping Layers",
+        "9 Layers Max"
+      ],
+      [
+        "Stripping length",
+        "1.0 mm to 48.0 mm"
+      ],
+      [
+        "Clamping",
+        "Motor driven with programmable clamping force"
+      ],
+      [
+        "Length Accuracy",
+        "±0.2MM ( L x 0.04%) Depends on the materials"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Air supply",
+        "4.0 – 6.0 bar Dried and filtered air"
+      ],
+      [
+        "Power",
+        "280 Watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)"
+      ],
+      [
+        "Function mode",
+        "Foot Pedal, push button"
+      ],
+      [
+        "Drive Mode",
+        "DC servo motor/ TBI ball screw"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "600 x 185 x 280 mm"
+      ],
+      [
+        "Net Weight",
+        "30 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "700 – 1200 pcs/ h (depending on operator skill)"
+      ]
+    ],
+    "overview": "The Coaxial Stripping Machine (COAX – 648) is used for stripping wire need multi layer to be stripped. This series of machines is suitable for different type of flexible coaxial cable, which is operated with HMI (Touch Screen) interface, easy to operate and understand, multi layer of stripping motor driven with programmable clamping force",
+    "applications": "Coaxial Stripping Machine (COAX – 648) is used in medical industry, charging cables, medical wires, communication, flexible coaxial wire and communication",
+    "features": [
+      "Suitable for different types of semi – flexible and flexible coaxial wire, charging cables, medical wires processing in communication and medical industry. Stripping edge smooth and no harm to the conductor",
+      "Human – computer interface, easy to operate and understand, max 9 layers of stripping",
+      "Rotation blade head, four pieces of exquisitely designed blades improved stripping stability and blades life time",
+      "Adopt servo-motor, precision ball screw and multi-point movement control system, working performance is stable and efficient",
+      "Blades are mode of imported tungsten steel and titanium alloy coating, sharp and durable",
+      "This machine can meet multi-section, stripping & twisting, automatic start in succession and other special requirements"
+    ],
+    "application_tags": [
+      "Medical cables",
+      "Communications",
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "6.0 mm",
+        "Maximum cable outer dia"
+      ],
+      [
+        "280 Watts",
+        "Power"
+      ],
+      [
+        "30 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/coaxial-stripper-coax-648-1.jpg",
+      "detail/coaxial-stripper-coax-648-2.jpg",
+      "detail/coaxial-stripper-coax-648-3.jpg"
+    ],
+    "brochure": "/brochures/coaxial-stripper-coax-648.pdf"
+  },
+  "ss12.jpg": {
+    "url": "coaxial-stripper-coax-1890.php",
+    "feature": "Smooth stripping for flexible coaxial cable.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Wire Type",
+        "Coaxial Cable"
+      ],
+      [
+        "Minimum cable outer dia",
+        "0.5 mm"
+      ],
+      [
+        "Maximum cable outer dia",
+        "18 mm"
+      ],
+      [
+        "Stripping Layers",
+        "9 Layers Max"
+      ],
+      [
+        "Stripping length",
+        "1.0 mm to 90.0 mm"
+      ],
+      [
+        "Clamping",
+        "Motor driven with programmable clamping force"
+      ],
+      [
+        "Length Accuracy",
+        "±0.2MM ( L x 0.04%) Depends on the materials"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Air supply",
+        "4.0 – 6.0 bar Dried and filtered air"
+      ],
+      [
+        "Power",
+        "600 Watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)"
+      ],
+      [
+        "Function mode",
+        "Foot Pedal, push button"
+      ],
+      [
+        "Drive Mode",
+        "DC servo motor/ TBI ball screw"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "720mm x 280mm x 350 mm"
+      ],
+      [
+        "Net Weight",
+        "40 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "700 – 1200 pcs/ h (depending on operator skill)"
+      ]
+    ],
+    "overview": "The Coaxial Stripping Machine (COAX – 1890) is used for stripping wire need multi layer to be stripped. This series of machines is suitable for different type of flexible coaxial cable, which is operated with HMI (Touch Screen) interface, easy to operate and understand, multi layer of stripping motor driven with programmable clamping force",
+    "applications": "Coaxial Stripping Machine (COAX – 1890) is used in medical industry, charging cables, medical wires, communication, flexible coaxial wire and communication",
+    "features": [
+      "Suitable for different types of semi – flexible and flexible coaxial wire, charging cables, medical wires processing in communication and medical industry. Stripping edge smooth and no harm to the conductor",
+      "Human – computer interface, easy to operate and understand, max 9 layers of stripping",
+      "Rotation blade head, four pieces of exquisitely designed blades improved stripping stability and blades life time",
+      "Adopt servo-motor, precision ball screw and multi-point movement control system, working performance is stable and efficient",
+      "Blades are mode of imported tungsten steel and titanium alloy coating, sharp and durable",
+      "This machine can meet multi-section, stripping & twisting, automatic start in succession and other special requirements"
+    ],
+    "application_tags": [
+      "Medical cables",
+      "Communications",
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "18 mm",
+        "Maximum cable outer dia"
+      ],
+      [
+        "600 Watts",
+        "Power"
+      ],
+      [
+        "40 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/coaxial-stripper-coax-1890-1.jpg",
+      "detail/coaxial-stripper-coax-1890-2.jpg"
+    ],
+    "brochure": "/brochures/coaxial-stripper-coax-1890.pdf"
+  },
+  "ss1.jpg": {
+    "url": "electric-stripper-sm-1000.php",
+    "feature": "Electric stripping with a cycle time of approximately 1.5 seconds.",
+    "specs": [
+      [
+        "Maximum Cable Outer Dia",
+        "6.0 mm"
+      ],
+      [
+        "Minimum Cable Outer Dia",
+        "0.5 mm"
+      ],
+      [
+        "Maximum cable size",
+        "4.0 sq mm"
+      ],
+      [
+        "Maximum length",
+        "2.0 mm to 15.0 mm"
+      ],
+      [
+        "Length Increment",
+        "0.1 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.1MM ( L x 0.02%) Depends on the materials"
+      ],
+      [
+        "Programme memory capacity",
+        "Upto 100 no’s with all processing parameters"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Power",
+        "200 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "300 x 400 x 150 mm"
+      ],
+      [
+        "Net Weight",
+        "15 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "2500 nos per hour (Depending on materials & Operator)"
+      ]
+    ],
+    "overview": "The SM – 1000 is an electrical wire and cable stripping machine and the perfect solution for stripping discrete wires and small multi conductor cables upto 4.0mm outer dia. This portable compact machine strips lengths upto 15mm",
+    "applications": "Wire harness industry, home appliances industries, House wiring",
+    "features": [
+      "Extremely short cycle times (approx 1.5 sec)",
+      "No blade changeover is necessary",
+      "Strips very short cables",
+      "Simple machine operations",
+      "Robust and reliable design and manufacturing",
+      "Stripping lengths – partial strip",
+      "Stripping length – full strip",
+      "Stripping diameter"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Home appliances"
+    ],
+    "highlights": [
+      [
+        "6.0 mm",
+        "Maximum Cable Outer Dia"
+      ],
+      [
+        "4.0 sq mm",
+        "Maximum cable size"
+      ],
+      [
+        "200 watts",
+        "Power"
+      ],
+      [
+        "15 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/electric-stripper-sm-1000-1.jpg",
+      "detail/electric-stripper-sm-1000-2.jpg",
+      "detail/electric-stripper-sm-1000-3.jpg"
+    ],
+    "brochure": "/brochures/electric-stripper-sm-1000.pdf"
+  },
+  "ss4.jpg": {
+    "url": "pneumatic-strip-twist-psm-1000plus.php",
+    "feature": "Foot pedal controlled stripping and twisting.",
+    "specs": [
+      [
+        "Wire Type",
+        "Pvc, Solid Core, Single Stranded & Rubber wires"
+      ],
+      [
+        "Cable Size (Twisting)",
+        "0.2 sqmm - 2.5 sqmm"
+      ],
+      [
+        "Maximum Stripping length",
+        "15.0 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.2MM ( L x 0.04%) Depends on the materials"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Air supply",
+        "6 bar Dried and filtered air"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)"
+      ],
+      [
+        "Function mode",
+        "Foot Pedal"
+      ],
+      [
+        "Cylinder Stroke",
+        "20 mm"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "260 x 150 x 270 mm"
+      ],
+      [
+        "Net Weight",
+        "10.5 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "1500 to 2000 nos per hour (Depending on operator skill)"
+      ]
+    ],
+    "overview": "The Pneumatic stripping and Twisting – (PSM 1000+) is a pneumatic wire stripping and twisting machine; it is perfect solution for stripping multi conductor wires. Suitable to strip and twist thin wires such as PVC, solid core wire, single stranded wire, computer core wire and telephone wire, flat wire, etc",
+    "applications": "Pneumatic stripping and Twisting – (PSM 1000+) is an automatic stripping and twisting machine. It will process round materials including of PVC, solid core wire, single stranded wire, computer core wire and telephone wire, flat wires, etc. Very small and handy machine, easy to move",
+    "features": [
+      "Foot pedal control, accurate stripping, quick response, and high efficiency",
+      "Branded pneumatic components, with high precision stripping and long durability",
+      "The stripping length, half stripping length, cutting depth can be easily adjusted",
+      "The whole structure is exquisite in design, light weight and it is easy to move",
+      "Mainly used for stripping single core and multi core cables"
+    ],
+    "application_tags": [],
+    "highlights": [
+      [
+        "230 to 240V (50/60 Hz)",
+        "Power Supply"
+      ],
+      [
+        "10.5 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/pneumatic-strip-twist-psm-1000plus-1.jpg",
+      "detail/pneumatic-strip-twist-psm-1000plus-2.jpg"
+    ],
+    "brochure": "/brochures/pneumatic-strip-twist-psm-1000plus.pdf"
+  },
+  "cs1.jpg": {
+    "url": "cut-stripping-cutstrip-999.php",
+    "feature": "Quick change guide tubes and blades simplify setup.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Wire Type",
+        "PVC,PE,Teflon,Silicon and other plastic wires"
+      ],
+      [
+        "Minimum cable size",
+        "0.20 sqmm"
+      ],
+      [
+        "Maximum cable size",
+        "3.0 sq mm"
+      ],
+      [
+        "Lead Stripping Length",
+        "30.0 mm"
+      ],
+      [
+        "Tail Stripping Length",
+        "30.0 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.1mm ( L x 0.02%) Depends on the materials"
+      ],
+      [
+        "Programme memory capacity",
+        "Upto 100 no’s with all processing parameters"
+      ],
+      [
+        "Maximum length",
+        "1mm to 9999 mm"
+      ],
+      [
+        "Noise Level",
+        "< 50 db"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)"
+      ],
+      [
+        "Motor",
+        "600 Watts"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "420 x 340 x 280 mm"
+      ],
+      [
+        "Net Weight",
+        "30 kgs"
+      ],
+      [
+        "Wire Size",
+        "Descriptions"
+      ],
+      [
+        "0.5 to 1.0 Sq mm (2 wires)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "7000"
+      ],
+      [
+        "Both Side Stripping",
+        "5000"
+      ],
+      [
+        "1.5 to 3.0 Sq mm (1 wire)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "4500"
+      ],
+      [
+        "Both Side Stripping",
+        "3000"
+      ]
+    ],
+    "overview": "The powerful Cut-Strip-999 processes round cables upto 4 mm outer dia. And it strips both sides upto 30 mm. It has a powerful cutting and transport drives for higher production rates. It has a program memory capacity of upto 100 no's with all the processing parameters. This Cut-Strip-999 is designed in micro-processed based with hybrid stepper motors and HMI",
+    "applications": "Cut-Strip 999 is widely used in PVC, Teflon, silicon, fiber glass cables processing applications",
+    "features": [
+      "Quick change guide tubes and blades",
+      "Simple operation with HMI (Touch Screen)",
+      "User-friendly operation",
+      "Quick programming"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "3.0 sq mm",
+        "Maximum cable size"
+      ],
+      [
+        "230 to 240V (50/60 Hz)",
+        "Power Supply"
+      ],
+      [
+        "30 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/cutting-stripping-cutstrip-999-1.jpg",
+      "detail/cutting-stripping-cutstrip-999-2.jpg",
+      "detail/cutting-stripping-cutstrip-999-3.jpg"
+    ]
+  },
+  "cs2.jpg": {
+    "url": "cutting-stripping-twisting-cut-strip-999plus.php",
+    "feature": "Cuts, strips and twists two wires at the same time.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Wire Type",
+        "PVC, PE, Teflon, Silicon and other plastic wires"
+      ],
+      [
+        "Minimum Cable Size",
+        "0.20 sqmm"
+      ],
+      [
+        "Maximum Cable Size",
+        "3.0 sq mm"
+      ],
+      [
+        "Cable Size (Twisting)",
+        "0.2- 1.5 sqmm"
+      ],
+      [
+        "Lead Stripping Length",
+        "20.0 mm"
+      ],
+      [
+        "Tail Stripping Length",
+        "30.0 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.1mm ( L x 0.02%) Depends on the materials"
+      ],
+      [
+        "Noise Level",
+        "< 50 db"
+      ],
+      [
+        "Air supply",
+        "4.0-6.0 bar Dried and filtered air"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)"
+      ],
+      [
+        "Motor",
+        "800 Watts"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "420 x 340 x 280 mm"
+      ],
+      [
+        "Net Weight",
+        "35 kgs"
+      ],
+      [
+        "Wire Size",
+        "Descriptions"
+      ],
+      [
+        "0.5 to 1.0 Sq mm (2 wires)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "6400"
+      ],
+      [
+        "Both Side Stripping",
+        "6000"
+      ],
+      [
+        "1.5 to 3.0 Sq mm (1 wire)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "3000"
+      ],
+      [
+        "Both Side Stripping",
+        "2640"
+      ]
+    ],
+    "overview": "The Cut-Strip-Twist (Cut Strip – 999+) machines are computerized control, bottom operation, stable working performance, easy operation. It has design capabilities for maximum speed and flexibility, high precision & quick changeover and long term durability. Various applications are easily processed as per the clients requirements",
+    "applications": "Cut-Strip-Twist (Cut Strip-999+) is widely used in home appliances, automobile industry, and tele communication",
+    "features": [
+      "Two wires can be processed at the same time, automatically Cutting, Stripping & Twisting",
+      "High productivity",
+      "Less changeover time",
+      "Short & easy setup time",
+      "Very less and negligible maintenance"
+    ],
+    "application_tags": [
+      "Automotive",
+      "Home appliances",
+      "Communications"
+    ],
+    "highlights": [
+      [
+        "3.0 sq mm",
+        "Maximum Cable Size"
+      ],
+      [
+        "230 to 240V (50/60 Hz)",
+        "Power Supply"
+      ],
+      [
+        "35 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/cutting-stripping-twisting-cut-strip-999plus-1.jpg",
+      "detail/cutting-stripping-twisting-cut-strip-999plus-2.jpg",
+      "detail/cutting-stripping-twisting-cut-strip-999plus-3.jpg"
+    ],
+    "brochure": "/brochures/cutting-stripping-twisting-cut-strip-999plus.pdf"
+  },
+  "cs3.jpg": {
+    "url": "cutting-stripping-cutstrip-999-4wire.php",
+    "feature": "Quick change guides and blades for four wire processing.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Wire Type",
+        "PVC, Silicon wires"
+      ],
+      [
+        "Minimum cable size",
+        "0.20 sqmm"
+      ],
+      [
+        "Maximum cable size",
+        "3.0 sq mm"
+      ],
+      [
+        "Lead Stripping Length",
+        "15.0 mm"
+      ],
+      [
+        "Tail Stripping Length",
+        "25.0 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.2mm ( L x 0.04%) Depends on the materials"
+      ],
+      [
+        "Noise Level",
+        "< 50 db"
+      ],
+      [
+        "Air supply",
+        "2.0 bar max"
+      ],
+      [
+        "Programme memory capacity",
+        "Upto 100 no’s with all processing parameters"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)"
+      ],
+      [
+        "Motor",
+        "600 Watts"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "420 x 340 x 280 mm"
+      ],
+      [
+        "Net Weight",
+        "30 kgs"
+      ],
+      [
+        "Wire Size",
+        "Descriptions"
+      ],
+      [
+        "0.5 to 1.0 Sq mm (2 wires)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "14000"
+      ],
+      [
+        "Both Side Stripping",
+        "10000"
+      ],
+      [
+        "1.5 to 3.0 Sq mm (1 wire)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "4500"
+      ],
+      [
+        "Both Side Stripping",
+        "3000"
+      ]
+    ],
+    "overview": "The powerful Cut-Strip-999 (4 wires) processes multi strand cables upto 4 mm outer dia. It has a powerful cutting and transport drives for higher production rates. This machine can process 4 wires at a time, hence improves productivity. This Cut-Strip-999 (4 wires) is designed in PLC based with hybrid stepper motors and HMI (Touch Screen)",
+    "applications": "Cut strip – 999 (4 wires) is widely used in PVC, Teflon, Silicon, Fiber glass cables processing applications",
+    "features": [
+      "Quick change guide tubes and blades",
+      "Simple operation of HMI (Touch Screen)",
+      "User-friendly operation",
+      "Quick programming"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "3.0 sq mm",
+        "Maximum cable size"
+      ],
+      [
+        "230 to 240V (50/60 Hz)",
+        "Power Supply"
+      ],
+      [
+        "30 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/cutting-stripping-cutstrip-999-4wire-1.jpg"
+    ],
+    "brochure": "/brochures/cutting-stripping-cutstrip-999-4wire.pdf"
+  },
+  "cs4.jpg": {
+    "url": "cutting-stripping-unistrip-999.php",
+    "feature": "Quick change guides and blades for cable preparation.",
+    "specs": [
+      [
+        "Operating interface",
+        "HMI (Touch Screen)"
+      ],
+      [
+        "Wire Type",
+        "PVC, PE, Teflon, Silicon and other plastic wires"
+      ],
+      [
+        "Minimum Cable Size",
+        "0.50 sqmm"
+      ],
+      [
+        "Maximum Cable Size",
+        "8.0 sq mm"
+      ],
+      [
+        "Lead Stripping Length",
+        "20.0 mm"
+      ],
+      [
+        "Tail Stripping Length",
+        "50 mm"
+      ],
+      [
+        "Length Accuracy",
+        "±0.1mm ( L x 0.02%) Depends on the materials"
+      ],
+      [
+        "Noise Level",
+        "< 50 db"
+      ],
+      [
+        "Programme memory capacity",
+        "Upto 100 no’s with all processing parameters"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)"
+      ],
+      [
+        "Motor",
+        "900 Watts"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "420 x 340 x 280 mm"
+      ],
+      [
+        "Net Weight",
+        "31 kgs"
+      ],
+      [
+        "Wire Size",
+        "Descriptions"
+      ],
+      [
+        "0.5 to 1.0 Sq mm (2 wires)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "4200"
+      ],
+      [
+        "Both Side Stripping",
+        "3500"
+      ],
+      [
+        "1.5 to 3.0 Sq mm (1 wire)",
+        "Only Cutting"
+      ],
+      [
+        "One Side Stripping",
+        "3800"
+      ],
+      [
+        "Both Side Stripping",
+        "3000"
+      ]
+    ],
+    "overview": "The Power Unistrip – 999 processes cables upto 8 mm outer dia. And processes 2 core, 3 core flat and round cables with pull-off lengths upto 100mm on the right end (leading end) and 40mm on the left end (trailing end). This Unistrip – 999 has a powerful cutting and transport drives fro higher production rates. It has a program memory capacity of upto 100 no's with all the processing parameters. This Unistrip-999 is designed in PLC based with servo motors and HMI",
+    "applications": "Uni Strip – 999 is widely used in PVC, Teflon, Silicon, fiber glass single & multi core cables processing applications",
+    "features": [
+      "Quick change guide tubes and blades",
+      "Simple operation of HMI (Touch Screen)",
+      "User-friendly operation",
+      "Quick programming",
+      "Mid-strip facility available (optaional)"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "8.0 sq mm",
+        "Maximum Cable Size"
+      ],
+      [
+        "230 to 240V (50/60 Hz)",
+        "Power Supply"
+      ],
+      [
+        "31 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/cutting-stripping-unistrip-999-1.jpg",
+      "detail/cutting-stripping-unistrip-999-2.jpg",
+      "detail/cutting-stripping-unistrip-999-3.jpg"
+    ],
+    "brochure": "/brochures/cutting-stripping-unistrip-999.pdf"
+  },
+  "tm-10.jpg": {
+    "url": "cable-twister-tm-10.php",
+    "feature": "Precision bench machine for cable twisting.",
+    "specs": [
+      [
+        "Wire Type",
+        "Pvc, Solid Core, Single Stranded & Rubber wires"
+      ],
+      [
+        "Cable size (Twisting)",
+        "0.1- 4.0 sqmm"
+      ],
+      [
+        "Maximum Cable outer dia",
+        "4 mm (0.15 inch)"
+      ],
+      [
+        "Maximum Twist Length",
+        "2 Meters"
+      ],
+      [
+        "Cycle time",
+        "Approx 5 sec"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz)(optinal 110V)"
+      ],
+      [
+        "Function mode",
+        "Foot Pedal"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "200 x 200 x 250 mm"
+      ],
+      [
+        "Net Weight",
+        "10 kgs"
+      ],
+      [
+        "Drive and controller",
+        "Stepper motors with microprocess control"
+      ]
+    ],
+    "overview": "The TM-10 is a bench-top machine for twisting two or more wires. It has variable speed control, forward and reverse jog modes, touchscreen operation and interchangeable clamps for different cable types. The published technical table specifies a maximum twist length of 2 m.",
+    "applications": "Bench-top twisting of two or more wires for cable and harness assembly",
+    "features": [
+      "High Quality Precision Bench Machine",
+      "Forward & Reverse Jog Mode",
+      "Touch Screen (HMI)",
+      "User Friendly Operation"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "4 mm (0.15 inch)",
+        "Maximum Cable outer dia"
+      ],
+      [
+        "10 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "tm-10.jpg"
+    ],
+    "brochure": "/brochures/cable-twister-tm-10.pdf"
+  },
+  "t1.jpg": {
+    "url": "copper-twister-ct-10.php",
+    "feature": "Forward and reverse twisting modes.",
+    "specs": [
+      [
+        "Wire Type",
+        "Pvc, Solid Core, Single Stranded & Rubber wires"
+      ],
+      [
+        "Cable Size (Twisting)",
+        "0.25- 2.5 sqmm"
+      ],
+      [
+        "Required Power",
+        "220V Single Phase"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "200 x 200 x 200 mm"
+      ],
+      [
+        "Net Weight",
+        "7 kgs"
+      ]
+    ],
+    "overview": "CT-10 is Bench top twisting machine. It is designed to twist pre-stripped standard wires, twist strands of two or more wires and we can adjust the size as per the cables which are going to be twist",
+    "applications": "Wire harness industry, Automobile Industries & home appliances industries",
+    "features": [
+      "Forward reverse twisting option available",
+      "Quick adjustments for different cables",
+      "Wire clamping device through pneumatic air pressure",
+      "User – friendly operations",
+      "Easy to carry",
+      "Occupies less space"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances"
+    ],
+    "highlights": [
+      [
+        "220V Single Phase",
+        "Required Power"
+      ],
+      [
+        "7 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/copper-twister-ct-10-1.jpg",
+      "detail/copper-twister-ct-10-2.jpg",
+      "detail/copper-twister-ct-10-3.jpg"
+    ],
+    "brochure": "/brochures/copper-twister-ct-10.pdf"
+  },
+  "css1.jpg": {
+    "url": "semi-automatic-crimping-rc-2000.php",
+    "feature": "Quick change lock supports side and rear feed terminals.",
+    "specs": [
+      [
+        "Maximum sheet Thickness",
+        "0.5 mm (Terminal Sheet Thickness)"
+      ],
+      [
+        "Wire Size Range",
+        "Upto 12AWG (4.0 sqmm)"
+      ],
+      [
+        "Counter",
+        "Digital"
+      ],
+      [
+        "Crimping Force",
+        "20 KN (4400 Lbs)"
+      ],
+      [
+        "Power",
+        "375 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Stroke",
+        "30.0 mm Fixed or 40.0 mm Fixed"
+      ],
+      [
+        "Shut Height",
+        "135.78mm or 158mm"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Crimp Height Adjustment",
+        "± 0.25mm in incremant (approx)"
+      ],
+      [
+        "Cycle Time",
+        "≤ 1.0 Sec"
+      ],
+      [
+        "Operation Mode",
+        "Pedal"
+      ],
+      [
+        "Dimensions(L x W x H)",
+        "580 x 400 x 750 mm"
+      ],
+      [
+        "Net Weight",
+        "115 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "3500-4000 pcs per hour (depending on the operator skill)"
+      ]
+    ],
+    "overview": "The RC – 2000 is a versatile and powerful bench top roller & clutch mechanism crimping press. This bench top crimping press is designed for maximum ease of use and change over. This unit features an integrated LED lighting source built into the work area and focused on the crimp tooling for optional visibility",
+    "applications": "It is used in Wire harness industries, Automobile industries, Home appliance industries, Control panel manufacturing industries",
+    "features": [
+      "Quick change lock for easy changes between side and rear feed terminals",
+      "High Quality Precison Bench Top Crimping",
+      "Built in Light Focused on Crimping Tool",
+      "Intergrated Pneumatic Feed System(Optional)",
+      "Quick change applicator base plate",
+      "Counters for lot size",
+      "Jogging function by using simple spanner",
+      "Fine adjustment of crimping height"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "Upto 12AWG (4.0 sqmm)",
+        "Wire Size Range"
+      ],
+      [
+        "375 watts",
+        "Power"
+      ],
+      [
+        "115 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/semi-automatic-crimping-rc-2000-1.jpg",
+      "detail/semi-automatic-crimping-rc-2000-2.jpg",
+      "detail/semi-automatic-crimping-rc-2000-3.jpg"
+    ],
+    "brochure": "/brochures/semi-automatic-crimping-rc-2000.pdf"
+  },
+  "css2.jpg": {
+    "url": "semi-automatic-crimping-hf-2000.php",
+    "feature": "Precision bench top crimping.",
+    "specs": [
+      [
+        "Operating interface",
+        "Membrane Keypad"
+      ],
+      [
+        "Counter",
+        "Digital"
+      ],
+      [
+        "Maximum sheet Thickness",
+        "0.5 mm (Terminal Sheet Thickness)"
+      ],
+      [
+        "Wire Size Range",
+        "Upto 12AWG (4.0 sqmm)"
+      ],
+      [
+        "Crimping Force",
+        "20 KN (4400 Lbs)"
+      ],
+      [
+        "Power",
+        "746 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Stroke",
+        "30.0 mm Fixed or 40.0 mm Fixed"
+      ],
+      [
+        "Shut Height",
+        "135.78mm or 158mm"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Crimp Height Adjustment",
+        "± 0.25mm in incremant (approx)"
+      ],
+      [
+        "Cycle Time",
+        "≤ 1.0 Sec"
+      ],
+      [
+        "Operation Mode",
+        "Pedal"
+      ],
+      [
+        "Dimensions(L x W x H)",
+        "356 x 280 x 750 mm"
+      ],
+      [
+        "Net Weight",
+        "75 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "3500-4000 pcs per hour (depending on the operator skill)"
+      ]
+    ],
+    "overview": "The HF – 2000 is a versatile and powerful bench top roller & clutch mechanism crimping press. This bench top crimping press is designed for maximum ease of use and change over. This unit features an integrated LED lighting source built into the work area and focused on the crimp tooling for optional visibility",
+    "applications": "It is used in Wire harness industries, Automobile industries, Home appliance industries, Control panel manufacturing industries",
+    "features": [
+      "High Quality Precision Bench Top Crimping",
+      "Forward and Reverse Jog Mode",
+      "Built in Light Focused on Crimping Tooling",
+      "Easy Opening Safety Guard and Quick Release Base (Optional)",
+      "Integrated Pneumatic Feed System",
+      "Optional Crimp Force Monitor Available",
+      "Quick – change applicator base plate",
+      "Quick – change terminal guides for changing between side & rear feed terminals"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "Upto 12AWG (4.0 sqmm)",
+        "Wire Size Range"
+      ],
+      [
+        "746 watts",
+        "Power"
+      ],
+      [
+        "75 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/semi-automatic-crimping-hf-2000-1.jpg",
+      "detail/semi-automatic-crimping-hf-2000-2.jpg",
+      "detail/semi-automatic-crimping-hf-2000-3.jpg"
+    ],
+    "brochure": "/brochures/semi-automatic-crimping-hf-2000.pdf"
+  },
+  "css3.jpg": {
+    "url": "semi-automatic-crimping-hf-2000plus.php",
+    "feature": "Precision crimping with touchscreen controls.",
+    "specs": [
+      [
+        "Operating interface",
+        "PLC interface with HMI (Touch Screen)"
+      ],
+      [
+        "Counter",
+        "Digital"
+      ],
+      [
+        "Maximum sheet Thickness",
+        "0.5 mm (Terminal Sheet Thickness)"
+      ],
+      [
+        "Wire Size Range",
+        "Upto 12AWG (4.0 sqmm)"
+      ],
+      [
+        "Crimping Force",
+        "20 KN (4400 Lbs)"
+      ],
+      [
+        "Power",
+        "746 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Stroke",
+        "30.0 mm Fixed or 40.0 mm Fixed"
+      ],
+      [
+        "Shut Height",
+        "135.78mm or 158mm"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Crimp Height Adjustment",
+        "± 0.25mm in incremant (approx)"
+      ],
+      [
+        "Cycle Time",
+        "≤ 1.0 Sec"
+      ],
+      [
+        "Operation Mode",
+        "Pedal"
+      ],
+      [
+        "Dimensions(L x W x H)",
+        "356 x 280 x 750 mm"
+      ],
+      [
+        "Net Weight",
+        "75 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "3500-4000 pcs per hour (depending on the operator skill)"
+      ]
+    ],
+    "overview": "The semi automatic HF-2000 plus is a versatile and powerful bench top gear driven crimping press. Sets new standards in quality and speed. Use of all common commercial crimping tools so, individual crimps previously done manually can be processed on it with great precision in terms of safely futures. And HF-2000 plus has a safely cover equipped (optional) with a dual channel safety system (RCS) and programmable",
+    "applications": "It is used in Wire harness industries, Automobile industries, Home appliance industries, Control panel manufacturing industries",
+    "features": [
+      "High Quality Precision Bench Top Crimping",
+      "Forward and Reverse Jog Mode",
+      "Built in Light Focused on Crimping Tooling",
+      "Easy Opening Safety Guard and Quick Release Base (Optional)",
+      "Integrated Pneumatic Feed System",
+      "Optional Crimp Force Monitor Available",
+      "Quick – change applicator base plate",
+      "Quick – change terminal guides for changing between side & rear feed terminals"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "Upto 12AWG (4.0 sqmm)",
+        "Wire Size Range"
+      ],
+      [
+        "746 watts",
+        "Power"
+      ],
+      [
+        "75 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/semi-automatic-crimping-hf-2000-plus-1.jpg",
+      "detail/semi-automatic-crimping-hf-2000-plus-2.jpg",
+      "detail/semi-automatic-crimping-hf-2000-plus-3.jpg"
+    ],
+    "brochure": "/brochures/semi-automatic-crimping-hf-2000-plus.pdf"
+  },
+  "css4.jpg": {
+    "url": "semi-automatic-crimping-hf-5000.php",
+    "feature": "Bench top crimping for heavier terminals.",
+    "specs": [
+      [
+        "Operating interface",
+        "Membrane Keypad"
+      ],
+      [
+        "Counter",
+        "Digital"
+      ],
+      [
+        "Maximum sheet Thickness",
+        "1.20 mm (Terminal Sheet Thickness)"
+      ],
+      [
+        "Crimping Force",
+        "50 KN (11000 Lbs)"
+      ],
+      [
+        "Wire Size Range",
+        "Upto 5AWG (16.0 sqmm)"
+      ],
+      [
+        "Power",
+        "2.3 watts"
+      ],
+      [
+        "Power Supply",
+        "230 to 240V (50/60 Hz) (optional 110V)"
+      ],
+      [
+        "Stroke",
+        "30.0 mm Fixed or 40.0 mm Fixed"
+      ],
+      [
+        "Shut Height",
+        "135.78mm or 158mm"
+      ],
+      [
+        "Noise Level",
+        "< 70 db"
+      ],
+      [
+        "Height Adjustment",
+        "± 0.25mm in incremant (approx)"
+      ],
+      [
+        "Cycle Time",
+        "≤ 1.3 Sec"
+      ],
+      [
+        "Operation Mode",
+        "Pedal"
+      ],
+      [
+        "Dimensions(L x W x H)",
+        "500 x 410 x 1100 mm"
+      ],
+      [
+        "Net Weight",
+        "175 kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "2000-2200 nos per hour (depending on the operator skill)"
+      ]
+    ],
+    "overview": "The HF-5000 is a versatile and powerful bench top crimping press. This bench top crimping press has a remarkable design for optimal ease of use and change over. This HF-5000 machine has Unique feature having an integrated LED lighting source built into the work area, which focuses on the crimp tooling for clear optimum visibility",
+    "applications": "It is used in Wire harness industries, Automobile industries, Home appliance industries, Control panel manufacturing industries",
+    "features": [
+      "High Quality Precision Bench Top Crimping",
+      "Forward and Reverse Jog Mode",
+      "Built in Light Focused on Crimping Tooling",
+      "Easy Opening Safety Guard and Quick Release Base (Optional)",
+      "Integrated Pneumatic Feed System",
+      "Optional Crimp Force Monitor Available",
+      "Quick – change applicator base plate",
+      "Quick – change terminal guides for changing between side & rear feed terminals"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "Upto 5AWG (16.0 sqmm)",
+        "Wire Size Range"
+      ],
+      [
+        "2.3 watts",
+        "Power"
+      ],
+      [
+        "175 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/semi-automatic-crimping-hf-5000-1.jpg",
+      "detail/semi-automatic-crimping-hf-5000-2.jpg",
+      "detail/semi-automatic-crimping-hf-5000-3.jpg"
+    ],
+    "brochure": "/brochures/semi-automatic-crimping-hf-5000.pdf"
+  },
+  "csc1.jpg": {
+    "url": "cutting-stripping-crimping-crimp-center-1.php",
+    "feature": "Integrated crimp force analysis during automated processing.",
+    "specs": [
+      [
+        "Wire Range",
+        "AWG#14 – AWG#32, 0.30 sqmm – 2.0 sqmm"
+      ],
+      [
+        "Applied wire",
+        "PVC electronic wires, mini Teflon"
+      ],
+      [
+        "Cutting length",
+        "60 mm – 9999 mm"
+      ],
+      [
+        "Cutting precision",
+        "± (0.1 + 0.05 x L) mm"
+      ],
+      [
+        "Stripping length",
+        "1.0 – 9.0 mm"
+      ],
+      [
+        "Twisting length",
+        "3.0mm – 9.0 mm"
+      ],
+      [
+        "Crimping force",
+        "2.0 Ton"
+      ],
+      [
+        "Power Supply",
+        "220V 50Hz. Single phase"
+      ],
+      [
+        "Power",
+        "2.35 Kw"
+      ],
+      [
+        "Air supply",
+        "0.5 Mpa – 0.7 Mpa, 6m 3 /h (Dried Air)"
+      ],
+      [
+        "Weight",
+        "about 220 Kgs"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "600 x 700 x 1500 mm"
+      ],
+      [
+        "Output Range (approx)",
+        "4000 nos per hour at 100 mm length and single line feed (depending on materials)"
+      ]
+    ],
+    "overview": "The Cutting, Stripping and Crimping Machine – Crimp Center – 1 is a fully automatic crimping machine for one side crimping process. It has design capabilities for maximum speed and flexibility, high precision and quick changeover, and long term durability. Various applications are easily processed as per the requirements",
+    "applications": "It is used in Wire Harness Industries, Automobile industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "Integrated Crimp force analyzer",
+      "Force Sensor indicates the actual force after every stroke",
+      "Wire run out sensor",
+      "Sensor for indication of loss or pressure",
+      "Wire jam sensor",
+      "Less changeover time",
+      "Short and easy setup time",
+      "Upto 100 programs data restore to quick selection"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "60 mm – 9999 mm",
+        "Cutting length"
+      ],
+      [
+        "220V 50Hz. Single phase",
+        "Power Supply"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-center-1-1.jpg",
+      "detail/crimp-center-1-2.jpg",
+      "detail/crimp-center-1-3.jpg"
+    ],
+    "brochure": "/brochures/crimp-center-1.pdf"
+  },
+  "csc2.jpg": {
+    "url": "cutting-stripping-crimping-crimp-center-2.php",
+    "feature": "Integrated crimp force analysis during automated processing.",
+    "specs": [
+      [
+        "Wire range",
+        "0.2 – 2.5 sqmm (AWG13 – 23)"
+      ],
+      [
+        "Applied wire",
+        "PVC,PE,Teflon,Silicon and other plastic wires"
+      ],
+      [
+        "Cutting length",
+        "70 mm – 9999 mm"
+      ],
+      [
+        "Cutting precision",
+        "± (0.2% x L+1) mm"
+      ],
+      [
+        "Stripping length",
+        "2.0 – 9.0 mm"
+      ],
+      [
+        "Feeding Speed",
+        "Max 6.0 m/s"
+      ],
+      [
+        "Crimping force",
+        "2.0 Ton"
+      ],
+      [
+        "Capacity",
+        "3500 – 4000 pcs/h"
+      ],
+      [
+        "Power Supply",
+        "220V 50Hz. Single phase"
+      ],
+      [
+        "Power",
+        "2.9 Kw"
+      ],
+      [
+        "Air supply",
+        "0.5 Mpa – 0.7 Mpa, 6m 3 /h (Dried Air)"
+      ],
+      [
+        "Weight",
+        "300 Kgs"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "700 x 800 x 1500 mm"
+      ],
+      [
+        "Function",
+        "Double ends stripping, double ends crimping, single end half stripping, single end crimping"
+      ],
+      [
+        "Detecting ability",
+        "Wire knotting, wire lacking, terminal lacking"
+      ],
+      [
+        "Applicator range",
+        "Stroke 30 mm"
+      ],
+      [
+        "Output Range (approx)",
+        "3500 – 4000 no's per hour at 100 mm length and single line feed (depending on materials and operater skill)"
+      ]
+    ],
+    "overview": "The Cutting, Stripping and Crimping Machine – Crimp Center – 2 is a fully automatic crimping machine for one side crimping process. It has design capabilities for maximum speed and flexibility, high precision and quick changeover, and long term durability. Various applications are easily processed as per the requirements",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "Integrated Crimp force analyzer",
+      "Force Sensor indicates the actual force after every stroke",
+      "Wire run out sensor",
+      "Sensor for indication of loss or pressure",
+      "Wire jam sensor",
+      "Less changeover time",
+      "Short and easy setup time",
+      "Upto 100 programs data restore to quick selection"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "70 mm – 9999 mm",
+        "Cutting length"
+      ],
+      [
+        "3500 – 4000 pcs/h",
+        "Capacity"
+      ],
+      [
+        "Max 6.0 m/s",
+        "Feeding Speed"
+      ],
+      [
+        "220V 50Hz. Single phase",
+        "Power Supply"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-center-2-1.jpg",
+      "detail/crimp-center-2-2.jpg",
+      "detail/crimp-center-2-3.jpg"
+    ],
+    "brochure": "/brochures/crimp-center-2.pdf"
+  },
+  "crimp-center-1s.jpg": {
+    "url": "cutting-stripping-crimping-crimp-center-1s.php",
+    "feature": "Combines cutting, stripping, twisting and terminal crimping.",
+    "specs": [
+      [
+        "Operating interface",
+        "Touch Screen (HMI)"
+      ],
+      [
+        "Wire Type",
+        "PVC, Silicon wires etc"
+      ],
+      [
+        "Minimum cable size",
+        "20 AWG"
+      ],
+      [
+        "Maximum cable size",
+        "28 AWG"
+      ],
+      [
+        "Noise Level",
+        "< 50 db"
+      ],
+      [
+        "Air supply",
+        "4-6Kgf"
+      ],
+      [
+        "Cutting length",
+        "50mm – 9999mm"
+      ],
+      [
+        "Stripping length",
+        "1.0 mm – 10 mm"
+      ],
+      [
+        "Power Supply",
+        "220V 50Hz. Single phase"
+      ],
+      [
+        "Motor",
+        "2.35 Kw"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "700 x 800 x 1500 mm"
+      ],
+      [
+        "Net Weight",
+        "358kgs"
+      ],
+      [
+        "Output Range (approx)",
+        "3500 no's per hour (depending on the material and operator skill)"
+      ]
+    ],
+    "overview": "Crimp Center – 1S is fully automatic wire cutting, stripping & crimping wih seal machine, one end crimping with seal another side only stripping. You can also switch off the sealing function in program if you want to crimp terminal without seal. We can store settings in different program files through touch screen (HMI)",
+    "applications": "It is used in Wire harness industries, Automobile industries, Home appliance industries, Control panel manufacturing industries",
+    "features": [
+      "Set automatically wear waterproof sealing, automatic cutting line, and stripping, twisting, automatic riveting pressure in one",
+      "Touch screen (HMI) operation menu easy to understand, replace the process and materials quickly",
+      "Efficient stepper drive, high precision, speed",
+      "Easy maintenance, cost – effective, all-digital debugging"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "28 AWG",
+        "Maximum cable size"
+      ],
+      [
+        "50mm – 9999mm",
+        "Cutting length"
+      ],
+      [
+        "220V 50Hz. Single phase",
+        "Power Supply"
+      ],
+      [
+        "358kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "crimp-center-1s.jpg"
+    ],
+    "brochure": "/brochures/crimp-center-1s.pdf"
+  },
+  "csc7.jpg": {
+    "url": "cutting-stripping-crimping-crimp-center-2s.php",
+    "feature": "Automated crimping with force analysis.",
+    "specs": [
+      [
+        "Operating interface",
+        "Touch Screen (HMI)"
+      ],
+      [
+        "Wire Type",
+        "PVC, Silicon wires etc"
+      ],
+      [
+        "Wire range",
+        "0.30 sqmm - 2.0 sqmm"
+      ],
+      [
+        "Stripping length",
+        "1.0 mm to 10mm"
+      ],
+      [
+        "Cutting precision",
+        "± (0.5% + L x 0.002) mm"
+      ],
+      [
+        "Air supply",
+        "0.4 – 0.6 Mpa"
+      ],
+      [
+        "Crimping Force",
+        "2.0 Ton"
+      ],
+      [
+        "Power Supply",
+        "220V 50Hz. Single phase"
+      ],
+      [
+        "Power",
+        "3.1 Kw"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "700 x 800 x 1500 mm"
+      ],
+      [
+        "Net Weight",
+        "358kg"
+      ],
+      [
+        "Output Range (approx)",
+        "3000 – 4000 Kgs per hour (depending on the materials)"
+      ]
+    ],
+    "overview": "Crimp Center – 2S is fully automatic wire cutting, stripping & both side crimping wih seal machine. You can also switch off the sealing function in program if you want to crimp terminal without seal. We can store settings in different program files through touch screen",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "Integrated Crimp force analyzer",
+      "Force Sensor indicates the actual force after every stroke",
+      "Wire run out sensor",
+      "Sensor for indication of loss or pressure",
+      "Wire jam sensor",
+      "Less changeover time",
+      "Short and easy setup time",
+      "Upto 100 programs data restore to quick selection"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "0.30 sqmm - 2.0 sqmm",
+        "Wire range"
+      ],
+      [
+        "220V 50Hz. Single phase",
+        "Power Supply"
+      ],
+      [
+        "358kg",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-center-2s-1.jpg",
+      "detail/crimp-center-2s-2.jpg",
+      "detail/crimp-center-2s-3.jpg"
+    ],
+    "brochure": "/brochures/crimp-center-2s.pdf"
+  },
+  "a1.jpg": {
+    "url": "crimping-applicators-regular.php",
+    "feature": "Crimping blades can be changed quickly.",
+    "specs": [
+      [
+        "Wire Section",
+        "10mm 2 Maximum"
+      ],
+      [
+        "Feeding System",
+        "Mechanical / Pneumatic"
+      ],
+      [
+        "Disk Resolution",
+        "Fine Adjustment Upto 1.5 mm"
+      ],
+      [
+        "Shut Height",
+        "157.8 mm"
+      ],
+      [
+        "Blades",
+        "Set of 2 Blades & 2 Anvils"
+      ],
+      [
+        "Stroke",
+        "40 / 30mm"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "70 x 177 x 185 mm"
+      ],
+      [
+        "Net Weight",
+        "5.5 kgs"
+      ],
+      [
+        "Feet Distance",
+        "Upto 30.0 mm"
+      ],
+      [
+        "Terminal Thickness",
+        "Upto 0.8 mm"
+      ]
+    ],
+    "overview": "Our regular model mechanical and pneumatic feed applicator crimps in chain type (Reel form) terminals with wires of different cross sections. Its newly developed having great accessibility and easy adjustments; and the replacement of the spares are very much easy",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "Quick change of crimping blades",
+      "User – friendly setting",
+      "Can adjustment crimp load of conductor and insulation"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "5.5 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimping-applicator-regular-1.jpg",
+      "detail/crimping-applicator-regular-2.jpg",
+      "detail/crimping-applicator-regular-3.jpg"
+    ],
+    "brochure": "/brochures/crimping-applicator-regular.pdf"
+  },
+  "a2.jpg": {
+    "url": "crimping-applicators-unique.php",
+    "feature": "Quick change crimping blades.",
+    "specs": [
+      [
+        "Material Thickness",
+        "Upto 0.8 mm"
+      ],
+      [
+        "Feeding System",
+        "Mechanical / Pneumatic"
+      ],
+      [
+        "Dimensions",
+        "185 x 85 x 152 mm"
+      ],
+      [
+        "Increments",
+        "0.2 mm"
+      ],
+      [
+        "Maximum",
+        "1.5 mm"
+      ],
+      [
+        "Blades",
+        "Set of 2 Blades & 2 Anvils"
+      ],
+      [
+        "Cross Sections",
+        "Upto 6 mm 2 in mechanical and upto 16 mm 2 in pneumatic"
+      ],
+      [
+        "Terminal Pitch",
+        "Upto 28 mm for mechanical and upto 50mm for pneumatic"
+      ],
+      [
+        "Net Weight",
+        "7.0 kgs"
+      ],
+      [
+        "Terminal Feeding",
+        "Side feed, end feed, mid joint, individual and pneumatic"
+      ],
+      [
+        "Feeding",
+        "Mechanical / Pneumatic"
+      ]
+    ],
+    "overview": "The unique model applicator with quick change system is made for crimping transversely chain form, individual terminals on wires with cross sections of wires. This applicator is designed with an indexed rotary head for reproducible, independent crimp height adjustment of both the wire and insulation",
+    "applications": "Sai paradise unique crimping applicators are used in the series production of the cable processing industry",
+    "features": [
+      "Quick change of crimping blades",
+      "User – friendly setting",
+      "Can adjust crimp load of conductor and insulation"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "7.0 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimping-applicator-unique-1.jpg",
+      "detail/crimping-applicator-unique-2.jpg",
+      "detail/crimping-applicator-unique-3.jpg"
+    ],
+    "brochure": "/brochures/crimping-applicator-unique.pdf"
+  },
+  "a3.jpg": {
+    "url": "crimping-applicators-piller-sets.php",
+    "feature": "Manual applicator with quick change blades.",
+    "specs": [
+      [
+        "Terminal Thickness",
+        "Upto 3.0 mm"
+      ],
+      [
+        "Feeding System",
+        "Manual"
+      ],
+      [
+        "Dimensions",
+        "160 x 200 x 170 mm"
+      ],
+      [
+        "Wire Section",
+        "Maximum 95 mm 2"
+      ],
+      [
+        "Stroke",
+        "40 /50 / 60 mm"
+      ],
+      [
+        "Power Supply",
+        "230 volts (50/60 Hz)"
+      ],
+      [
+        "Terminal Pitch",
+        "Loose"
+      ],
+      [
+        "Net Weight",
+        "8.6 kgs (19 lbs)"
+      ],
+      [
+        "Net Weight",
+        "8.6 kgs (19 lbs)"
+      ],
+      [
+        "Crimping Height",
+        "136 /158 / 190 /212 mm"
+      ]
+    ],
+    "overview": "Piller set Crimping die for big loose terminals with thickness Upto 3.0 mm and wire cross-section upto 95sqmm. The terminal is loaded by means of a manually operated slide, fitted with a sensor that allows the press to cycle only when the slide has reached its stroke’s end. All the wearing parts can be replaced without removing the applicator from the press",
+    "applications": "It is used in Wire harness industries, Automobile industries, Home appliance industries, Control panel manufacturing industries",
+    "features": [
+      "Quick change of crimping blades",
+      "User – friendly setting",
+      "Can adjustment crimp load of conductor and insulation"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "230 volts (50/60 Hz)",
+        "Power Supply"
+      ],
+      [
+        "8.6 kgs (19 lbs)",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimping-applicator-piller-sets-1.jpg",
+      "detail/crimping-applicator-piller-sets-2.jpg",
+      "detail/crimping-applicator-piller-sets-3.jpg"
+    ],
+    "brochure": "/brochures/crimping-applicator-piller-sets.pdf"
+  },
+  "hct.jpg": {
+    "url": "crimping-applicator-hex-crimping-tool.php",
+    "feature": "Hex crimping across a broad closed terminal range.",
+    "specs": [
+      [
+        "Wire range",
+        "10-120 mm² (Min: Awg 10#, 240 mm² can be special ordered)"
+      ],
+      [
+        "Stroke",
+        "40 mm"
+      ],
+      [
+        "Crimping width",
+        "12.5 mm & Can be Customized As per requirement"
+      ],
+      [
+        "Weight",
+        "4.5 Kgs"
+      ],
+      [
+        "Dimension",
+        "500 x 450 x 480 mm"
+      ]
+    ],
+    "overview": "This machine is designed for crimping the tube terminal with Hex crimping. No need to change the applicator For Diffrent size of terminals and with high accuracy. It can adjust the position with the actual square wire. It works with PLC controlled machine. It doesn’t need to change crimping applicator when crimping the closed tube-shaped terminal from size 10-120 sqmm",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "It doesn’t required to change applicator when crimping is closed tube shaped terminal from size 10-120 sqmm",
+      "It can adjust the position with the actual square wire",
+      "Compact structure, space saving and low working noise"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [],
+    "gallery": [
+      "detail/hex-crimping-tool-1.jpg",
+      "detail/hex-crimping-tool-2.jpg",
+      "detail/hex-crimping-tool-3.jpg"
+    ],
+    "brochure": "/brochures/hex-crimping-tool.pdf"
+  },
+  "te1.jpg": {
+    "url": "crimp-force-analyser-sp-3.php",
+    "feature": "In line sensor checks each crimp produced.",
+    "specs": [
+      [
+        "Operating interface",
+        "Push Button"
+      ],
+      [
+        "Sensor Type",
+        "Piezoceramic"
+      ],
+      [
+        "Repeatability",
+        "0.10%"
+      ],
+      [
+        "Resolution",
+        "0-20 kn"
+      ],
+      [
+        "Operating Temperature",
+        "0-70°C"
+      ],
+      [
+        "Unit Size",
+        "85 x 103 x 35 mm"
+      ],
+      [
+        "Power",
+        "24 DC"
+      ],
+      [
+        "Evaluation Time",
+        "˂20 ms"
+      ],
+      [
+        "Communication",
+        "TCPIP, HTTP and UDP"
+      ]
+    ],
+    "overview": "The new SP-3 provides a very stable and reliable force monitoring system that can be used on all the crimping presses",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "In-line sensor enables accurate reading of each crimp produced",
+      "Clear display shows current info including stores jog set-ups and force curve",
+      "Installing the force sensor in the ram of the press reduces false fails in production and achieves a reduction in waste",
+      "The ram encoder eliminates false fails due to main functions affecting press speed",
+      "This filters out all press motor speed changes whist still allowing accurate signature analysis to take place"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "24 DC",
+        "Power"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-force-analyser-sp-3-1.jpg",
+      "detail/crimp-force-analyser-sp-3-2.jpg",
+      "detail/crimp-force-analyser-sp-3-3.jpg"
+    ],
+    "brochure": "/brochures/crimp-force-analyser-sp-3.pdf"
+  },
+  "te2.jpg": {
+    "url": "crimp-force-analyser-sp-3plus.php",
+    "feature": "In line sensor checks each crimp produced.",
+    "specs": [
+      [
+        "Operating interface",
+        "Push Button"
+      ],
+      [
+        "Sensor Type",
+        "Piezoceramic"
+      ],
+      [
+        "Repeatability",
+        "0.1%"
+      ],
+      [
+        "Resolution",
+        "10 Newtons"
+      ],
+      [
+        "Measuring Range",
+        "0-20 kn"
+      ],
+      [
+        "Operating Temperature",
+        "0-70°C"
+      ],
+      [
+        "Unit Size",
+        "85 x 103 x 35 mm"
+      ],
+      [
+        "Power",
+        "24 DC"
+      ],
+      [
+        "Evaluation Time",
+        "˂20 ms"
+      ],
+      [
+        "Communication",
+        "TCPIP, HTTP and UDP"
+      ]
+    ],
+    "overview": "Sai Paradise has extended the Crimp Force Analyzer (CFA) to collect more production data and enable communication between the operator and databases more effectively, this new enhanced unit is the SP-3+ Crimp Force Monitor",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "In-line sensor enables accurate reading of each crimp produced",
+      "Clear display shows current info including stores jog set-ups and force curve",
+      "Installing the force sensor in the ram of the press reduces false fails in production and achieves a reduction in waste",
+      "The ram encoder eliminates false fails due to main functions affecting press speed",
+      "This filters out all press motor speed changes whist still allowing accurate signature analysis to take place"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "0-20 kn",
+        "Measuring Range"
+      ],
+      [
+        "24 DC",
+        "Power"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-force-analyser-sp-3-plus-1.jpg",
+      "detail/crimp-force-analyser-sp-3-plus-2.jpg"
+    ],
+    "brochure": "/brochures/crimp-force-analyser-sp-3-plus.pdf"
+  },
+  "te5.jpg": {
+    "url": "power-card-testing-machine-pct-999.php",
+    "feature": "PLC controlled testing with automatic result counting.",
+    "specs": [
+      [
+        "Control System",
+        "PLC Controller"
+      ],
+      [
+        "Test cable spcification",
+        "Single end: 2p non-polarity, 2p polarity, 3p non-polarity, 3p polarity"
+      ],
+      [
+        "Counting",
+        "Test results will be done automatically"
+      ],
+      [
+        "Test results",
+        "OK Products : Auto printing and ejection, counting and indicator ON"
+      ],
+      [
+        "Insulation Voltage",
+        "DC 500V"
+      ],
+      [
+        "Insulation resistance",
+        "2, 7, 20, 50, 100, 200 MΩ"
+      ],
+      [
+        "Insulation time",
+        "0.1 ~ 99.9 Sec"
+      ],
+      [
+        "Inner High – Voltage",
+        "AC 0~5KV Adjustable"
+      ],
+      [
+        "Low/High Pressure time setting",
+        "0.1 ~ 99.9 Sec"
+      ],
+      [
+        "Leakage Current",
+        "0.5, 1.0, 2.0, 3.0, 5.0, 10 MA"
+      ],
+      [
+        "Outer High-Voltage",
+        "AC 0~5KV Adjustable"
+      ],
+      [
+        "Wire Sensitivity",
+        "≥ 10 pF"
+      ],
+      [
+        "Air Pressure",
+        "≤ 4Kg f/Cm²"
+      ],
+      [
+        "Working Voltage",
+        "220 VAC 50/60 Hz"
+      ],
+      [
+        "Dimension (W X D X H)",
+        "730 X 530 X 500 mm"
+      ],
+      [
+        "Net Weight",
+        "80 Kgs"
+      ]
+    ],
+    "overview": "All the test subjects will done automatically, when test over, the qualified sample will be pushed out and a “dot” will be marked on it. Workers can operate the machine with a small training, and they also have no direct effect with the product’s quality and working efficiency",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "PLC Control systems",
+      "Testing results come automatically",
+      "Easily operated to the operator",
+      "It meets the requirements of many international standards"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "80 Kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "te5.jpg"
+    ],
+    "brochure": "/brochures/power-card-testing-machine-pct-999.pdf"
+  },
+  "te6.jpg": {
+    "url": "crimp-cross-section-lab-csl-256.php",
+    "feature": "Fast analysis of terminal crimp cross sections.",
+    "specs": [
+      [
+        "Measure Range",
+        "1.0 mm² – 4.0 mm² (17 AWG – 12 AWG) (Other size can be specially ordered)"
+      ],
+      [
+        "Cutting Speed",
+        "0~3000 rpm (Speed Adjustable)"
+      ],
+      [
+        "Grinding Speed",
+        "0~3000 rpm (Speed Adjustable)"
+      ],
+      [
+        "Metallographic Abrasive Paper",
+        "1000"
+      ],
+      [
+        "Cutting Disk",
+        "150 x 0.5 mm"
+      ],
+      [
+        "Image Forming System",
+        "HD 5.0MP CCD industrial Camera USB, microscope : 0.7x~ 3.5x"
+      ],
+      [
+        "Working Distance",
+        "100mm"
+      ],
+      [
+        "Movable Distance",
+        "250mm"
+      ],
+      [
+        "Measuring Precision",
+        "0.001mm"
+      ],
+      [
+        "Voltage",
+        "220V ± 22V 50 Hz ± 1 Hz"
+      ],
+      [
+        "Power",
+        "1.0 KW"
+      ],
+      [
+        "Weight",
+        "About 30 Kg"
+      ],
+      [
+        "Dimension",
+        "457 x 329 x 300 mm"
+      ]
+    ],
+    "overview": "Crimp Cross Section Lab – (CSL-256) is used on cross section testing after terminal crimping. It has transmission technology of high precision ball screw can effectively ensure the cutting precision and grinding technology. It has rotary data collecting system, which can automatically choose the related speed for the different terminal",
+    "applications": "It is used in Wire harness industries, Automobile industries, Home appliance industries, Control panel manufacturing industries",
+    "features": [
+      "Fast analysis technology of new terminal crimping",
+      "Efficiently saving time of operation and easy maintenance",
+      "With imported ultra thin cutting disk, it overcomes the defect of deformed terminal",
+      "High measuring precision, suitable performance, strong capability of resisting disturbance",
+      "Brushless motor, low consumption, dual motor independent control, step less debugging",
+      "The processing of cutting and grinding is in the same chamber, to ensure consistency of the direction of the cutting and grinding"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "1.0 KW",
+        "Power"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-cross-section-lab-csl-256-1.jpg"
+    ],
+    "brochure": "/brochures/crimp-cross-section-lab-csl-256.pdf"
+  },
+  "pp1.jpg": {
+    "url": "crimping-load-testers-ppt-50.php",
+    "feature": "Crimp load testing equipment.",
+    "specs": [
+      [
+        "Control interface",
+        "4 membrane keys"
+      ],
+      [
+        "Drive",
+        "Manual lever"
+      ],
+      [
+        "Pull speed",
+        "Manually controlled"
+      ],
+      [
+        "Measuring range",
+        "Up to 50 kg, 10 g resolution"
+      ],
+      [
+        "Accuracy",
+        "±0.5%"
+      ],
+      [
+        "Peak display",
+        "kgf or N"
+      ],
+      [
+        "Display",
+        "2-line LCD"
+      ],
+      [
+        "Power supply",
+        "230 V AC, 50/60 Hz, 2 A"
+      ],
+      [
+        "Dimensions (L × W × H)",
+        "550 × 110 × 410 mm"
+      ],
+      [
+        "Net weight",
+        "15 kg"
+      ]
+    ],
+    "overview": "The PPT-50 measures the tensile strength of soldered and solder-free cable joints. A hand-operated lever applies the pull while the display captures the peak force; the standard adaptor has 12 terminal slots from 0.5 to 6 mm.",
+    "features": [
+      "Manual lever for controlled pull testing",
+      "Automatic peak force recording",
+      "Standard adaptor with 12 terminal slots",
+      "Digital display in kgf or N"
+    ],
+    "applications": "Quality checks for cable joints and crimped terminals in wire harness, automotive, appliance and control-panel production.",
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "230 V AC, 50/60 Hz, 2 A",
+        "Power supply"
+      ],
+      [
+        "15 kg",
+        "Net weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-load-tester-ppt-50-1.jpg",
+      "detail/crimp-load-tester-ppt-50-2.jpg",
+      "detail/crimp-load-tester-ppt-50-3.jpg"
+    ],
+    "brochure": "/brochures/crimp-load-tester-ppt-50.pdf"
+  },
+  "pp2.jpg": {
+    "url": "crimping-load-testers-ppt-100.php",
+    "feature": "Automatic peak value recording during pull tests.",
+    "specs": [
+      [
+        "Operating interface",
+        "4 Membrane Keys and Push Button"
+      ],
+      [
+        "Full Off Speed",
+        "25 / 50 / 75 / 100 mm/min (adjustable)"
+      ],
+      [
+        "Drive",
+        "Electric drive for wire pulling"
+      ],
+      [
+        "Operation Mode Peak",
+        "Peak displays the peak value in kgf or Newton"
+      ],
+      [
+        "Memory",
+        "Peak value (Peak)"
+      ],
+      [
+        "Power Supply",
+        "230 Volt AC, 50/60"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "350 x 300 x 710 mm (13.7 x 11.8 x 27.9 inches)"
+      ],
+      [
+        "Net Weight",
+        "30 kgs"
+      ],
+      [
+        "Measuring Range",
+        "Upto 100kg by resolution of 10 grams"
+      ],
+      [
+        "Cable Thickness",
+        "Upto 10 2 mm"
+      ],
+      [
+        "Accuracy",
+        "+/- 0.5%"
+      ],
+      [
+        "Temperature Range",
+        "Operation 10 – 40 0 C, Storage 0 – 60 0 C (RF upto 80%)"
+      ]
+    ],
+    "overview": "The solid instrument is designed for quality control applications in laboratories and in production facilities. This PPT-100 instrument is designed for measuring tensile strength of soldered or solder-free cable joints with end sleeves, pins; solder pins or similar wire terminal components in accordance with all standards",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing Industries",
+    "features": [
+      "Simple operation with automatic peak value record",
+      "High accuracy and reproducibility",
+      "Solid construction for high durability",
+      "Motorized pull with variable pull speed",
+      "Adapter for all prevalent terminal types"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "230 Volt AC, 50/60",
+        "Power Supply"
+      ],
+      [
+        "30 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-load-tester-ppt-100-1.jpg"
+    ],
+    "brochure": "/brochures/crimp-load-tester-ppt-100.pdf"
+  },
+  "pp3.jpg": {
+    "url": "crimping-load-testers-ppt-100plus.php",
+    "feature": "Touchscreen pull testing with peak value recording.",
+    "specs": [
+      [
+        "Operating interface",
+        "Touch Screen (HMI)"
+      ],
+      [
+        "Full Off Speed",
+        "10 to 100 mm/min (adjustable)"
+      ],
+      [
+        "Drive",
+        "Electric drive for wire pulling"
+      ],
+      [
+        "Operation Mode Peak",
+        "Peak displays the peak value in kgf or Newton"
+      ],
+      [
+        "Memory",
+        "Peak value (Peak)"
+      ],
+      [
+        "Power Supply",
+        "230 VAC (50/60 Hz)"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "350 x 300 x 710 mm (13.7 x 11.8 x 27.9 inches)"
+      ],
+      [
+        "Net Weight",
+        "30 kgs"
+      ],
+      [
+        "Measuring Range",
+        "Upto 100kg by resolution of 10 grams"
+      ],
+      [
+        "Cable Thickness",
+        "Upto 10 2 mm"
+      ],
+      [
+        "Accuracy",
+        "+/- 0.5%"
+      ],
+      [
+        "Temperature Range",
+        "Operation 10 – 40 0 C Storage 0 – 60 0 C (RF upto 80%)"
+      ]
+    ],
+    "overview": "The solid instrument is designed for quality control applications in laboratories and in production facilities. This PPT-100+ instrument is designed for measuring tensile strength of soldered or solder-free cable joints with end sleeves, pins; solder pins or similar wire terminal components in accordance with all standards",
+    "applications": "It is used in Wire Harness Industries, Automobile Industries, Home Appliance Industries, Control Panel Manufacturing industries",
+    "features": [
+      "Simple operation with automatic peak value record",
+      "High accuracy and reproducibility",
+      "Solid construction for high durability",
+      "Motorized pull with variable pull speed",
+      "Adapter for all prevalent terminal types",
+      "USB 2.0 interface"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances",
+      "Control panels"
+    ],
+    "highlights": [
+      [
+        "230 VAC (50/60 Hz)",
+        "Power Supply"
+      ],
+      [
+        "30 kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-load-tester-ppt-100plus-1.jpg",
+      "detail/crimp-load-tester-ppt-100plus-2.jpg",
+      "detail/crimp-load-tester-ppt-100plus-3.jpg"
+    ],
+    "brochure": "/brochures/crimp-load-tester-ppt-100plus.pdf"
+  },
+  "pp7.jpg": {
+    "url": "crimp-load-testers-ppt-300plus.php",
+    "feature": "Crimp load testing equipment.",
+    "specs": [
+      [
+        "Control interface",
+        "PLC with 7-inch HMI touchscreen"
+      ],
+      [
+        "Drive",
+        "Electric"
+      ],
+      [
+        "Pull speed",
+        "10–300 mm/min, variable"
+      ],
+      [
+        "Measuring range",
+        "Up to 300 kg, 10 g resolution"
+      ],
+      [
+        "Accuracy",
+        "±0.5%"
+      ],
+      [
+        "Peak display",
+        "kgf or N"
+      ],
+      [
+        "Program memory",
+        "Up to 1,000 recipes"
+      ],
+      [
+        "Power",
+        "750 W"
+      ],
+      [
+        "Power supply",
+        "220 V, 50/60 Hz"
+      ],
+      [
+        "Dimensions (L × W × H)",
+        "850 × 450 × 1,700 mm"
+      ],
+      [
+        "Net weight",
+        "250 kg"
+      ]
+    ],
+    "overview": "The PPT-300+ is a motor-driven pull tester for crimped and ultrasonic-welded wire connections. Its adjustable pull speed and touchscreen controls support repeatable force measurements across a wider range of terminals.",
+    "features": [
+      "Touchscreen setup and programming",
+      "Motor-driven pull at adjustable speed",
+      "Digital peak-force reading in kgf or N",
+      "10-position terminal holder"
+    ],
+    "applications": "Pull-force quality checks for wire harnesses, automotive assemblies, home appliances and control-panel wiring.",
+    "application_tags": [
+      "Wire harnesses",
+      "Automotive",
+      "Home appliances"
+    ],
+    "highlights": [
+      [
+        "10–300 mm/min, variable",
+        "Pull speed"
+      ],
+      [
+        "750 W",
+        "Power"
+      ],
+      [
+        "250 kg",
+        "Net weight"
+      ]
+    ],
+    "gallery": [
+      "detail/crimp-load-tester-ppt-300plus-1.jpg",
+      "detail/crimp-load-tester-ppt-300plus-2.jpg",
+      "detail/crimp-load-tester-ppt-300plus-3.jpg"
+    ]
+  },
+  "tm1.jpg": {
+    "url": "taping-machine-ht-10.php",
+    "feature": "Efficient harness taping with push button operation.",
+    "specs": [
+      [
+        "Operating interface",
+        "Push Button"
+      ],
+      [
+        "Wire Type",
+        "PVC, Silicon wires etc"
+      ],
+      [
+        "Minimum and Maximum dia",
+        "5 mm to 10.0 mm"
+      ],
+      [
+        "Max Tape width",
+        "12 mm to 50 mm"
+      ],
+      [
+        "Cycle time",
+        "1 sec"
+      ],
+      [
+        "Drive",
+        "Electric"
+      ],
+      [
+        "Power Supply",
+        "230V (50/60 Hz) Single phase"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "600 x 500 x 600 mm (23.6 x 19.6 x 23.6 inches)"
+      ],
+      [
+        "Net Weight",
+        "60 Kgs"
+      ]
+    ],
+    "overview": "Sai Paradise has released a new electric wire wrapper called HT-10 with robust design capabilities specifically for wrapping tape around wire bundles, connectors, splices and joints. The machine increases productivity anywhere that wire bundling is performed and is suitable for various applications in manufacturing and assembly, especially wire harnessing and wire processing",
+    "applications": "It is used in wire harness manufacturing industry, Electrical industry, Wire or cable manufacturing industry",
+    "features": [
+      "The operator can operate quickly and efficiently",
+      "Low noise level",
+      "Minimum maintenance",
+      "Increases productivit",
+      "User friendly"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Electrical manufacturing",
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "12 mm to 50 mm",
+        "Max Tape width"
+      ],
+      [
+        "60 Kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/harness-taping-machine-ht-10-1.jpg"
+    ],
+    "brochure": "/brochures/harness-taping-machine-ht-10.pdf"
+  },
+  "hp2.jpg": {
+    "url": "taping-machine-ht-10plus.php",
+    "feature": "Touchscreen controlled taping for quick operation.",
+    "specs": [
+      [
+        "Operating interface",
+        "PLC With HMI (Touch Screen)"
+      ],
+      [
+        "Capacity",
+        "2500 Pcs/H"
+      ],
+      [
+        "Tape Length",
+        "55 – 100 mm"
+      ],
+      [
+        "Tape Width",
+        "25 – 40 mm"
+      ],
+      [
+        "Wrapping outer diameter",
+        "< 10 mm"
+      ],
+      [
+        "Tape inner diameter",
+        "38 mm or 75 mm"
+      ],
+      [
+        "Air Supply",
+        "0.5 – 0.6 Mpa"
+      ],
+      [
+        "Power",
+        "220V/50HZ"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "600 x 500 x 600 mm (23.6 x 19.6 x 23.6 inches)"
+      ],
+      [
+        "Net Weight",
+        "43 Kgs"
+      ]
+    ],
+    "overview": "Sai Paradise has released a new electric wire wrapper called HT-10+ with robust design capabilities specifically for wrapping tape around wire bundles, connectors, splices and joints. The machine increases productivity anywhere that wire bundling is performed and is suitable for various applications in manufacturing and assembly, especially wire harnessing and wire processing",
+    "applications": "It is used in wire harness manufacturing industry, Electrical industry, Wire or cable manufacturing industry",
+    "features": [
+      "The operator can operate quickly and efficiently",
+      "Low noise level",
+      "Minimum maintenance",
+      "Increases productivity",
+      "User friendly"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Electrical manufacturing",
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "25 – 40 mm",
+        "Tape Width"
+      ],
+      [
+        "2500 Pcs/H",
+        "Capacity"
+      ],
+      [
+        "220V/50HZ",
+        "Power"
+      ],
+      [
+        "43 Kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/taping-machine-ht-10-plus-1.jpg",
+      "detail/taping-machine-ht-10-plus-2.jpg",
+      "detail/taping-machine-ht-10-plus-3.jpg"
+    ],
+    "brochure": "/brochures/taping-machine-ht-10-plus.pdf"
+  },
+  "hp3.jpg": {
+    "url": "taping-machine-ht-20.php",
+    "feature": "Harness taping with membrane keyboard control.",
+    "specs": [
+      [
+        "Operating interface",
+        "Membrane Keyboard"
+      ],
+      [
+        "Wire Type",
+        "PVC, Silicon wires etc"
+      ],
+      [
+        "Available tape width",
+        "5 - 30 mm"
+      ],
+      [
+        "Available wire diameter",
+        "25 – 80 mm"
+      ],
+      [
+        "Noise Level",
+        "< 50 db"
+      ],
+      [
+        "Speed",
+        "0-100 mm/s (Depends on Operator Skill)"
+      ],
+      [
+        "Power Supply",
+        "220V (50 Hz)"
+      ],
+      [
+        "Motor",
+        "200 W"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "300 x 350 x 425 mm"
+      ],
+      [
+        "Net Weight",
+        "20 Kgs"
+      ]
+    ],
+    "overview": "This Model is suitable for wire harness taping, working speed is adjustable, taping cycles can be set. Apply to different kinds of non – insulation tape material, such as duct tape, PVC tape, etc. Winding effect is smooth and no folding. Make sure the tape on each lap winding with a circle of overlapping ½ covered. Easy to switch between different winding modes",
+    "applications": "It is used in wire harness manufacturing industry, Electrical industry, Wire or cable manufacturing industry",
+    "features": [
+      "The operator can operate quickly and efficiently",
+      "Low noise level",
+      "Minimum maintenance",
+      "Increases productivity",
+      "User friendly"
+    ],
+    "application_tags": [
+      "Wire harnesses",
+      "Electrical manufacturing",
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "5 - 30 mm",
+        "Available tape width"
+      ],
+      [
+        "220V (50 Hz)",
+        "Power Supply"
+      ],
+      [
+        "20 Kgs",
+        "Net Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/taping-machine-ht-20-1.jpg",
+      "detail/taping-machine-ht-20-2.jpg",
+      "detail/taping-machine-ht-20-3.jpg"
+    ],
+    "brochure": "/brochures/taping-machine-ht-20.pdf"
+  },
+  "hp4.jpg": {
+    "url": "taping-machine-ht-20plus.php",
+    "feature": "Harness taping machine.",
+    "specs": [
+      [
+        "Control interface",
+        "PLC with HMI touchscreen"
+      ],
+      [
+        "Wire type",
+        "PVC and silicone"
+      ],
+      [
+        "Tape width",
+        "2–30 mm"
+      ],
+      [
+        "Wire diameter",
+        "2–30 mm"
+      ],
+      [
+        "Noise level",
+        "<50 dB"
+      ],
+      [
+        "Speed",
+        "0–600 mm/s"
+      ],
+      [
+        "Power supply",
+        "220 V, 50 Hz"
+      ],
+      [
+        "Motor",
+        "200 W"
+      ],
+      [
+        "Dimensions (L × W × H)",
+        "300 × 350 × 425 mm"
+      ],
+      [
+        "Net weight",
+        "20 kg"
+      ]
+    ],
+    "overview": "The HT-20+ is a harness taping machine with PLC touchscreen control for PVC and silicone wires. Its published technical sheet lists a 2–30 mm tape width and wire diameter, and an adjustable operating speed up to 600 mm/s.",
+    "features": [
+      "PLC control with HMI touchscreen",
+      "Adjustable speed up to 600 mm/s",
+      "Accepts 2–30 mm tape widths",
+      "Designed for PVC and silicone wire"
+    ],
+    "applications": "Wire harness taping with PVC and silicone wires. Confirm tape and cable compatibility for the required assembly.",
+    "application_tags": [
+      "Wire harnesses",
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "2–30 mm",
+        "Tape width"
+      ],
+      [
+        "0–600 mm/s",
+        "Speed"
+      ],
+      [
+        "220 V, 50 Hz",
+        "Power supply"
+      ],
+      [
+        "20 kg",
+        "Net weight"
+      ]
+    ],
+    "gallery": [
+      "detail/taping-machine-ht-20-plus-1.jpg",
+      "detail/taping-machine-ht-20-plus-2.jpg"
+    ]
+  },
+  "ksu-150.jpg": {
+    "url": "vim-15ton.php",
+    "feature": "Low pressure mould closing protects the mould and operator.",
+    "specs": [
+      [
+        "Screw Diameter",
+        "26 mm"
+      ],
+      [
+        "Injection Pressure",
+        "1018 kg/cm²"
+      ],
+      [
+        "Max. Shot Weight(PS)",
+        "57 g"
+      ],
+      [
+        "Injection throughput",
+        "43.6 cm³/s"
+      ],
+      [
+        "Injection Rate",
+        "120 mm"
+      ],
+      [
+        "Screw Speed Max",
+        "0-230"
+      ],
+      [
+        "Number of temperature Control",
+        "2"
+      ],
+      [
+        "Clamping Force",
+        "15 Tons"
+      ],
+      [
+        "Platen Size",
+        "465*280 mm"
+      ],
+      [
+        "Distance Between Tie Bere",
+        "290 mm"
+      ],
+      [
+        "Min.Mold Height",
+        "40/100 mm"
+      ],
+      [
+        "Opening Stroke",
+        "200 mm"
+      ],
+      [
+        "Max. Open daylight",
+        "240/300 mm"
+      ],
+      [
+        "Ejector Force",
+        "1.5 Tons"
+      ],
+      [
+        "Max. Hydraulic Pressure",
+        "26 kg/cm²"
+      ],
+      [
+        "Pump Output",
+        "23 1/min"
+      ],
+      [
+        "Pump Motor power",
+        "2.2/3.0HP"
+      ],
+      [
+        "Barrel Heating Power",
+        "2 kw"
+      ],
+      [
+        "Total power",
+        "4.2 kw"
+      ],
+      [
+        "Machine Weight",
+        "560 Kg"
+      ],
+      [
+        "Machine Dimensions (L X W X H)",
+        "1.3 X 0.9 X 2.3 m"
+      ]
+    ],
+    "overview": "Vertical mold clamping and injection, small foorprint and high degree precision. This machine is ideal for injection of medium and small products with inclusions",
+    "applications": "DC data cable and power plug",
+    "features": [
+      "Low Pressure Mold closing device, to protect mold and personal safety",
+      "Temperature Control, shot rate, back pressure, screw speed can be adjusted steplessly, which is suitable for all kinds of precision plastic parts",
+      "The material pipe can be raised and lowered, the cleaning head is convenient, and the mold is easier to fix"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "15 Tons",
+        "Clamping Force"
+      ],
+      [
+        "1018 kg/cm²",
+        "Injection Pressure"
+      ],
+      [
+        "26 mm",
+        "Screw Diameter"
+      ],
+      [
+        "560 Kg",
+        "Machine Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/15-ton-vim-15-1.jpg"
+    ]
+  },
+  "ksu-150.jpg#20 Ton (VIM 20)": {
+    "url": "vim-20ton.php",
+    "feature": "Low pressure mould closing protects the mould and operator.",
+    "specs": [
+      [
+        "Screw Diameter",
+        "26 mm"
+      ],
+      [
+        "Injection Pressure",
+        "1328 kg/cm²"
+      ],
+      [
+        "Max. Shot Weight(PS)",
+        "57 g"
+      ],
+      [
+        "Injection throughput",
+        "50.8 cm³/s"
+      ],
+      [
+        "Injection Rate",
+        "120 mm"
+      ],
+      [
+        "Screw Speed Max",
+        "0-230"
+      ],
+      [
+        "Nozzle Retraction",
+        "135 mm"
+      ],
+      [
+        "Number of temperature Control",
+        "2"
+      ],
+      [
+        "Clamping Force",
+        "20 Tons"
+      ],
+      [
+        "Platen Size",
+        "490 X 320 mm"
+      ],
+      [
+        "Distance Between Tie Bere",
+        "320 X 160 mm"
+      ],
+      [
+        "Min.Mold Height",
+        "60/100 mm"
+      ],
+      [
+        "Opening Stroke",
+        "200 mm"
+      ],
+      [
+        "Max. Open daylight",
+        "260/300 mm"
+      ],
+      [
+        "Ejector Force",
+        "2 Tons"
+      ],
+      [
+        "Max. Hydraulic Pressure",
+        "140 kg/cm²"
+      ],
+      [
+        "Pump Output",
+        "28 1/min"
+      ],
+      [
+        "Pump Motor power",
+        "3.0/4.0HP"
+      ],
+      [
+        "Barrel Heating Power",
+        "2 Kw"
+      ],
+      [
+        "Total power",
+        "5.3 Kw"
+      ],
+      [
+        "Machine Weight",
+        "660 kg"
+      ],
+      [
+        "Machine Dimensions(L*W*H)",
+        "1.4 X 0.9 X 2.4 m"
+      ]
+    ],
+    "overview": "Vertical mold clamping and injection, small foorprint and high degree precision. This machine is ideal for injection of medium and small products with inclusions",
+    "applications": "DC data cable and power plug",
+    "features": [
+      "Low pressure mold closing device, to protect mold and personal safety",
+      "Temperature Control, shot rate, back pressure, screw speed can be adjusted steplessly, which is suitable for all kinds of precision plastic parts",
+      "The material pipe can be raised and lowered, the cleaning head is convenient, and the mold is easier to fix"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "20 Tons",
+        "Clamping Force"
+      ],
+      [
+        "1328 kg/cm²",
+        "Injection Pressure"
+      ],
+      [
+        "26 mm",
+        "Screw Diameter"
+      ],
+      [
+        "660 kg",
+        "Machine Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/20-ton-vim-20-1.jpg"
+    ]
+  },
+  "ksu-35ton.jpg": {
+    "url": "vim-35ton.php",
+    "feature": "Low pressure mould closing protects the mould and operator.",
+    "specs": [
+      [
+        "Screw Diameter",
+        "30 mm"
+      ],
+      [
+        "Injection Pressure",
+        "1275 kg/cm²"
+      ],
+      [
+        "Max. Shot Weight(PS)",
+        "80 g"
+      ],
+      [
+        "Screw Speed Max",
+        "0-260"
+      ],
+      [
+        "Nozzle Retraction",
+        "170 mm"
+      ],
+      [
+        "Number of temperature Control",
+        "3"
+      ],
+      [
+        "Clamping Force",
+        "35 Tons"
+      ],
+      [
+        "Platen Size",
+        "550 X 380 mm"
+      ],
+      [
+        "Distance Between Tie Bere",
+        "375 X 205 mm"
+      ],
+      [
+        "Min.Mold Height",
+        "60/120 mm"
+      ],
+      [
+        "Opening Stroke",
+        "200 mm"
+      ],
+      [
+        "Max. Open daylight",
+        "260/320 mm"
+      ],
+      [
+        "Ejector Force",
+        "2 Tons"
+      ],
+      [
+        "Max. Hydraulic Pressure",
+        "140 kg/cm²"
+      ],
+      [
+        "Pump Output",
+        "33 1/min"
+      ],
+      [
+        "Pump Motor power",
+        "4.0/5.0HP"
+      ],
+      [
+        "Barrel Heating Power",
+        "2.3 Kw"
+      ],
+      [
+        "Total power",
+        "6.3 Kw"
+      ],
+      [
+        "Machine Weight",
+        "1000 kg"
+      ],
+      [
+        "Machine Dimensions(L X W X H)",
+        "1.6 X 1.0 X 2.5 m"
+      ]
+    ],
+    "overview": "Vertical mold clamping and injection, small foorprint and high degree precision. This machine is ideal for injection of medium and small products with inclusions",
+    "applications": "DC data cable and power plug",
+    "features": [
+      "Low pressure mold closing device, to protect mold and personal safety",
+      "Temperature Control, shot rate, back pressure, screw speed can be adjusted steplessly, which is suitable for all kinds of precision plastic parts",
+      "The material pipe can be raised and lowered, the cleaning head is convenient, and the mold is easier to fix"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "35 Tons",
+        "Clamping Force"
+      ],
+      [
+        "1275 kg/cm²",
+        "Injection Pressure"
+      ],
+      [
+        "30 mm",
+        "Screw Diameter"
+      ],
+      [
+        "1000 kg",
+        "Machine Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/35-ton-vim-35-1.jpg"
+    ]
+  },
+  "ksu-45ton.jpg": {
+    "url": "vim-45ton.php",
+    "feature": "Low pressure mould closing protects the mould and operator.",
+    "specs": [
+      [
+        "Screw Diameter",
+        "26/32/35 mm"
+      ],
+      [
+        "Injection Pressure",
+        "2073/1373/1145 Kg/cm 2"
+      ],
+      [
+        "Max.Shot Weight (PS)",
+        "63/94/113 g"
+      ],
+      [
+        "Injection Rate",
+        "130 mm"
+      ],
+      [
+        "Screw Speed Max",
+        "0-260"
+      ],
+      [
+        "Nozzle Retraction",
+        "200 mm"
+      ],
+      [
+        "Number of temperature Control",
+        "3/4"
+      ],
+      [
+        "Clamping Force",
+        "45 Tons"
+      ],
+      [
+        "Platen Size",
+        "620 X 430 mm"
+      ],
+      [
+        "Distance Between Tie Bere",
+        "425 X 245 mm"
+      ],
+      [
+        "Min.Mold Height",
+        "150/250 mm"
+      ],
+      [
+        "Opening Stroke",
+        "200 mm"
+      ],
+      [
+        "Max. Open daylight",
+        "350/450 mm"
+      ],
+      [
+        "Ejector Force",
+        "2 Tons"
+      ],
+      [
+        "Max. Hydraulic Pressure",
+        "140 kg/cm²"
+      ],
+      [
+        "Pump Output",
+        "41 1/min"
+      ],
+      [
+        "Pump Motor power",
+        "5.5/7.5HP"
+      ],
+      [
+        "Barrel Heating Power",
+        "2.5 Kw"
+      ],
+      [
+        "Total power",
+        "8.5 Kw"
+      ],
+      [
+        "Machine Weight",
+        "1800 kg"
+      ],
+      [
+        "Machine Dimensions(L X W X H)",
+        "1.7 X 1.2 X 3 m"
+      ]
+    ],
+    "overview": "Vertical mold clamping and injection, small foorprint and high degree precision. This machine is ideal for injection of medium and small products with inclusions",
+    "applications": "DC data cable and power plug",
+    "features": [
+      "Low pressure mold closing device, to protect mold and personal safety",
+      "Temperature Control, shot rate, back pressure, screw speed can be adjusted steplessly, which is suitable for all kinds of precision plastic parts",
+      "The material pipe can be raised and lowered, the cleaning head is convenient, and the mold is easier to fix"
+    ],
+    "application_tags": [
+      "Cable assembly"
+    ],
+    "highlights": [
+      [
+        "45 Tons",
+        "Clamping Force"
+      ],
+      [
+        "2073/1373/1145 Kg/cm 2",
+        "Injection Pressure"
+      ],
+      [
+        "26/32/35 mm",
+        "Screw Diameter"
+      ],
+      [
+        "1800 kg",
+        "Machine Weight"
+      ]
+    ],
+    "gallery": [
+      "detail/45-ton-vim-45-1.jpg"
+    ]
+  },
+  "sms.jpg": {
+    "url": "usb-soldering-machine.php",
+    "feature": "Automatic connector feeding and soldering.",
+    "specs": [
+      [
+        "Output Current (Ampere)",
+        ">500"
+      ],
+      [
+        "Capacity (products per hours)",
+        "600-800"
+      ],
+      [
+        "Automatic Grade",
+        "Automatic"
+      ],
+      [
+        "Dimension",
+        "1100x500x890 mm"
+      ],
+      [
+        "Power Supply",
+        "AC 200V (Single Phase)"
+      ],
+      [
+        "Frequency",
+        "50/60 Hz"
+      ],
+      [
+        "Power",
+        "600W"
+      ],
+      [
+        "Air Source",
+        "5-6kg/cm2"
+      ],
+      [
+        "Each Time the Number of Soldering",
+        "1 Pc"
+      ],
+      [
+        "Production",
+        "500-800 pcs/hr"
+      ]
+    ],
+    "overview": "This automatic USB connector soldering machine combines cable preparation, connector feeding, soldering and unloading in one production sequence. The station uses a vibratory feeder and pneumatic components to reduce manual handling.",
+    "applications": "USB connector and cable assembly production.",
+    "specs_note": "The published technical table is shared across this connector soldering series. Confirm the configuration for this model.",
+    "features": [
+      "There is Fiber optic control system, when the connector is full of the track, the vibration disk will automatic stop working, save energy and without Vibration Noise",
+      "Straighten cable wire",
+      "Cut the cable wire",
+      "Peel off the cable skin",
+      "Three independent equipments, More Convenient to adjust the machine, Total 8 air cylinders"
+    ],
+    "application_tags": [
+      "Cable assembly",
+      "Connectors"
+    ],
+    "highlights": [
+      [
+        "600-800",
+        "Capacity (products per hours)"
+      ],
+      [
+        "AC 200V (Single Phase)",
+        "Power Supply"
+      ]
+    ],
+    "gallery": [
+      "detail/usb-soldering-machine-1.jpg"
+    ]
+  },
+  "sms1.jpg": {
+    "url": "type-c-connector-soldering.php",
+    "feature": "Automatic connector feeding and soldering.",
+    "specs": [
+      [
+        "Output Current (Ampere)",
+        ">500"
+      ],
+      [
+        "Capacity (products per hours)",
+        "600-800"
+      ],
+      [
+        "Automatic Grade",
+        "Automatic"
+      ],
+      [
+        "Dimension",
+        "1100x500x890 mm"
+      ],
+      [
+        "Power Supply",
+        "AC 200V (Single Phase)"
+      ],
+      [
+        "Frequency",
+        "50/60 Hz"
+      ],
+      [
+        "Power",
+        "600W"
+      ],
+      [
+        "Air Source",
+        "5-6kg/cm2"
+      ],
+      [
+        "Each Time the Number of Soldering",
+        "1 Pc"
+      ],
+      [
+        "Production",
+        "500-800 pcs/hr"
+      ]
+    ],
+    "overview": "This automatic Type-C connector soldering machine combines cable preparation, connector feeding, soldering and unloading in one production sequence. The station uses a vibratory feeder and pneumatic components to reduce manual handling.",
+    "applications": "Type-C connector and cable assembly production.",
+    "specs_note": "The published technical table is shared across this connector soldering series. Confirm the configuration for this model.",
+    "features": [
+      "There is Fiber optic control system, when the connector is full of the track, the vibration disk will automatic stop working, save energy and without Vibration Noise",
+      "Straighten cable wire",
+      "Cut the cable wire",
+      "Peel off the cable skin",
+      "Three independent equipments, More Convenient to adjust the machine, Total 8 air cylinders"
+    ],
+    "application_tags": [
+      "Cable assembly",
+      "Connectors"
+    ],
+    "highlights": [
+      [
+        "600-800",
+        "Capacity (products per hours)"
+      ],
+      [
+        "AC 200V (Single Phase)",
+        "Power Supply"
+      ]
+    ],
+    "gallery": [
+      "detail/type-c-connector-soldering-machine-1.jpg"
+    ]
+  },
+  "sms2.jpg": {
+    "url": "micro-connector-soldering.php",
+    "feature": "Automatic connector feeding and soldering.",
+    "specs": [
+      [
+        "Output Current (Ampere)",
+        ">500"
+      ],
+      [
+        "Capacity (products per hours)",
+        "600-800"
+      ],
+      [
+        "Automatic Grade",
+        "Automatic"
+      ],
+      [
+        "Dimension",
+        "1100x500x890 mm"
+      ],
+      [
+        "Power Supply",
+        "AC 200V (Single Phase)"
+      ],
+      [
+        "Frequency",
+        "50/60 Hz"
+      ],
+      [
+        "Power",
+        "600W"
+      ],
+      [
+        "Air Source",
+        "5-6kg/cm2"
+      ],
+      [
+        "Each Time the Number of Soldering",
+        "1 Pc"
+      ],
+      [
+        "Production",
+        "500-800 pcs/hr"
+      ]
+    ],
+    "overview": "This automatic Micro connector soldering machine combines cable preparation, connector feeding, soldering and unloading in one production sequence. The station uses a vibratory feeder and pneumatic components to reduce manual handling.",
+    "applications": "Micro connector and cable assembly production.",
+    "specs_note": "The published technical table is shared across this connector soldering series. Confirm the configuration for this model.",
+    "features": [
+      "There is Fiber optic control system, when the connector is full of the track, the vibration disk will automatic stop working, save energy and without Vibration Noise",
+      "Straighten cable wire",
+      "Cut the cable wire",
+      "Peel off the cable skin",
+      "Three independent equipments, More Convenient to adjust the machine, Total 8 air cylinders"
+    ],
+    "application_tags": [
+      "Cable assembly",
+      "Connectors"
+    ],
+    "highlights": [
+      [
+        "600-800",
+        "Capacity (products per hours)"
+      ],
+      [
+        "AC 200V (Single Phase)",
+        "Power Supply"
+      ]
+    ],
+    "gallery": [
+      "detail/micro-connector-soldering-machine-1.jpg",
+      "detail/micro-connector-soldering-machine-2.jpg"
+    ]
+  },
+  "sms3.jpg": {
+    "url": "apple-connector-soldering.php",
+    "feature": "Automatic connector feeding and soldering.",
+    "specs": [
+      [
+        "Output Current (Ampere)",
+        ">500"
+      ],
+      [
+        "Capacity (products per hours)",
+        "600-800"
+      ],
+      [
+        "Automatic Grade",
+        "Automatic"
+      ],
+      [
+        "Dimension",
+        "1100x500x890 mm"
+      ],
+      [
+        "Power Supply",
+        "AC 200V (Single Phase)"
+      ],
+      [
+        "Frequency",
+        "50/60 Hz"
+      ],
+      [
+        "Power",
+        "600W"
+      ],
+      [
+        "Air Source",
+        "5-6kg/cm2"
+      ],
+      [
+        "Each Time the Number of Soldering",
+        "1 Pc"
+      ],
+      [
+        "Production",
+        "500-800 pcs/hr"
+      ]
+    ],
+    "overview": "This automatic Apple connector soldering machine combines cable preparation, connector feeding, soldering and unloading in one production sequence. The station uses a vibratory feeder and pneumatic components to reduce manual handling.",
+    "applications": "Apple connector and cable assembly production.",
+    "specs_note": "The published technical table is shared across this connector soldering series. Confirm the configuration for this model.",
+    "features": [
+      "There is Fiber optic control system, when the connector is full of the track, the vibration disk will automatic stop working, save energy and without Vibration Noise",
+      "Straighten cable wire",
+      "Cut the cable wire",
+      "Peel off the cable skin",
+      "Three independent equipments, More Convenient to adjust the machine, Total 8 air cylinders"
+    ],
+    "application_tags": [
+      "Cable assembly",
+      "Connectors"
+    ],
+    "highlights": [
+      [
+        "600-800",
+        "Capacity (products per hours)"
+      ],
+      [
+        "AC 200V (Single Phase)",
+        "Power Supply"
+      ]
+    ],
+    "gallery": [
+      "detail/apple-connector-soldering-machine-1.jpg",
+      "detail/apple-connector-soldering-machine-2.jpg",
+      "detail/apple-connector-soldering-machine-3.jpg"
+    ]
+  }
 }

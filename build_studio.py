@@ -97,6 +97,97 @@ def render_expanded_detail(name, family, family_slug, details, related_html, nex
         f'<a href="{next_path}">{escape(next_name)}</a></section>'
         '</div>'
     )
+def render_product_profile(name, family, family_slug, details, position, total, related_html, next_name, next_path):
+    gallery = details['gallery']
+    highlights = ''.join(
+        f'<div><strong>{escape(value)}</strong><span>{escape(label)}</span></div>'
+        for value, label in details.get('highlights', [])
+    )
+    metrics = (
+        f'<section class="expanded-metrics" style="--metric-count:{len(details["highlights"])}" '
+        f'aria-label="{escape(name, quote=True)} at a glance">{highlights}</section>'
+        if highlights else ''
+    )
+    features = ''.join(
+        f'<li><span>{index:02d}</span><p>{escape(feature)}</p></li>'
+        for index, feature in enumerate(details['features'], 1)
+    )
+    application_tags = ''.join(
+        f'<li>{escape(tag)}</li>' for tag in details.get('application_tags', [])
+    )
+    gallery_cards = ''.join(
+        f'<figure><img src="/sai-assets/products/{escape(photo, quote=True)}" '
+        f'alt="{escape(name, quote=True)} — view {index}" loading="lazy">'
+        f'<figcaption>{escape(name.upper())} / VIEW {index:02d}</figcaption></figure>'
+        for index, photo in enumerate(gallery[1:], 2)
+    )
+    gallery_html = f'<div class="expanded-image-pair">{gallery_cards}</div>' if gallery_cards else ''
+    specs = ''.join(
+        f'<tr><th scope="row">{escape(label)}</th><td>{escape(value)}</td></tr>'
+        for label, value in details['specs']
+    )
+    specification_html = (
+        f'<div class="expanded-spec-table"><table><tbody>{specs}</tbody></table></div>'
+        if specs else
+        '<div class="expanded-spec-table"><p class="expanded-spec-unavailable">'
+        'Model-specific technical specifications have not been published. '
+        'Contact Sai Paradise to confirm the configuration for your application.</p></div>'
+    )
+    brochure_html = (
+        f'<a class="expanded-source-link" href="{escape(details["brochure"], quote=True)}" '
+        f'download="{escape(model_slug(name), quote=True)}-brochure.pdf" type="application/pdf">'
+        'Download brochure</a>' if details.get('brochure') else ''
+    )
+    specs_note = details.get('specs_note') or (
+        'Confirm material-specific performance and available options with Sai Paradise.'
+        if specs else 'Ask Sai Paradise for the current model specification.'
+    )
+    feature_heading = 'Designed for the task.'
+    return (
+        '<div class="detail-page expanded-detail product-profile">'
+        f'<nav class="detail-breadcrumb" aria-label="Breadcrumb"><a href="/products/">Products</a><span>/</span>'
+        f'<a href="/products/#family-{escape(family_slug, quote=True)}">{escape(family)}</a><span>/</span>'
+        f'<span aria-current="page">{escape(name)}</span></nav>'
+        '<section class="expanded-hero" aria-labelledby="expanded-title">'
+        f'<div class="expanded-hero-copy"><span class="page-kicker">{escape(family.upper())} / MACHINE {position:02d}</span>'
+        f'<h1 id="expanded-title">{escape(name)}</h1>'
+        f'<p>{escape(details["feature"])}</p>'
+        '<div class="expanded-hero-actions">'
+        f'<a class="detail-primary-button" href="/contact/?product={quote(name)}">Discuss this machine</a>'
+        '<a class="detail-secondary-link" href="#technical-details">See technical details</a>'
+        f'</div><div class="expanded-hero-foot">SAI PARADISE MACHINE TOOLS <span>{position:02d} / {total:02d}</span></div></div>'
+        f'<figure class="expanded-hero-image"><img src="/sai-assets/products/{escape(gallery[0], quote=True)}" '
+        f'alt="{escape(name, quote=True)}" loading="eager">'
+        f'<figcaption>{escape(name.upper())} / SAI PARADISE</figcaption></figure></section>'
+        f'{metrics}'
+        '<section class="expanded-overview" aria-labelledby="expanded-overview-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">01 / OVERVIEW</span>'
+        '<h2 id="expanded-overview-title">The machine.</h2></div>'
+        f'<div class="expanded-overview-copy"><p>{escape(details["overview"])}</p>{gallery_html}</div></section>'
+        '<section class="expanded-features" aria-labelledby="expanded-features-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">02 / FEATURES</span>'
+        f'<h2 id="expanded-features-title">{feature_heading}</h2></div>'
+        f'<ol>{features}</ol></section>'
+        '<section class="expanded-applications" aria-labelledby="expanded-applications-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">03 / APPLICATIONS</span>'
+        '<h2 id="expanded-applications-title">Where it fits.</h2>'
+        f'<p>{escape(details["applications"])}</p></div>'
+        f'<ul aria-label="Applications">{application_tags}</ul></section>'
+        '<section class="expanded-technical" id="technical-details" aria-labelledby="expanded-technical-title">'
+        '<div class="expanded-section-intro"><span class="page-kicker">04 / TECHNICAL DETAILS</span>'
+        '<h2 id="expanded-technical-title">Technical specifications.</h2>'
+        f'<p>{escape(specs_note)}</p></div>'
+        f'{specification_html}{brochure_html}</section>'
+        f'<section class="expanded-cta"><span class="page-kicker">{escape(name.upper())} / ENQUIRIES</span>'
+        '<h2>Find the right setup<br>for your line.</h2>'
+        f'<a class="detail-primary-button" href="/contact/?product={quote(name)}">Enquire about this machine</a></section>'
+        f'<section class="detail-related" aria-labelledby="detail-related-title"><div><span class="page-kicker">MORE IN THIS FAMILY</span><h2 id="detail-related-title">{escape(family)}</h2></div>'
+        f'<div class="detail-related-links">{related_html}</div></section>'
+        '<section class="detail-next"><span class="page-kicker">NEXT MACHINE</span>'
+        f'<a href="{next_path}">{escape(next_name)}</a></section>'
+        '</div>'
+    )
+
 product_count = sum(len(group['families']) for group in product_groups)
 models_by_slug = {section['slug']: section for section in product_sections}
 family_group_html = []
@@ -220,8 +311,11 @@ for position, (name, image, family, family_slug, details, path) in enumerate(mod
     )
     next_name, _, _, _, _, next_path = model_pages[(position + 1) % len(model_pages)]
     if details.get('overview'):
-        detail_body = render_expanded_detail(
-            name, family, family_slug, details, related_html, next_name, next_path
+        detail_body = (
+            render_expanded_detail(name, family, family_slug, details, related_html, next_name, next_path)
+            if position == 0 else
+            render_product_profile(name, family, family_slug, details, position + 1, len(model_pages),
+                                   related_html, next_name, next_path)
         )
         output = Path('dist') / path.lstrip('/') / 'index.html'
         output.parent.mkdir(parents=True, exist_ok=True)
