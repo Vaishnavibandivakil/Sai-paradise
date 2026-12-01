@@ -10,6 +10,10 @@ The official Sai Paradise logo appears in a shared glass navigation bar and foot
 
 Run `python3 -m http.server 4173 --directory dist` and open http://localhost:4173/. The page routes are `/about/`, `/infrastructure/`, `/products/`, `/clients/`, `/sitemap/`, and `/contact/`; `/promo/` redirects to the homepage.
 
+## Vercel
+
+Import the repository root. `vercel.json` selects the Other framework preset and publishes the committed `dist/` directory, which contains `index.html` and all page assets. No build command is needed. When editing a template in `source/`, run `python3 build_studio.py` before committing so `dist/` stays current.
+
 ## Current source
 
 - `build_studio.py` assembles the homepage and client gallery, injects `source/site-nav.html` and `source/site-footer.html`, and builds the five additional pages from `source/pages/` using `source/inner-page-shell.html`.
