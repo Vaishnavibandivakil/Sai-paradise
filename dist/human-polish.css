@@ -17,3 +17,13 @@
  .hero { height:100svh!important; }
  .hero-scroll-copy { display:none!important; }
 }
+
+/* Let the process titles carry the former arrow accent. */
+.capability-row { opacity:1; }
+.capability-row .capability-summary { grid-template-columns:23% minmax(0,1fr); }
+.capability-row .capability-summary h3,
+.capability-row.active .capability-summary h3,
+.capability-row .capability-summary:hover h3 { color:var(--red); }
+@media(max-width:650px) {
+ .capability-row .capability-summary { grid-template-columns:34px minmax(0,1fr); }
+}
