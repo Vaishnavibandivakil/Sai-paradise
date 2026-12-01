@@ -193,3 +193,11 @@ html{scroll-padding-top:112px}
   .site-footer.light-section{padding:0 6% 25px}
   .site-footer.light-section .footer-main>.footer-contact{border-color:#d9dde0}
 }
+
+/* Keep the open mobile menu fully solid over page content. */
+@media(max-width:1180px){
+ .navigation nav.open{background:#171c23;backdrop-filter:none;-webkit-backdrop-filter:none}
+ .navigation.on-light nav.open{background:#f7f8f8}
+ .navigation.glass-nav:has(nav.open){background:#171c23;backdrop-filter:none;-webkit-backdrop-filter:none}
+ .navigation.glass-nav.on-light:has(nav.open){background:#f7f8f8}
+}
