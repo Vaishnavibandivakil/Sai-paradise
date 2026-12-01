@@ -200,4 +200,11 @@ html{scroll-padding-top:112px}
  .navigation.on-light nav.open{background:#f7f8f8}
  .navigation.glass-nav:has(nav.open){background:#171c23;backdrop-filter:none;-webkit-backdrop-filter:none}
  .navigation.glass-nav.on-light:has(nav.open){background:#f7f8f8}
+ .navigation nav.open{overscroll-behavior:contain}
 }
+
+/* The mobile menu is a full-screen layer; only its links can be used while open. */
+html.menu-open,body.menu-open{overflow:hidden;overscroll-behavior:none}
+.menu-backdrop{display:none}
+html.menu-open .menu-backdrop{display:block;position:fixed;inset:0;z-index:59;background:#171c23}
+html.menu-open:has(.navigation.on-light) .menu-backdrop{background:#f7f8f8}
