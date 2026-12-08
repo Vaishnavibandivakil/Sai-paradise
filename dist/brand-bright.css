@@ -25,7 +25,7 @@
 
 /* A few blue feature panels, with white text throughout. */
 .engineering-section.dark-section {
-  background: radial-gradient(ellipse at 52% 80%, var(--brand-blue-light), #213671 60%, #16285a);
+  background: var(--brand-blue);
   color: #fff;
 }
 .engineering-section .center-title em,
@@ -34,7 +34,7 @@
 .engineering-section .drawing-label,
 .engineering-section .drawing-bottom { color: #e9efff; }
 .capability-section.dark-section {
-  background: radial-gradient(ellipse at 52% 80%, var(--brand-blue-light), #213671 60%, #16285a);
+  background: var(--brand-blue);
   color: #fff;
 }
 .capability-section .capability-intro h2 em { color: #fff; }
@@ -59,7 +59,7 @@
 .page-about .metric-section .page-kicker,
 .page-about .metric-section .metric-grid span { color: #fff; }
 .journey-section.dark-section {
-  background: radial-gradient(ellipse at 52% 80%, var(--brand-blue-light), #213671 60%, #16285a);
+  background: var(--brand-blue);
   color: #fff;
 }
 .journey-heading,
