@@ -1,5 +1,5 @@
 /* The original machinery sequence stays fixed while scrolling advances its frames. */
-.hero { height:300svh!important; min-height:0; background:#111213; }
+.hero { height:500svh!important; min-height:0; background:#111213; }
 .hero-stage { position:sticky!important; top:0!important; height:100svh!important; min-height:680px!important; overflow:hidden; }
 .hero-canvas { display:block; width:100%; height:100%!important; background:#111213 url('/sai-assets/images/runway-hero-start.png') center/cover no-repeat; filter:none; }
 .original-hero-shade { position:absolute; inset:0; z-index:1; background:linear-gradient(0deg,#0b0d0e50,transparent 38%); pointer-events:none; }
@@ -9,7 +9,7 @@
 .hero-bottom .scroll-note { color:#e6e9e8; }
 .technical-grid,.feature-scan,.machine-blueprint,.contact-paths,.editorial-cross { display:none!important; }
 @media(max-width:650px) {
- .hero { height:280svh!important; }
+ .hero { height:450svh!important; }
  .hero-stage { min-height:100svh!important; }
  .hero-scroll-copy p { bottom:105px; width:87%; font-size:37px; line-height:1.06; }
 }

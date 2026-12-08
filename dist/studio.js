@@ -45,15 +45,75 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(!reduce&&'IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});$$('.reveal').forEach(e=>io.observe(e))}else $$('.reveal').forEach(e=>e.classList.add('visible'));
  // A bounded image cache makes scroll scrubbing independent of video seeking.
  const hero=$('.hero'),canvas=$('.hero-canvas'),ctx=canvas.getContext('2d',{alpha:false}),poster=new Image(),cache=new Map(),inflight=new Map();
- let motion=null,config=null,mobile=innerWidth<650,generation=0,target=0,displayed=0,frame=0,raf=0,dpr=1,width=0,height=0,lastDraw=-1;
+ let motion=null,config=null,mobile=innerWidth<650,generation=0,target=0,displayed=0,frame=0,raf=0,dpr=1,width=0,height=0,lastDraw=-1,lastTick=0;
  poster.src=innerWidth<650?'/static/frames/sai-runway/mobile/frame_0.jpg':'/static/frames/sai-runway/desktop/frame_0.jpg';poster.onload=()=>{if(lastDraw<0)draw(poster)};poster.onerror=()=>{canvas.style.backgroundImage="url('/sai-assets/images/runway-hero-start.png')"};
- function resize(){const nextMobile=innerWidth<650;if(config&&nextMobile!==mobile){mobile=nextMobile;motion=mobile?config.mobile:config.desktop;generation++;cache.clear();inflight.forEach(img=>{img.onload=null;img.onerror=null;img.src='data:,'});inflight.clear()}const r=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,1.5);const nextWidth=Math.round(r.width*dpr),nextHeight=Math.round(r.height*dpr);if(width!==nextWidth||height!==nextHeight){width=nextWidth;height=nextHeight;canvas.width=width;canvas.height=height;lastDraw=-1}render();}
+ function resize(){const nextMobile=innerWidth<650;if(config&&nextMobile!==mobile){mobile=nextMobile;motion=mobile?config.mobile:config.desktop;generation++;cache.clear();inflight.forEach(img=>{img.onload=null;img.onerror=null;img.src='data:,'});inflight.clear();poster.src=mobile?'/static/frames/sai-runway/mobile/frame_0.jpg':'/static/frames/sai-runway/desktop/frame_0.jpg'}const r=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,1.5);const nextWidth=Math.round(r.width*dpr),nextHeight=Math.round(r.height*dpr);if(width!==nextWidth||height!==nextHeight){width=nextWidth;height=nextHeight;canvas.width=width;canvas.height=height;lastDraw=-1}render();}
  function draw(img){if(!img?.naturalWidth)return;const iw=img.naturalWidth,ih=img.naturalHeight,s=Math.max(width/iw,height/ih);const w=iw*s,h=ih*s;const position=.5;const x=Math.max(width-w,Math.min(0,(width-w)*position));ctx.fillStyle='#111213';ctx.fillRect(0,0,width,height);ctx.drawImage(img,x,(height-h)*.5,w,h)}
  function imageFor(index){if(cache.has(index)){const im=cache.get(index);cache.delete(index);cache.set(index,im);return im}return null}
- function requestFrame(index,priority=false){if(!motion||index<0||index>=motion.count||cache.has(index)||inflight.has(index))return;const limit=mobile?4:7;if(inflight.size>=limit){if(!priority)return;const stale=[...inflight.keys()].sort((a,b)=>Math.abs(b-frame)-Math.abs(a-frame))[0],old=inflight.get(stale);if(old){old.onload=null;old.onerror=null;old.src='data:,';inflight.delete(stale)}}const requestGeneration=generation,img=new Image();img.decoding='async';inflight.set(index,img);img.onload=()=>{if(requestGeneration!==generation)return;inflight.delete(index);cache.set(index,img);while(cache.size>(mobile?18:24))cache.delete(cache.keys().next().value);if(index===frame){draw(img);lastDraw=index}};img.onerror=()=>inflight.delete(index);img.src=motion.template.replace('{index}',index)}
- function render(){const p=Math.max(0,Math.min(1,displayed));hero.style.setProperty('--progress',`${p*100}%`);const pulse=(v,a,b)=>Math.min(Math.max(0,Math.min(1,(v-a)/.07)),Math.max(0,Math.min(1,(b-v)/.07)));$$('.hero-scroll-copy p').forEach((el,i)=>{const start=[.08,.37,.68][i],end=[.38,.71,1.1][i],enter=Math.max(0,Math.min(1,(p-start)/.07));el.style.opacity=String(pulse(p,start,end));el.style.transform=`translate(-50%,${Math.round((1-enter)*24)}px)`});$('.hero-frame').textContent=String(Math.round(p*99)+1).padStart(2,'0')+' — 100';if(!motion||reduce){draw(poster);return}frame=Math.min(motion.count-1,Math.round(p*(motion.count-1)));if(frame!==lastDraw){const im=imageFor(frame);if(im){draw(im);lastDraw=frame}else requestFrame(frame,true)}const direction=Math.sign(target-displayed)||1,nearby=mobile?1:3;for(let i=1;i<=nearby;i++){requestFrame(frame+i*direction);requestFrame(frame-i*direction)}}
- function tick(){raf=0;displayed=mobile?target:displayed+(target-displayed)*.22;if(Math.abs(target-displayed)<.0005)displayed=target;render();if(displayed!==target)raf=requestAnimationFrame(tick)}
- function update(){$('.navigation').classList.toggle('scrolled',scrollY>innerHeight*.3);$('.navigation').classList.toggle('on-light',$$('.light-section').some(el=>{const r=el.getBoundingClientRect();return r.top<70&&r.bottom>70}));updateJourney();updateSections();const r=hero.getBoundingClientRect();target=Math.max(0,Math.min(1,-r.top/Math.max(1,hero.offsetHeight-innerHeight)));if(reduce)target=0;if(!raf)raf=requestAnimationFrame(tick)}
- fetch('/sai-assets/original-motion.json').then(r=>r.ok?r.json():null).then(m=>{if(m){config=m;motion=mobile?m.mobile:m.desktop;requestFrame(0);render()}}).catch(()=>{});
+ function requestFrame(index,priority=false){
+  if(!motion||index<0||index>=motion.count||cache.has(index)||inflight.has(index))return;
+  const limit=mobile?5:9;
+  if(inflight.size>=limit){
+   if(!priority)return;
+   const stale=[...inflight.keys()].sort((a,b)=>Math.abs(b-frame)-Math.abs(a-frame))[0];
+   if(Math.abs(stale-frame)<=2)return;
+   const old=inflight.get(stale);old.onload=null;old.onerror=null;old.src='data:,';inflight.delete(stale);
+  }
+  const requestGeneration=generation,img=new Image();
+  img.decoding='async';img.fetchPriority=priority?'high':'low';inflight.set(index,img);
+  img.onload=async()=>{
+   try{await img.decode()}catch{}
+   if(requestGeneration!==generation||inflight.get(index)!==img)return;
+   inflight.delete(index);cache.set(index,img);
+   while(cache.size>(mobile?32:48))cache.delete(cache.keys().next().value);
+   if(Math.abs(index-frame)<=2)render();else pumpFrames();
+  };
+  img.onerror=()=>{if(inflight.get(index)===img){inflight.delete(index);pumpFrames()}};
+  img.src=motion.template.replace('{index}',index);
+ }
+ function pumpFrames(){
+  if(!motion||reduce)return;
+  const end=motion.count-1,destination=Math.round(target*end),direction=destination>=frame?1:-1;
+  const wanted=[frame];
+  for(let i=1;i<=10;i++){wanted.push(frame+i*direction);if(i<=4)wanted.push(frame-i*direction)}
+  wanted.push(destination);
+  for(let i=11;i<=28;i++)wanted.push(frame+i*direction);
+  for(let i=1;i<=5;i++)wanted.push(destination-i*direction);
+  for(const index of new Set(wanted)){
+   if(inflight.size>=(mobile?5:9))break;
+   requestFrame(index);
+  }
+ }
+ function render(){
+  const p=Math.max(0,Math.min(1,displayed));hero.style.setProperty('--progress',`${p*100}%`);
+  const pulse=(v,a,b)=>Math.min(Math.max(0,Math.min(1,(v-a)/.07)),Math.max(0,Math.min(1,(b-v)/.07)));
+  $$('.hero-scroll-copy p').forEach((el,i)=>{const start=[.08,.38,.72][i],end=[.36,.69,1.1][i],enter=Math.max(0,Math.min(1,(p-start)/.07));el.style.opacity=String(pulse(p,start,end));el.style.transform=`translate(-50%,${Math.round((1-enter)*24)}px)`});
+  $('.hero-frame').textContent=String(Math.round(p*99)+1).padStart(2,'0')+' — 100';
+  if(!motion||reduce){draw(poster);return}
+  frame=Math.min(motion.count-1,Math.round(p*(motion.count-1)));
+  let drawn=frame,img=imageFor(frame);
+  if(!img){
+   requestFrame(frame,true);
+   const direction=Math.sign(target-displayed)||Math.sign(frame-lastDraw)||1;
+   for(let distance=1;distance<=(mobile?8:12)&&!img;distance++){
+    for(const candidate of [frame-distance*direction,frame+distance*direction]){
+     if(candidate<0||candidate>=motion.count)continue;
+     if(lastDraw>=0&&(direction>0?candidate<lastDraw:candidate>lastDraw))continue;
+     img=imageFor(candidate);if(img){drawn=candidate;break}
+    }
+   }
+  }
+  if(img&&drawn!==lastDraw){draw(img);lastDraw=drawn;canvas.dataset.renderedFrame=String(drawn)}
+  pumpFrames();
+ }
+ function tick(now){
+  raf=0;const elapsed=Math.min(64,now-(lastTick||now));lastTick=now;
+  displayed+=(target-displayed)*(1-Math.exp(-elapsed/(mobile?145:125)));
+  if(Math.abs(target-displayed)<.0005)displayed=target;
+  render();
+  if(displayed!==target)raf=requestAnimationFrame(tick);else lastTick=0;
+ }
+ function update(){$('.navigation').classList.toggle('scrolled',scrollY>innerHeight*.3);$('.navigation').classList.toggle('on-light',$$('.light-section').some(el=>{const r=el.getBoundingClientRect();return r.top<70&&r.bottom>70}));updateJourney();updateSections();const r=hero.getBoundingClientRect();target=Math.max(0,Math.min(1,-r.top/Math.max(1,hero.offsetHeight-innerHeight)));if(reduce)target=0;if(!raf){lastTick=0;raf=requestAnimationFrame(tick)}}
+ fetch('/sai-assets/original-motion.json').then(r=>r.ok?r.json():null).then(m=>{if(m){config=m;motion=mobile?m.mobile:m.desktop;requestFrame(0,true);render()}}).catch(()=>{});
  addEventListener('scroll',update,{passive:true});addEventListener('resize',()=>{resize();update()});resize();update();
 });
