@@ -33,6 +33,14 @@
 .engineering-section .engineering-copy p,
 .engineering-section .drawing-label,
 .engineering-section .drawing-bottom { color: #e9efff; }
+.capability-section.dark-section {
+  background: radial-gradient(ellipse at 52% 80%, var(--brand-blue-light), #213671 60%, #16285a);
+  color: #fff;
+}
+.capability-section .capability-intro h2 em { color: #fff; }
+.capability-section .capability-content p { color: #e7edff; }
+.capability-section .card-kicker,
+.capability-section .outlined-index { color: #dce5ff; }
 .page-products .catalogue-hero {
   background: radial-gradient(ellipse at 55% 80%, var(--brand-blue-light), #213671 60%, #16285a);
   color: #fff;
