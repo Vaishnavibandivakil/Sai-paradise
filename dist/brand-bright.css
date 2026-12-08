@@ -1,7 +1,8 @@
 /* Restrained colours drawn from the Sai Paradise logo. */
 :root {
-  --brand-blue: #3155a2;
-  --brand-blue-dark: #244581;
+  --logo-blue: #1e1ea2;
+  --brand-blue: #5050b6;
+  --brand-blue-dark: #3838a9;
   --brand-red: #c85b53;
   --brand-red-ink: #ae4942;
   --red: var(--brand-red);
@@ -24,7 +25,7 @@
 
 /* A few blue feature panels, with white text throughout. */
 .engineering-section.dark-section {
-  background: linear-gradient(135deg, #244583, #192f5d 70%);
+  background: linear-gradient(135deg, #5555b9, #4141a5 70%);
   color: #fff;
 }
 .engineering-section .center-title em,
@@ -33,7 +34,7 @@
 .engineering-section .drawing-label,
 .engineering-section .drawing-bottom { color: #e9efff; }
 .page-products .catalogue-hero {
-  background: linear-gradient(125deg, #3155a2, #1e3971);
+  background: linear-gradient(125deg, #5555b9, #4141a5);
   color: #fff;
 }
 .page-products .catalogue-hero h1,
@@ -43,15 +44,15 @@
 .page-products .catalogue-hero-link { color: #fff; }
 .page-products .catalogue-hero-link span { color: #ffc2bd; }
 .expanded-metrics,
-.expanded-metrics-note { background: #294a8d; color: #fff; }
+.expanded-metrics-note { background: var(--brand-blue); color: #fff; }
 .expanded-metrics strong,
 .expanded-metrics span { color: #fff; }
-.page-about .metric-section { background: #294a8d; color: #fff; }
+.page-about .metric-section { background: var(--brand-blue); color: #fff; }
 .page-about .metric-section .page-kicker,
 .page-about .metric-section .metric-grid span { color: #fff; }
 .clients-hero {
-  background: radial-gradient(ellipse 60% 80% at 80% 75%, #3d5da65c, transparent 80%),
-    linear-gradient(125deg, #192744, #294a83 70%, #1e315c);
+  background: radial-gradient(ellipse 60% 80% at 80% 75%, #aaaaf14d, transparent 80%),
+    linear-gradient(125deg, #5050b6, #4141a5 70%, #35358f);
   color: #fff;
 }
 .clients-hero h1,
