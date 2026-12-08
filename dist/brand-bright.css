@@ -1,8 +1,8 @@
-/* Restrained colours drawn from the Sai Paradise logo. */
+/* Navy-to-cobalt blue sampled from the supplied site screenshot. */
 :root {
-  --logo-blue: #1e1ea2;
-  --brand-blue: #5050b6;
-  --brand-blue-dark: #3838a9;
+  --brand-blue: #2a3e87;
+  --brand-blue-dark: #1f316a;
+  --brand-blue-light: #2d4391;
   --brand-red: #c85b53;
   --brand-red-ink: #ae4942;
   --red: var(--brand-red);
@@ -25,7 +25,7 @@
 
 /* A few blue feature panels, with white text throughout. */
 .engineering-section.dark-section {
-  background: linear-gradient(135deg, #5555b9, #4141a5 70%);
+  background: radial-gradient(ellipse at 52% 80%, var(--brand-blue-light), #213671 60%, #16285a);
   color: #fff;
 }
 .engineering-section .center-title em,
@@ -34,7 +34,7 @@
 .engineering-section .drawing-label,
 .engineering-section .drawing-bottom { color: #e9efff; }
 .page-products .catalogue-hero {
-  background: linear-gradient(125deg, #5555b9, #4141a5);
+  background: radial-gradient(ellipse at 55% 80%, var(--brand-blue-light), #213671 60%, #16285a);
   color: #fff;
 }
 .page-products .catalogue-hero h1,
@@ -50,9 +50,17 @@
 .page-about .metric-section { background: var(--brand-blue); color: #fff; }
 .page-about .metric-section .page-kicker,
 .page-about .metric-section .metric-grid span { color: #fff; }
+.journey-section.dark-section {
+  background: radial-gradient(ellipse at 52% 80%, var(--brand-blue-light), #213671 60%, #16285a);
+  color: #fff;
+}
+.journey-heading,
+.journey-number,
+.journey-slide h3 { color: #fff; }
+.journey-slide p { color: #e7edff; }
+.journey-heading > span { color: #ff9990; }
 .clients-hero {
-  background: radial-gradient(ellipse 60% 80% at 80% 75%, #aaaaf14d, transparent 80%),
-    linear-gradient(125deg, #5050b6, #4141a5 70%, #35358f);
+  background: radial-gradient(ellipse at 52% 80%, var(--brand-blue-light), #213671 60%, #16285a);
   color: #fff;
 }
 .clients-hero h1,
