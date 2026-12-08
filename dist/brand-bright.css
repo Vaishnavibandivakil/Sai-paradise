@@ -1,159 +1,78 @@
-/* Sai Paradise logo palette: electric blue, red and clean white. */
+/* Restrained colours drawn from the Sai Paradise logo. */
 :root {
-  --brand-blue: #254bd2;
-  --brand-blue-dark: #16359d;
-  --brand-navy: #10275f;
-  --brand-red: #e74b40;
-  --brand-red-ink: #c43b33;
-  --paper: #f9faff;
-  --silver: #edf1ff;
-  --line: #d8e0f2;
+  --brand-blue: #3155a2;
+  --brand-blue-dark: #244581;
+  --brand-red: #c85b53;
+  --brand-red-ink: #ae4942;
   --red: var(--brand-red);
-  --dark: var(--brand-navy);
   --inner-red: var(--brand-red-ink);
-  --action-ink: var(--brand-blue);
-  --action-hover: var(--brand-blue-dark);
-  --action-soft: #e8edff;
-  --action-soft-hover: #dce5ff;
 }
 
-/* Navigation and calls to action */
-.navigation.glass-nav,
-.navigation.glass-nav.scrolled {
-  background: #10235cde;
-  border-color: #aebfff52;
-  box-shadow: 0 18px 48px #101f5040, inset 0 1px #ffffff30;
-}
-.navigation.glass-nav.on-light,
-.navigation.glass-nav.scrolled.on-light {
-  background: #f8faffeb;
-  border-color: #a7b7e766;
-}
-.navigation nav a:after { background: var(--brand-red); }
-.navigation.on-light .nav-enquiry,
-.solid-link,
-.contact-section.light-section .contact-cta {
-  background: var(--brand-blue);
-  border-color: var(--brand-blue);
-  color: #fff;
-}
-.navigation.on-light .nav-enquiry:hover,
-.solid-link:hover,
-.contact-section.light-section .contact-cta:hover {
-  background: var(--brand-blue-dark);
-  border-color: var(--brand-blue-dark);
-}
-.detail-primary-button {
-  background: var(--brand-blue);
-  border-color: var(--brand-blue);
-  box-shadow: 0 8px 20px #254bd226;
-}
-.detail-primary-button:hover {
-  background: var(--brand-blue-dark);
-  border-color: var(--brand-blue-dark);
-  box-shadow: 0 10px 24px #254bd233;
-}
-.detail-secondary-link,
-.expanded-source-link {
-  background: #e7edff;
-  border-color: #c7d6ff;
-  color: var(--brand-blue-dark);
-}
-.detail-secondary-link:hover,
-.expanded-source-link:hover {
-  background: #dce6ff;
-  border-color: #9bb5f8;
-}
-.detail-primary-button:focus-visible,
-.detail-secondary-link:focus-visible,
-.expanded-source-link:focus-visible { outline-color: var(--brand-blue); }
-.button:focus-visible,
-a:focus-visible { outline-color: var(--brand-blue); }
-
-/* Homepage */
-.client-section.light-section,
-.machine-section.light-section,
-.feature-section.light-section {
-  background: #f9faff;
-}
-.machine-section.light-section { background: #f3f6ff; }
-.contact-section.light-section {
-  background: linear-gradient(160deg, #fff 35%, #edf2ff);
-}
+/* Small accents on white sections. */
 .light-section .center-title em,
-.contact-section.light-section .center-title em { color: var(--brand-blue); }
-.dark-section .center-title em,
-.dark-section em { color: #a9bfff; }
-.card-kicker,
+.contact-section.light-section .center-title em,
+.expanded-hero h1 em { color: var(--brand-blue); }
 .page-kicker { color: var(--brand-red-ink); }
-.machine-card { background: #fff; border: 1px solid #dce4f8; }
-.machine-card:hover { border-color: #a7baf4; box-shadow: 0 18px 42px #254bd21c; }
-.machine-image { background: #f0f4ff; }
-.engineering-section.dark-section,
-.capability-section.dark-section,
-.journey-section.dark-section {
-  background: linear-gradient(135deg, #142e78 0%, #12265d 58%, #0f1d49 100%);
-}
-.journey-section.dark-section {
-  background: radial-gradient(ellipse at 45% 65%, #2542a0, #12265d 60%, #0f1d49);
-}
-.dark-section .card-kicker,
-.dark-section .page-kicker { color: #ff968e; }
-.contact-section.light-section .contact-cta span { color: #fff; }
-
-/* Products catalogue */
-.page-products .catalogue-hero {
-  background: linear-gradient(125deg, #2347c6 0%, #173584 55%, #10265d 100%);
-}
-.page-products .catalogue-hero h1 em { color: #b9cbff; }
-.page-products .catalogue-hero .page-kicker,
-.page-products .catalogue-hero-link span { color: #ffaaa3; }
-.page-products .catalogue-navigator { background: #f0f4ff; }
 .page-products .catalogue-nav-intro>span,
 .page-products .catalogue-family-group-heading span,
-.page-products .catalogue-family-link span { color: var(--brand-red-ink); }
-.page-products .catalogue-family-link:hover,
-.page-products .catalogue-family-link:focus-visible { background: #e3eaff; }
-.page-products .catalogue-section:nth-of-type(even) { background: #f7f9ff; }
-.page-products .catalogue-model { border-color: #dce4f5; }
-.page-products .catalogue-model:hover,
-.page-products .catalogue-model:focus-visible {
-  border-color: #7693e8;
-  box-shadow: 0 14px 32px #254bd21a;
-}
-.page-products .catalogue-model-visual { background: #f5f7ff; border-color: #e0e8fb; }
+.page-products .catalogue-family-link span,
+.expanded-hero-foot span,
+.expanded-features li span { color: var(--brand-red-ink); }
 .page-products .catalogue-model-action { color: var(--brand-blue-dark); }
 .page-products .catalogue-model:hover .catalogue-model-action,
 .page-products .catalogue-model:focus-visible .catalogue-model-action { color: var(--brand-red-ink); }
 
-/* Individual machine pages */
-.expanded-detail { color: #202e50; }
-.expanded-hero { background: #f8faff; }
-.expanded-hero-image { background: #eaf0ff; border-color: #d5e0fb; }
-.expanded-hero h1 em { color: var(--brand-blue); }
-.expanded-hero .page-kicker,
-.expanded-section-intro .page-kicker,
-.expanded-cta .page-kicker,
-.expanded-hero-foot span,
-.expanded-features li span { color: var(--brand-red-ink); }
-.expanded-metrics,
-.expanded-metrics-note { background: #183581; }
-.expanded-metrics span,
-.expanded-metrics-note { color: #d5e0ff; }
-.expanded-features { background: #f1f5ff; }
-.expanded-features li { border-color: #dce5fb; }
-.expanded-applications { background: linear-gradient(125deg, #2146b2, #122b68); }
-.expanded-applications .page-kicker { color: #ffaaa3; }
-.expanded-cta { background: #eaf0ff; }
-
-/* Other inner pages and clientele */
-.page-about .metric-section,
-.page-contact .location-section,
-.page-end-cta,
-.clients-outro { background: linear-gradient(125deg, #2146b2, #132b69); }
-.clients-hero {
-  background: radial-gradient(ellipse 60% 80% at 80% 75%, #4168dd77, transparent 80%),
-    linear-gradient(125deg, #11265f, #1a3a91 66%, #122a65);
+/* A few blue feature panels, with white text throughout. */
+.engineering-section.dark-section {
+  background: linear-gradient(135deg, #244583, #192f5d 70%);
+  color: #fff;
 }
-.clients-hero h1 em { color: #a9bfff; }
-.clients-gallery { background: #f9faff; }
+.engineering-section .center-title em,
+.engineering-section .engineering-copy h3 { color: #fff; }
+.engineering-section .engineering-copy p,
+.engineering-section .drawing-label,
+.engineering-section .drawing-bottom { color: #e9efff; }
+.page-products .catalogue-hero {
+  background: linear-gradient(125deg, #3155a2, #1e3971);
+  color: #fff;
+}
+.page-products .catalogue-hero h1,
+.page-products .catalogue-hero h1 em,
+.page-products .catalogue-hero p,
+.page-products .catalogue-hero .page-kicker { color: #fff; }
+.page-products .catalogue-hero-link { color: #fff; }
+.page-products .catalogue-hero-link span { color: #ffc2bd; }
+.expanded-metrics,
+.expanded-metrics-note { background: #294a8d; color: #fff; }
+.expanded-metrics strong,
+.expanded-metrics span { color: #fff; }
+.page-about .metric-section { background: #294a8d; color: #fff; }
+.page-about .metric-section .page-kicker,
+.page-about .metric-section .metric-grid span { color: #fff; }
+.clients-hero {
+  background: radial-gradient(ellipse 60% 80% at 80% 75%, #3d5da65c, transparent 80%),
+    linear-gradient(125deg, #192744, #294a83 70%, #1e315c);
+  color: #fff;
+}
+.clients-hero h1,
+.clients-hero h1 em,
+.clients-hero-bottom p,
+.clients-hero-meta,
+.clients-hero-bottom span { color: #fff; }
+
+/* Brand blue is reserved for prominent actions. */
+.solid-link,
+.contact-section.light-section .contact-cta,
+.detail-primary-button {
+  background: var(--brand-blue);
+  border-color: var(--brand-blue);
+  color: #fff;
+}
+.solid-link:hover,
+.contact-section.light-section .contact-cta:hover,
+.detail-primary-button:hover {
+  background: var(--brand-blue-dark);
+  border-color: var(--brand-blue-dark);
+}
+.detail-primary-button:focus-visible,
+.solid-link:focus-visible { outline-color: var(--brand-blue); }
