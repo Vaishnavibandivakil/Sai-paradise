@@ -2,7 +2,7 @@
 
 The Runway metal-to-wireframe hero video has a brighter natural blue grade. The sections below it follow the selected Terminal and Busybox references, adapted to Sai Paradise in charcoal and silver with subtle red accents.
 
-The homepage includes eight verified client marks in a grid with a soft red glow inside the hovered cell and illuminated edges and corners, a link to a dedicated client gallery, three machine cards and detail dialogs, a pinned production-video-to-technical-drawing sequence, a scroll-responsive harness diagram, numbered capability rows, a five-step pinned process sequence with a vertical line timeline, and the closing CTA and footer.
+The homepage includes eight verified client marks in a grid with a soft red glow inside the hovered cell and illuminated edges and corners, a link to a dedicated client gallery, three machine cards and detail dialogs, a pinned production-video-to-technical-drawing sequence, a scroll-responsive harness diagram, numbered capability rows, a five-step pinned process sequence with a vertical line timeline, and the closing CTA and footer. The machine cards have light blue surrounds, and the workshop video uses a poster taken from its own footage.
 
 The official Sai Paradise logo appears in a shared glass navigation bar and footer. The navigation links to locally built About, Infrastructure, Products, Clientele, Sitemap, and Contact pages. These pages use the homepage palette, type, imagery, and transitions. Product enquiry links prefill the Contact page.
 

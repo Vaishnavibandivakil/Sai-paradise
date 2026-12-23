@@ -18,6 +18,13 @@
  .hero-scroll-copy { display:none!important; }
 }
 
+/* Carry the hero's blue into the featured media while preserving the supplied photos. */
+.machine-section .machine-card { background:#e9eff7; }
+.machine-section .machine-card:hover { background:#e3ebf5; border-color:#cbd9e8; }
+.machine-section .machine-image { background:#dde8f5; border-color:#cbd9e8; }
+.feature-section .process-footage { background:#e4ecf6; box-shadow:0 18px 38px #26487618; }
+.feature-section .process-footage video { background:#e4ecf6; filter:saturate(1.02) brightness(1.055) contrast(1.025); mix-blend-mode:multiply; }
+
 /* Let the process titles carry the former arrow accent. */
 .capability-row { opacity:1; }
 .capability-row .capability-summary { grid-template-columns:23% minmax(0,1fr); }
