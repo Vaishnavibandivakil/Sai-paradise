@@ -1,6 +1,6 @@
 # Sai Paradise Machine Tools
 
-The Runway metal-to-wireframe hero video uses brighter blue and cyan lighting. The sections below it follow the selected Terminal and Busybox references, adapted to Sai Paradise in charcoal and silver with subtle red accents.
+The Runway metal-to-wireframe hero video has a restrained exposure and cool-shadow grade. The sections below it follow the selected Terminal and Busybox references, adapted to Sai Paradise in charcoal and silver with subtle red accents.
 
 The homepage includes eight verified client marks in a grid with a soft red glow inside the hovered cell and illuminated edges and corners, a link to a dedicated client gallery, three machine cards and detail dialogs, a pinned production-video-to-technical-drawing sequence, a scroll-responsive harness diagram, numbered capability rows, a five-step pinned process sequence with a vertical line timeline, and the closing CTA and footer.
 
