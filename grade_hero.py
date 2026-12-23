@@ -18,10 +18,10 @@ subprocess.run(
         "-i",
         str(source),
         "-vf",
-        "eq=brightness=0.06:contrast=1.02:saturation=1.04,"
-        "colorbalance=rs=-0.09:gs=0.008:bs=0.16:"
-        "rm=-0.08:gm=0.005:bm=0.14:"
-        "rh=-0.045:gh=0.002:bh=0.07",
+        "eq=brightness=0.09:contrast=1.015:saturation=1.12:gamma=1.03,"
+        "colorbalance=rs=-0.16:gs=0.022:bs=0.27:"
+        "rm=-0.15:gm=0.02:bm=0.25:"
+        "rh=-0.095:gh=0.01:bh=0.16",
         "-c:v",
         "libx264",
         "-crf",

@@ -19,8 +19,8 @@
     poster.onload = resolve;
     poster.onerror = resolve;
     poster.src = innerWidth < 650
-      ? '/static/frames/sai-runway/mobile/frame_0.jpg?v=steel-blue-1'
-      : '/static/frames/sai-runway/desktop/frame_0.jpg?v=steel-blue-1';
+      ? '/static/frames/sai-runway/mobile/frame_0.jpg?v=bright-blue-2'
+      : '/static/frames/sai-runway/desktop/frame_0.jpg?v=bright-blue-2';
   });
   Promise.allSettled([posterReady, document.fonts?.ready || Promise.resolve()])
     .then(() => { ready = true; });
