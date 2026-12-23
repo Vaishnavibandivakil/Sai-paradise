@@ -18,5 +18,5 @@ def extract(folder,count,vf,offset=0,span=None):
  print(folder,count,'frames',flush=True)
 extract('desktop',410,'scale=1600:900:force_original_aspect_ratio=increase,crop=1600:900')
 extract('mobile',409,'scale=1926:1076,crop=900:1076,scale=720:860,pad=720:1560:0:350,fillborders=top=350:bottom=350:mode=smear')
-Path('source/runway-media.json').write_text(json.dumps({'image_task':'0d9dd893-994b-40e2-8293-fa8838ab4417','video_task':'62dee399-755b-49ff-bf9f-363dcb3138a8','color_grade':'Subtle exposure lift and cool shadow balance from the original footage','duration':duration,'desktop_frames':410,'mobile_frames':409,'video':'/sai-assets/sai-machinery-hero.mp4'},indent=2))
+Path('source/runway-media.json').write_text(json.dumps({'image_task':'0d9dd893-994b-40e2-8293-fa8838ab4417','video_task':'62dee399-755b-49ff-bf9f-363dcb3138a8','color_grade':'Restrained steel-blue grade of the original footage','duration':duration,'desktop_frames':410,'mobile_frames':409,'video':'/sai-assets/sai-machinery-hero.mp4'},indent=2))
 print('Scroll-scrubbing sequences ready.')

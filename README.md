@@ -1,6 +1,6 @@
 # Sai Paradise Machine Tools
 
-The Runway metal-to-wireframe hero video has a restrained exposure and cool-shadow grade. The sections below it follow the selected Terminal and Busybox references, adapted to Sai Paradise in charcoal and silver with subtle red accents.
+The Runway metal-to-wireframe hero video has a restrained steel-blue grade. The sections below it follow the selected Terminal and Busybox references, adapted to Sai Paradise in charcoal and silver with subtle red accents.
 
 The homepage includes eight verified client marks in a grid with a soft red glow inside the hovered cell and illuminated edges and corners, a link to a dedicated client gallery, three machine cards and detail dialogs, a pinned production-video-to-technical-drawing sequence, a scroll-responsive harness diagram, numbered capability rows, a five-step pinned process sequence with a vertical line timeline, and the closing CTA and footer.
 
@@ -20,7 +20,7 @@ Import the repository root. `vercel.json` selects the Other framework preset and
 - `dist/studio.css` retains the approved hero and dialog styles. `dist/reference-sections.css` and `dist/reference-motion.css` implement the selected section references.
 - `dist/client-hover.css` implements the supplied logo-grid hover reference: monochrome stationary logos, a fading colour bloom, and highlighted cell edges and corner marks. Keyboard focus receives the same effect. `dist/client-gallery.css` styles the gallery page and homepage link.
 - `dist/studio.js` provides homepage interactions. `dist/journey-busybox.css` styles the process timeline and `dist/site-pages.css` and `dist/site-pages.js` style and operate the shared navigation and inner pages. The production video is scrubbed with native video seeking; the technical illustrations are SVG, not new generated footage.
-- `dist/sai-assets/original-motion.json` references the unchanged 410 desktop and 409 phone hero frames. The image cache is bounded for memory efficiency.
+- `dist/sai-assets/original-motion.json` references the 410 desktop and 409 phone hero frames regenerated from the graded video. The image cache is bounded for memory efficiency.
 - `source/studio-media.json` records media provenance.
 - `source/client-logo-provenance.json` records the 24 client logos selected from Sai Paradise's official clientele page; eight appear on the homepage.
 - `source/design-references/2026-11-27-selected-sections/` preserves the supplied screenshots and interaction notes.
