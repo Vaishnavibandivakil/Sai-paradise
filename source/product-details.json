@@ -40,7 +40,7 @@
       ]
     ],
     "gallery": [
-      "sl-100-main.jpg",
+      "drive/sl-100.jpg",
       "sl-100-feed.jpg",
       "sl-100-roller.jpg"
     ],
@@ -216,7 +216,7 @@
       ]
     ],
     "gallery": [
-      "detail/sleeve-cutting-machine-sl-100h-1.jpg",
+      "drive/sl-100h.png",
       "detail/sleeve-cutting-machine-sl-100h-2.jpg",
       "detail/sleeve-cutting-machine-sl-100h-3.jpg"
     ],
@@ -543,7 +543,7 @@
       ]
     ],
     "gallery": [
-      "detail/coaxial-stripper-coax-648-1.jpg",
+      "drive/coax-648.jpg",
       "detail/coaxial-stripper-coax-648-2.jpg",
       "detail/coaxial-stripper-coax-648-3.jpg"
     ],
@@ -652,7 +652,7 @@
       ]
     ],
     "gallery": [
-      "detail/coaxial-stripper-coax-1890-1.jpg",
+      "drive/coax-1890.jpg",
       "detail/coaxial-stripper-coax-1890-2.jpg"
     ],
     "brochure": "/brochures/coaxial-stripper-coax-1890.pdf"
@@ -1958,7 +1958,7 @@
       ]
     ],
     "gallery": [
-      "detail/crimp-center-1-1.jpg",
+      "drive/crimp-center-1.jpg",
       "detail/crimp-center-1-2.jpg",
       "detail/crimp-center-1-3.jpg"
     ],
@@ -2074,7 +2074,7 @@
       ]
     ],
     "gallery": [
-      "detail/crimp-center-2-1.jpg",
+      "drive/crimp-center-2.png",
       "detail/crimp-center-2-2.jpg",
       "detail/crimp-center-2-3.jpg"
     ],
@@ -2403,7 +2403,7 @@
       ]
     ],
     "gallery": [
-      "detail/crimping-applicator-unique-1.jpg",
+      "drive/unique-applicator.png",
       "detail/crimping-applicator-unique-2.jpg",
       "detail/crimping-applicator-unique-3.jpg"
     ],
@@ -3091,7 +3091,7 @@
       ]
     ],
     "gallery": [
-      "detail/crimp-load-tester-ppt-100plus-1.jpg",
+      "drive/ppt-100plus.png",
       "detail/crimp-load-tester-ppt-100plus-2.jpg",
       "detail/crimp-load-tester-ppt-100plus-3.jpg"
     ],
@@ -3853,7 +3853,7 @@
       ]
     ],
     "gallery": [
-      "detail/35-ton-vim-35-1.jpg"
+      "drive/vim-35.jpg"
     ]
   },
   "ksu-45ton.jpg": {
