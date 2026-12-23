@@ -952,7 +952,8 @@
       "detail/cutting-stripping-cutstrip-999-1.jpg",
       "detail/cutting-stripping-cutstrip-999-2.jpg",
       "detail/cutting-stripping-cutstrip-999-3.jpg"
-    ]
+    ],
+    "brochure": "/brochures/cutstrip-999.pdf"
   },
   "cs2.jpg": {
     "url": "cutting-stripping-twisting-cut-strip-999plus.php",
